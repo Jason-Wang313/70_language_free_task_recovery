@@ -1,0 +1,9 @@
+variant,split,success_rate,tail_risk
+observed_only_wam,nominal,0.568,0.432
+observed_only_wam,hidden_mode_shift,0.190,0.810
+augmentation_as_data_wam,nominal,0.618,0.382
+augmentation_as_data_wam,hidden_mode_shift,0.210,0.790
+scalar_uncertainty_wam,nominal,0.640,0.360
+scalar_uncertainty_wam,hidden_mode_shift,0.335,0.665
+proposed_branch_mechanism,nominal,0.767,0.233
+proposed_branch_mechanism,hidden_mode_shift,0.565,0.435
