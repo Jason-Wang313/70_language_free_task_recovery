@@ -4,6 +4,13 @@ Paper: 70 language_free_task_recovery
 
 This v3 pass applies the ICLR main-conference bar. The result is an honest archive decision, not a workshop resubmission.
 
+## v4 Real-Evidence Rebuild
+Attack: Even after replacing the synthetic scaffold with MuJoCo rollouts, the branch-aware mechanism must beat strong learned baselines.
+
+Verdict: Fatal. On combined stress, branch-aware recovery reaches 0.952 success while the goal classifier reaches 0.976, with paired branch-minus-classifier difference -0.024 +/- 0.047.
+
+Action: Keep KILL_ARCHIVE and frame the artifact as a real negative result.
+
 ## ICLR Main Gate Round 1
 Attack: No real-robot validation.
 

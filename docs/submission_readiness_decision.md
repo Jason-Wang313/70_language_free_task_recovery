@@ -4,8 +4,8 @@ Decision: KILL_ARCHIVE
 
 ICLR main-conference readiness: NO.
 
-Reason: The strongest locally available evidence is synthetic and template-generated. The paper lacks real-robot or high-fidelity simulator validation, implemented learned baselines, manual full-paper related-work depth, and paper-specific empirical figures. These are not recoverable without new external experiments or a substantially new research project.
+Reason: the v4 rebuild replaces the synthetic scaffold with real MuJoCo evidence, but the proposed mechanism fails the decisive baseline test. On combined stress, `branch_aware_recovery` reaches 0.952 success while `goal_classifier` reaches 0.976. At stress level 1.00, branch-aware recovery reaches 0.839 while the classifier reaches 0.964. The ablations do not rescue the mechanism.
 
 Honest terminal action: archive/kill for ICLR main. Do not submit this paper to ICLR main in its current form.
 
-Revival condition: rebuild as a real empirical robotics paper with implemented model, strong real baselines, manual related work, and deployment evidence.
+Revival condition: the project would need a materially stronger mechanism that beats learned baselines on held-out physical correction tasks, plus real-robot or public-benchmark validation and a manual full-paper related-work audit.
