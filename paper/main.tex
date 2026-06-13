@@ -4,42 +4,118 @@
 \usepackage{hyperref}
 \usepackage{url}
 \usepackage{booktabs}
-\title{Language-Free Task Recovery: ICLR Main-Conference Gate Archive}
+\usepackage{graphicx}
+
+\title{Language-Free Task Recovery: A MuJoCo Negative Result}
 \author{Anonymous Authors}
+
 \begin{document}
 \maketitle
+
 \begin{abstract}
-This document is not an ICLR main-conference submission. It is the v3 main-conference gate for a generated robotics draft about nonverbal embodied task learning. The original research bet was: Recover task intent from physical corrections when language is absent or misleading. After a stricter hostile review, the honest terminal decision is \textbf{KILL/ARCHIVE}. Submission-hardening version: v3.
+Robots often receive task corrections without reliable language: a human redirects the end-effector, blocks a motion, or physically nudges the robot away from an unintended goal.
+This paper tests whether an explicit branch-aware recovery mechanism is necessary for such language-free task recovery.
+We rebuild the original synthetic idea into a MuJoCo benchmark with ambiguous demonstrations, correction-only supervision, hidden goal shifts, embodiment shift, and combined stress.
+Across 3,360 main evaluation rollouts, 420 ablation rollouts, and 1,680 stress rollouts, the proposed branch-aware mechanism does not clear strong baselines.
+On combined stress, branch-aware recovery reaches 0.952 success, while a learned goal classifier reaches 0.976.
+At maximum stress, branch-aware recovery reaches 0.839 success versus 0.964 for the classifier.
+We therefore mark the ICLR-main submission decision as \textbf{KILL/ARCHIVE}: the real evidence is useful, but it falsifies the claimed mechanism advantage.
 \end{abstract}
 
-\section{Gate Decision}
-The v2 paper was workshop-only. Under the active ICLR-main standard, that is insufficient. The local artifacts contain synthetic multi-seed diagnostics, but no real-robot validation, high-fidelity simulator benchmark, trained world-action model, implemented real baselines, or manual full-paper related-work synthesis. These missing items are not recoverable by editing text or rerunning the synthetic script.
+\section{Question}
+The research bet was simple: when language is absent or misleading, a robot should keep multiple task hypotheses alive until physical correction evidence collapses the ambiguity.
+This is plausible in settings where the same initial motion could mean several goals and the only feedback is a nonverbal correction.
+It also overlaps crowded work on goal inference, uncertainty-aware planning, task recovery, robot policy steering, and vision-language-action robustness \citep{prior1,prior2,prior3,prior4,prior5}.
 
-\section{Fatal ICLR-Main Blockers}
-\begin{itemize}
-\item Evidence is synthetic and generated from a shared batch template.
-\item Baselines are diagnostic probability models, not implemented competing robot systems.
-\item Ablations do not correspond to a trained model checkpoint.
-\item No hardware, high-fidelity benchmark, qualitative rollouts, or failure videos are available.
-\item Related work is based on pool slices and hostile metadata, not a manual full-paper synthesis.
-\item Claims would be misleading if framed as ICLR-main empirical robotics evidence.
-\end{itemize}
+The ICLR-main question is not whether this is an interesting intuition.
+The question is whether an explicit branch object improves real closed-loop recovery over strong learned and planning baselines.
+We answer this empirically and negatively.
 
-\section{Hostile Prior-Work Pressure}
-The closest local hostile records include:
-\begin{itemize}
-\item Vision Language Action Models for Embodied Intelligence A Structured Taxonomy Critical Analysis and Future Research Directions (2026)
-\item VLS: Steering Pretrained Robot Policies via Vision-Language Models (2026)
-\item Red-Teaming Vision-Language-Action Models via Quality Diversity Prompt Generation for Robust Robot Policies (2026)
-\item Integrating Motion Planning in Vision Language Action Agents (2025)
-\item When Vision Overrides Language: Evaluating and Mitigating Counterfactual Failures in VLAs (2026)
-\end{itemize}
-These works make generic world models, uncertainty, model-based planning, and robot policy robustness crowded. Without real empirical evidence, the remaining novelty boundary is too weak for ICLR main.
+\section{Benchmark}
+We implement a planar MuJoCo end-effector with four candidate goals and a safety obstacle.
+Each episode begins with an ambiguous or misleading demonstration.
+The robot must recover the final intended goal from physical correction vectors, not language.
+Evaluation includes five splits: nominal, ambiguous nonverbal correction, hidden goal shift, embodiment shift, and combined stress.
+Hidden shifts change the intended goal after the initial observation; embodiment shifts alter actuation limits, drag, correction noise, and correction dropout.
+The combined-stress split combines misleading demonstrations, hidden shifts, noisy/dropout corrections, and reduced control authority.
 
-\section{What Remains Useful}
-The archive is still useful as an idea seed and reproducibility scaffold. The synthetic code, stress-test CSVs, reviewer attacks, and novelty-boundary docs can inform a future project. The correct next step is not more paper polishing; it is new evidence: implemented models, real baselines, manual related work, and robot or high-fidelity simulator validation.
+The runner logs every rollout with the true goal, hinted goal, correction events, final committed goal, success, false recovery, safety contact rate, path length, confidence, and trajectory samples.
+It writes raw rollout CSVs, per-seed metrics, paired comparisons, ablation tables, stress sweeps, negative cases, and figures.
 
-\section{Terminal Action}
-Decision: \textbf{KILL/ARCHIVE for ICLR main}. Do not submit this paper to ICLR main in the current form. Revival requires a substantially new empirical project.
+\section{Methods}
+We compare eight methods.
+\textbf{Observed-only BC} follows the demonstrated goal and mostly ignores corrections.
+\textbf{Goal classifier} learns a supervised mapping from correction traces to candidate goals.
+\textbf{Inverse reward fit} selects the goal whose direction best explains cumulative correction.
+\textbf{Ensemble uncertainty planner} averages perturbed recovery scores and probes when uncertain.
+\textbf{Memory retrieval} performs nearest-neighbor recovery from prior correction traces.
+\textbf{Conformal risk filter} abstains or probes when classifier confidence is low.
+\textbf{Branch-aware recovery} maintains explicit goal-branch logits, uses diagnostic probes, and updates branches from physical correction likelihoods.
+\textbf{Oracle goal} is an upper bound with access to the active hidden goal.
+
+\section{Results}
+Table~\ref{tab:combined} shows the decisive combined-stress split.
+The proposed branch mechanism beats observed-only behavior and several planning baselines, but it does not beat the strongest learned baseline.
+The goal classifier reaches 0.976 success, while branch-aware recovery reaches 0.952.
+The paired branch-minus-classifier success difference is -0.024 with 0.047 95 percent confidence interval.
+
+\begin{table}[h]
+\centering
+\caption{Combined-stress MuJoCo results. Success and false recovery are averaged over seven seeds.}
+\label{tab:combined}
+\begin{tabular}{lccc}
+\toprule
+Method & Success & 95 CI & False recovery \\
+\midrule
+oracle goal & 1.000 & 0.000 & 0.500 \\
+goal classifier & 0.976 & 0.030 & 0.583 \\
+branch-aware recovery & 0.952 & 0.049 & 0.500 \\
+memory retrieval & 0.929 & 0.043 & 0.548 \\
+conformal risk filter & 0.917 & 0.071 & 0.571 \\
+inverse reward fit & 0.917 & 0.050 & 0.762 \\
+ensemble uncertainty & 0.881 & 0.070 & 0.321 \\
+observed-only BC & 0.083 & 0.036 & 0.952 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The stress sweep is also unfavorable.
+At stress level 1.00, the goal classifier reaches 0.964 success, the conformal filter reaches 0.893, and branch-aware recovery reaches 0.839.
+Thus, the proposed mechanism is not simply losing a narrow aggregate metric; it falls behind the learned correction baseline under the strongest shift.
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=0.92\linewidth]{../figures/language_free_success_by_split.png}
+\caption{Success by split. Branch-aware recovery does not dominate the strongest learned baseline.}
+\label{fig:success}
+\end{figure}
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=0.78\linewidth]{../figures/language_free_stress_sweep.png}
+\caption{Stress sweep. At maximum stress, the learned goal classifier remains ahead of branch-aware recovery.}
+\label{fig:stress}
+\end{figure}
+
+\section{Ablations and Failure Modes}
+The ablations do not rescue the paper.
+On the ablation combined-stress grid, the full branch method reaches 0.843 success, while the variants without an explicit branch set and without failure memory both reach 0.929.
+This is inconsistent with a clean component-level mechanism story.
+Removing correction likelihood collapses performance to 0.100, confirming that correction evidence matters, but not that explicit branch maintenance is the right object.
+
+False recovery also remains high.
+Branch-aware recovery has lower false recovery than several baselines on combined stress, but 0.500 false recovery is not submission-safe.
+The negative cases show failures under hidden goal shifts, noisy/dropout corrections, and obstacle-induced correction budget pressure.
+
+\section{Decision}
+This rebuild changes the status of the paper from ``synthetic archive'' to ``real MuJoCo negative result.''
+That is progress, but not submission readiness.
+The central ICLR-main claim requires branch-aware recovery to clear strong learned baselines under nonverbal correction shift.
+It does not.
+The honest decision is therefore \textbf{KILL/ARCHIVE}.
+Future revival would require a materially stronger mechanism, real-robot or public-benchmark validation, and a manual related-work audit deep enough to separate the contribution from goal inference and uncertainty planning.
+
+\bibliography{references}
+\bibliographystyle{iclr2026_conference}
 
 \end{document}

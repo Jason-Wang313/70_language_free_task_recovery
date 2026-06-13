@@ -1,16 +1,19 @@
-Submission-hardening experiment for paper 70 language_free_task_recovery
-Seven seeds, 600 episodes per seed, strong baselines, ablations, stress sweep, and negative cases.
-observed_only_behavior_clone hidden_mode_shift mean_success=0.4095 ci95=0.0209 tail=0.5905
-observed_only_behavior_clone combined_stress mean_success=0.3274 ci95=0.0146 tail=0.6726
-data_augmentation_wam hidden_mode_shift mean_success=0.4850 ci95=0.0183 tail=0.5150
-data_augmentation_wam combined_stress mean_success=0.4290 ci95=0.0159 tail=0.5710
-scalar_uncertainty_planner hidden_mode_shift mean_success=0.5567 ci95=0.0075 tail=0.4433
-scalar_uncertainty_planner combined_stress mean_success=0.4957 ci95=0.0136 tail=0.5043
-ensemble_disagreement_planner hidden_mode_shift mean_success=0.5978 ci95=0.0074 tail=0.4022
-ensemble_disagreement_planner combined_stress mean_success=0.5238 ci95=0.0206 tail=0.4762
-conformal_risk_filter hidden_mode_shift mean_success=0.6007 ci95=0.0157 tail=0.3993
-conformal_risk_filter combined_stress mean_success=0.5828 ci95=0.0138 tail=0.4172
-proposed_branch_mechanism hidden_mode_shift mean_success=0.6862 ci95=0.0146 tail=0.3138
-proposed_branch_mechanism combined_stress mean_success=0.6626 ci95=0.0133 tail=0.3374
-oracle_branch_upper_bound hidden_mode_shift mean_success=0.7588 ci95=0.0082 tail=0.2412
-oracle_branch_upper_bound combined_stress mean_success=0.7479 ci95=0.0174 tail=0.2521
+Paper 70 language_free_task_recovery real MuJoCo rebuild
+Terminal recommendation: KILL_ARCHIVE
+Reason: branch_aware_recovery does not clear strongest non-oracle baseline goal_classifier decisively on combined_stress (branch=0.952, best_baseline=0.976, paired diff=-0.024±0.047).
+Main eval rows: 3360
+Ablation rows: 420
+Stress rows: 1680
+Seeds: [0, 1, 2, 3, 4, 5, 6]
+Eval episodes per seed/split: 12
+Runtime seconds: 935.06
+
+Combined-stress summary:
+oracle_goal success=1.00000 ci95=0.00000 false_recovery=0.50000 corrections=0.00000
+goal_classifier success=0.97619 ci95=0.03012 false_recovery=0.58333 corrections=2.25000
+branch_aware_recovery success=0.95238 ci95=0.04857 false_recovery=0.50000 corrections=1.97619
+memory_retrieval_recovery success=0.92857 ci95=0.04260 false_recovery=0.54762 corrections=2.09524
+conformal_risk_filter success=0.91667 ci95=0.07128 false_recovery=0.57143 corrections=2.02381
+inverse_reward_fit success=0.91667 ci95=0.05041 false_recovery=0.76190 corrections=2.54762
+ensemble_uncertainty_planner success=0.88095 ci95=0.07000 false_recovery=0.32143 corrections=2.27381
+observed_only_bc success=0.08333 ci95=0.03564 false_recovery=0.95238 corrections=5.55953
