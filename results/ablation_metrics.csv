@@ -1,0 +1,6 @@
+ablation,combined_stress_mean_success,ci95_success,interpretation
+full_proposed_branch_mechanism,0.6648,0.0125,all components
+minus_branch_atlas,0.5717,0.0105,removes explicit unrealized futures
+minus_tail_risk_objective,0.5798,0.0212,uses mean predicted value only
+minus_diagnostic_probe,0.5998,0.0163,does not actively test ambiguous physical modes
+minus_failure_memory,0.6131,0.0070,does not reuse repaired beliefs
