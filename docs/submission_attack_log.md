@@ -2,7 +2,14 @@
 
 Paper: 70 language_free_task_recovery
 
-This v3 pass applies the ICLR main-conference bar. The result is an honest archive decision, not a workshop resubmission.
+This v4/continuation pass applies the ICLR main-conference bar to the real MuJoCo rebuild. The result is an honest archive decision, not a workshop resubmission.
+
+## 2026-06-15 Continuation Audit
+Attack: A successful PDF and real MuJoCo rollouts are not enough for ICLR-main readiness; the proposed mechanism must beat the strongest non-oracle baseline with a defensible component story.
+
+Verdict: Fatal. The verified CSVs contain 3,360 main rollouts, 420 ablation rollouts, and 1,680 stress rollouts across 7 seeds. On combined stress, `branch_aware_recovery` reaches 0.952 success while `goal_classifier` reaches 0.976. At stress level 1.00, branch-aware recovery reaches 0.839 while `goal_classifier` reaches 0.964. Ablations also undercut the mechanism because simpler removed-component variants outperform `branch_full`.
+
+Action: Keep KILL_ARCHIVE, preserve the reproducible negative result, and do not submit as ICLR main without a new method and new evidence.
 
 ## v4 Real-Evidence Rebuild
 Attack: Even after replacing the synthetic scaffold with MuJoCo rollouts, the branch-aware mechanism must beat strong learned baselines.
