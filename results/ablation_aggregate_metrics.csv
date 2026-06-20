@@ -1,0 +1,13 @@
+method,n,success,false_recovery,corrections,diagnostic_steps
+branch_full_v5,128,0.62500,0.37500,2.43750,3.00000
+branch_no_branch_set,128,0.76562,0.23438,2.02344,0.00000
+branch_no_conformal_budget,128,0.65625,0.34375,2.37500,3.00000
+branch_no_correction_likelihood,128,0.10938,0.89062,4.18750,3.00000
+branch_no_diagnostic_probe,128,0.78125,0.21875,2.02344,0.00000
+branch_no_entropy_commit_penalty,128,0.67188,0.32812,2.40625,3.00000
+branch_no_failure_memory,128,0.68750,0.31250,2.31250,3.00000
+branch_no_late_correction_guard,128,0.71875,0.28125,2.39844,3.00000
+branch_no_obstacle_disambiguation,128,0.66406,0.33594,2.40625,3.00000
+branch_no_tail_risk_objective,128,0.64062,0.35156,2.37500,3.00000
+branch_v4_replay,128,0.72656,0.27344,2.40625,3.00000
+classifier_only_branch,128,0.69531,0.31250,2.35156,3.00000

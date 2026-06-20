@@ -1,0 +1,242 @@
+\begingroup
+\tiny
+\setlength{\tabcolsep}{1.5pt}
+\renewcommand{\arraystretch}{0.92}
+\begin{longtable}{@{}p{0.18\linewidth} p{0.18\linewidth} r r r r@{}}
+\caption{Full paired seed differences versus branch-aware recovery v5.}\label{tab:full-pairwise}\\
+\toprule
+split & baseline & mean\_success\_diff & ci95\_success\_diff & t\_stat & p\_value \\
+\midrule
+\endfirsthead
+\toprule
+split & baseline & mean\_success\_diff & ci95\_success\_diff & t\_stat & p\_value \\
+\midrule
+\endhead
+adversarial hint shift & branch aware recovery v4 & -0.021 & 0.235 & -0.174 & 0.862 \\
+adversarial hint shift & conformal risk filter & -0.042 & 0.120 & -0.683 & 0.495 \\
+adversarial hint shift & correction bayes filter & -0.104 & 0.086 & -2.376 & 0.018 \\
+adversarial hint shift & ensemble uncertainty planner & -0.042 & 0.172 & -0.475 & 0.635 \\
+adversarial hint shift & hgb goal classifier & -0.083 & 0.123 & -1.323 & 0.186 \\
+adversarial hint shift & hmm sequence filter & -0.125 & 0.082 & -3.000 & 0.003 \\
+adversarial hint shift & inverse reward fit & -0.208 & 0.135 & -3.035 & 0.002 \\
+adversarial hint shift & knn memory retrieval & -0.125 & 0.148 & -1.655 & 0.098 \\
+adversarial hint shift & logistic goal classifier & -0.250 & 0.123 & -3.969 & 0.000 \\
+adversarial hint shift & mpc inferred goal & -0.125 & 0.148 & -1.655 & 0.098 \\
+adversarial hint shift & observed only bc & 0.417 & 0.163 & 5.000 & 0.000 \\
+adversarial hint shift & oracle goal & -0.542 & 0.120 & -8.881 & 0.000 \\
+adversarial hint shift & particle belief planner & 0.021 & 0.168 & 0.243 & 0.808 \\
+adversarial hint shift & random forest goal classifier & -0.250 & 0.151 & -3.240 & 0.001 \\
+adversarial hint shift & ridge goal classifier & -0.062 & 0.122 & -1.000 & 0.317 \\
+ambiguous nonverbal correction & branch aware recovery v4 & 0.000 & 0.000 & 0.000 & 1.000 \\
+ambiguous nonverbal correction & conformal risk filter & 0.000 & 0.000 & 0.000 & 1.000 \\
+ambiguous nonverbal correction & correction bayes filter & 0.000 & 0.000 & 0.000 & 1.000 \\
+ambiguous nonverbal correction & ensemble uncertainty planner & 0.000 & 0.000 & 0.000 & 1.000 \\
+ambiguous nonverbal correction & hgb goal classifier & 0.042 & 0.053 & 1.528 & 0.127 \\
+ambiguous nonverbal correction & hmm sequence filter & 0.000 & 0.000 & 0.000 & 1.000 \\
+ambiguous nonverbal correction & inverse reward fit & 0.208 & 0.135 & 3.035 & 0.002 \\
+ambiguous nonverbal correction & knn memory retrieval & 0.042 & 0.053 & 1.528 & 0.127 \\
+ambiguous nonverbal correction & logistic goal classifier & 0.000 & 0.000 & 0.000 & 1.000 \\
+ambiguous nonverbal correction & mpc inferred goal & 0.000 & 0.000 & 0.000 & 1.000 \\
+ambiguous nonverbal correction & observed only bc & 0.833 & 0.087 & 18.708 & 0.000 \\
+ambiguous nonverbal correction & oracle goal & 0.000 & 0.000 & 0.000 & 1.000 \\
+ambiguous nonverbal correction & particle belief planner & 0.062 & 0.060 & 2.049 & 0.040 \\
+ambiguous nonverbal correction & random forest goal classifier & 0.021 & 0.041 & 1.000 & 0.317 \\
+ambiguous nonverbal correction & ridge goal classifier & 0.021 & 0.041 & 1.000 & 0.317 \\
+combined extreme stress & branch aware recovery v4 & -0.021 & 0.096 & -0.424 & 0.672 \\
+combined extreme stress & conformal risk filter & -0.042 & 0.193 & -0.424 & 0.672 \\
+combined extreme stress & correction bayes filter & -0.104 & 0.106 & -1.930 & 0.054 \\
+combined extreme stress & ensemble uncertainty planner & -0.188 & 0.096 & -3.813 & 0.000 \\
+combined extreme stress & hgb goal classifier & -0.042 & 0.160 & -0.509 & 0.611 \\
+combined extreme stress & hmm sequence filter & -0.062 & 0.106 & -1.158 & 0.247 \\
+combined extreme stress & inverse reward fit & -0.104 & 0.222 & -0.919 & 0.358 \\
+combined extreme stress & knn memory retrieval & -0.042 & 0.135 & -0.607 & 0.544 \\
+combined extreme stress & logistic goal classifier & -0.021 & 0.096 & -0.424 & 0.672 \\
+combined extreme stress & mpc inferred goal & -0.104 & 0.137 & -1.488 & 0.137 \\
+combined extreme stress & observed only bc & 0.208 & 0.082 & 5.000 & 0.000 \\
+combined extreme stress & oracle goal & -0.750 & 0.087 & -16.838 & 0.000 \\
+combined extreme stress & particle belief planner & -0.021 & 0.168 & -0.243 & 0.808 \\
+combined extreme stress & random forest goal classifier & -0.083 & 0.185 & -0.882 & 0.378 \\
+combined extreme stress & ridge goal classifier & -0.104 & 0.086 & -2.376 & 0.018 \\
+combined stress & branch aware recovery v4 & -0.042 & 0.202 & -0.403 & 0.687 \\
+combined stress & conformal risk filter & -0.104 & 0.150 & -1.357 & 0.175 \\
+combined stress & correction bayes filter & -0.188 & 0.179 & -2.049 & 0.040 \\
+combined stress & ensemble uncertainty planner & 0.000 & 0.223 & 0.000 & 1.000 \\
+combined stress & hgb goal classifier & -0.188 & 0.130 & -2.826 & 0.005 \\
+combined stress & hmm sequence filter & -0.208 & 0.135 & -3.035 & 0.002 \\
+combined stress & inverse reward fit & 0.000 & 0.151 & 0.000 & 1.000 \\
+combined stress & knn memory retrieval & -0.292 & 0.120 & -4.782 & 0.000 \\
+combined stress & logistic goal classifier & -0.208 & 0.135 & -3.035 & 0.002 \\
+combined stress & mpc inferred goal & -0.229 & 0.106 & -4.245 & 0.000 \\
+combined stress & observed only bc & 0.458 & 0.135 & 6.677 & 0.000 \\
+combined stress & oracle goal & -0.479 & 0.096 & -9.744 & 0.000 \\
+combined stress & particle belief planner & -0.188 & 0.168 & -2.183 & 0.029 \\
+combined stress & random forest goal classifier & -0.292 & 0.102 & -5.584 & 0.000 \\
+combined stress & ridge goal classifier & -0.146 & 0.114 & -2.497 & 0.013 \\
+conflicting corrections & branch aware recovery v4 & -0.062 & 0.106 & -1.158 & 0.247 \\
+conflicting corrections & conformal risk filter & -0.042 & 0.120 & -0.683 & 0.495 \\
+conflicting corrections & correction bayes filter & -0.042 & 0.120 & -0.683 & 0.495 \\
+conflicting corrections & ensemble uncertainty planner & 0.000 & 0.087 & 0.000 & 1.000 \\
+conflicting corrections & hgb goal classifier & 0.104 & 0.086 & 2.376 & 0.018 \\
+conflicting corrections & hmm sequence filter & -0.042 & 0.082 & -1.000 & 0.317 \\
+conflicting corrections & inverse reward fit & -0.042 & 0.135 & -0.607 & 0.544 \\
+conflicting corrections & knn memory retrieval & 0.042 & 0.082 & 1.000 & 0.317 \\
+conflicting corrections & logistic goal classifier & -0.104 & 0.086 & -2.376 & 0.018 \\
+conflicting corrections & mpc inferred goal & -0.062 & 0.106 & -1.158 & 0.247 \\
+conflicting corrections & observed only bc & 0.542 & 0.102 & 10.370 & 0.000 \\
+conflicting corrections & oracle goal & -0.292 & 0.102 & -5.584 & 0.000 \\
+conflicting corrections & particle belief planner & 0.021 & 0.199 & 0.205 & 0.838 \\
+conflicting corrections & random forest goal classifier & -0.146 & 0.074 & -3.862 & 0.000 \\
+conflicting corrections & ridge goal classifier & 0.062 & 0.137 & 0.893 & 0.372 \\
+correction dropout burst & branch aware recovery v4 & -0.083 & 0.175 & -0.935 & 0.350 \\
+correction dropout burst & conformal risk filter & -0.062 & 0.137 & -0.893 & 0.372 \\
+correction dropout burst & correction bayes filter & -0.125 & 0.148 & -1.655 & 0.098 \\
+correction dropout burst & ensemble uncertainty planner & -0.021 & 0.074 & -0.552 & 0.581 \\
+correction dropout burst & hgb goal classifier & -0.062 & 0.137 & -0.893 & 0.372 \\
+correction dropout burst & hmm sequence filter & -0.167 & 0.185 & -1.764 & 0.078 \\
+correction dropout burst & inverse reward fit & -0.104 & 0.174 & -1.174 & 0.240 \\
+correction dropout burst & knn memory retrieval & -0.125 & 0.102 & -2.393 & 0.017 \\
+correction dropout burst & logistic goal classifier & -0.250 & 0.163 & -3.000 & 0.003 \\
+correction dropout burst & mpc inferred goal & -0.188 & 0.114 & -3.211 & 0.001 \\
+correction dropout burst & observed only bc & 0.333 & 0.163 & 4.000 & 0.000 \\
+correction dropout burst & oracle goal & -0.604 & 0.137 & -8.632 & 0.000 \\
+correction dropout burst & particle belief planner & -0.083 & 0.151 & -1.080 & 0.280 \\
+correction dropout burst & random forest goal classifier & -0.104 & 0.106 & -1.930 & 0.054 \\
+correction dropout burst & ridge goal classifier & 0.021 & 0.144 & 0.284 & 0.777 \\
+delayed correction & branch aware recovery v4 & -0.083 & 0.185 & -0.882 & 0.378 \\
+delayed correction & conformal risk filter & -0.146 & 0.199 & -1.433 & 0.152 \\
+delayed correction & correction bayes filter & 0.021 & 0.199 & 0.205 & 0.838 \\
+delayed correction & ensemble uncertainty planner & -0.125 & 0.193 & -1.271 & 0.204 \\
+delayed correction & hgb goal classifier & 0.021 & 0.144 & 0.284 & 0.777 \\
+delayed correction & hmm sequence filter & -0.062 & 0.222 & -0.552 & 0.581 \\
+delayed correction & inverse reward fit & -0.125 & 0.172 & -1.426 & 0.154 \\
+delayed correction & knn memory retrieval & -0.146 & 0.114 & -2.497 & 0.013 \\
+delayed correction & logistic goal classifier & -0.208 & 0.148 & -2.758 & 0.006 \\
+delayed correction & mpc inferred goal & -0.125 & 0.102 & -2.393 & 0.017 \\
+delayed correction & observed only bc & 0.562 & 0.150 & 7.329 & 0.000 \\
+delayed correction & oracle goal & -0.333 & 0.138 & -4.733 & 0.000 \\
+delayed correction & particle belief planner & -0.083 & 0.214 & -0.764 & 0.445 \\
+delayed correction & random forest goal classifier & -0.188 & 0.130 & -2.826 & 0.005 \\
+delayed correction & ridge goal classifier & -0.021 & 0.168 & -0.243 & 0.808 \\
+embodiment control loss & branch aware recovery v4 & -0.042 & 0.148 & -0.552 & 0.581 \\
+embodiment control loss & conformal risk filter & -0.104 & 0.137 & -1.488 & 0.137 \\
+embodiment control loss & correction bayes filter & -0.062 & 0.106 & -1.158 & 0.247 \\
+embodiment control loss & ensemble uncertainty planner & 0.000 & 0.138 & 0.000 & 1.000 \\
+embodiment control loss & hgb goal classifier & -0.021 & 0.235 & -0.174 & 0.862 \\
+embodiment control loss & hmm sequence filter & -0.042 & 0.172 & -0.475 & 0.635 \\
+embodiment control loss & inverse reward fit & 0.021 & 0.179 & 0.228 & 0.820 \\
+embodiment control loss & knn memory retrieval & -0.083 & 0.151 & -1.080 & 0.280 \\
+embodiment control loss & logistic goal classifier & -0.062 & 0.137 & -0.893 & 0.372 \\
+embodiment control loss & mpc inferred goal & -0.125 & 0.160 & -1.528 & 0.127 \\
+embodiment control loss & observed only bc & 0.396 & 0.122 & 6.333 & 0.000 \\
+embodiment control loss & oracle goal & -0.438 & 0.163 & -5.274 & 0.000 \\
+embodiment control loss & particle belief planner & -0.104 & 0.185 & -1.106 & 0.269 \\
+embodiment control loss & random forest goal classifier & -0.021 & 0.168 & -0.243 & 0.808 \\
+embodiment control loss & ridge goal classifier & 0.083 & 0.214 & 0.764 & 0.445 \\
+embodiment shift & branch aware recovery v4 & 0.042 & 0.120 & 0.683 & 0.494 \\
+embodiment shift & conformal risk filter & 0.042 & 0.102 & 0.798 & 0.425 \\
+embodiment shift & correction bayes filter & -0.042 & 0.102 & -0.798 & 0.425 \\
+embodiment shift & ensemble uncertainty planner & 0.021 & 0.096 & 0.424 & 0.672 \\
+embodiment shift & hgb goal classifier & 0.062 & 0.106 & 1.158 & 0.247 \\
+embodiment shift & hmm sequence filter & 0.042 & 0.102 & 0.798 & 0.425 \\
+embodiment shift & inverse reward fit & 0.125 & 0.082 & 3.000 & 0.003 \\
+embodiment shift & knn memory retrieval & -0.021 & 0.096 & -0.424 & 0.672 \\
+embodiment shift & logistic goal classifier & -0.021 & 0.074 & -0.552 & 0.581 \\
+embodiment shift & mpc inferred goal & 0.000 & 0.107 & 0.000 & 1.000 \\
+embodiment shift & observed only bc & 0.667 & 0.123 & 10.583 & 0.000 \\
+embodiment shift & oracle goal & -0.125 & 0.102 & -2.393 & 0.017 \\
+embodiment shift & particle belief planner & 0.083 & 0.175 & 0.935 & 0.350 \\
+embodiment shift & random forest goal classifier & 0.000 & 0.087 & 0.000 & 1.000 \\
+embodiment shift & ridge goal classifier & 0.042 & 0.135 & 0.607 & 0.544 \\
+hidden goal shift & branch aware recovery v4 & 0.042 & 0.082 & 1.000 & 0.317 \\
+hidden goal shift & conformal risk filter & -0.167 & 0.107 & -3.055 & 0.002 \\
+hidden goal shift & correction bayes filter & -0.188 & 0.130 & -2.826 & 0.005 \\
+hidden goal shift & ensemble uncertainty planner & -0.083 & 0.138 & -1.183 & 0.237 \\
+hidden goal shift & hgb goal classifier & -0.062 & 0.137 & -0.893 & 0.372 \\
+hidden goal shift & hmm sequence filter & -0.188 & 0.074 & -4.965 & 0.000 \\
+hidden goal shift & inverse reward fit & 0.042 & 0.160 & 0.509 & 0.611 \\
+hidden goal shift & knn memory retrieval & -0.104 & 0.174 & -1.174 & 0.240 \\
+hidden goal shift & logistic goal classifier & -0.167 & 0.123 & -2.646 & 0.008 \\
+hidden goal shift & mpc inferred goal & -0.167 & 0.107 & -3.055 & 0.002 \\
+hidden goal shift & observed only bc & 0.438 & 0.137 & 6.251 & 0.000 \\
+hidden goal shift & oracle goal & -0.312 & 0.179 & -3.416 & 0.001 \\
+hidden goal shift & particle belief planner & -0.042 & 0.082 & -1.000 & 0.317 \\
+hidden goal shift & random forest goal classifier & -0.229 & 0.137 & -3.274 & 0.001 \\
+hidden goal shift & ridge goal classifier & -0.125 & 0.135 & -1.821 & 0.069 \\
+misleading demonstration & branch aware recovery v4 & -0.062 & 0.106 & -1.158 & 0.247 \\
+misleading demonstration & conformal risk filter & -0.146 & 0.096 & -2.966 & 0.003 \\
+misleading demonstration & correction bayes filter & -0.083 & 0.087 & -1.871 & 0.061 \\
+misleading demonstration & ensemble uncertainty planner & -0.125 & 0.102 & -2.393 & 0.017 \\
+misleading demonstration & hgb goal classifier & -0.042 & 0.053 & -1.528 & 0.127 \\
+misleading demonstration & hmm sequence filter & -0.083 & 0.107 & -1.528 & 0.127 \\
+misleading demonstration & inverse reward fit & -0.021 & 0.096 & -0.424 & 0.672 \\
+misleading demonstration & knn memory retrieval & -0.104 & 0.060 & -3.416 & 0.001 \\
+misleading demonstration & logistic goal classifier & -0.146 & 0.074 & -3.862 & 0.000 \\
+misleading demonstration & mpc inferred goal & -0.125 & 0.082 & -3.000 & 0.003 \\
+misleading demonstration & observed only bc & 0.750 & 0.107 & 13.748 & 0.000 \\
+misleading demonstration & oracle goal & -0.229 & 0.086 & -5.227 & 0.000 \\
+misleading demonstration & particle belief planner & -0.021 & 0.096 & -0.424 & 0.672 \\
+misleading demonstration & random forest goal classifier & -0.167 & 0.062 & -5.292 & 0.000 \\
+misleading demonstration & ridge goal classifier & -0.062 & 0.150 & -0.814 & 0.415 \\
+near symmetric goals & branch aware recovery v4 & 0.062 & 0.137 & 0.893 & 0.372 \\
+near symmetric goals & conformal risk filter & -0.083 & 0.087 & -1.871 & 0.061 \\
+near symmetric goals & correction bayes filter & -0.062 & 0.106 & -1.158 & 0.247 \\
+near symmetric goals & ensemble uncertainty planner & -0.021 & 0.114 & -0.357 & 0.721 \\
+near symmetric goals & hgb goal classifier & 0.000 & 0.205 & 0.000 & 1.000 \\
+near symmetric goals & hmm sequence filter & 0.000 & 0.123 & 0.000 & 1.000 \\
+near symmetric goals & inverse reward fit & -0.042 & 0.193 & -0.424 & 0.672 \\
+near symmetric goals & knn memory retrieval & -0.062 & 0.106 & -1.158 & 0.247 \\
+near symmetric goals & logistic goal classifier & -0.146 & 0.096 & -2.966 & 0.003 \\
+near symmetric goals & mpc inferred goal & -0.042 & 0.120 & -0.683 & 0.495 \\
+near symmetric goals & observed only bc & 0.604 & 0.185 & 6.416 & 0.000 \\
+near symmetric goals & oracle goal & -0.271 & 0.150 & -3.529 & 0.000 \\
+near symmetric goals & particle belief planner & -0.104 & 0.137 & -1.488 & 0.137 \\
+near symmetric goals & random forest goal classifier & -0.125 & 0.172 & -1.426 & 0.154 \\
+near symmetric goals & ridge goal classifier & 0.021 & 0.157 & 0.261 & 0.794 \\
+nominal & branch aware recovery v4 & 0.000 & 0.000 & 0.000 & 1.000 \\
+nominal & conformal risk filter & 0.000 & 0.000 & 0.000 & 1.000 \\
+nominal & correction bayes filter & 0.000 & 0.000 & 0.000 & 1.000 \\
+nominal & ensemble uncertainty planner & 0.000 & 0.000 & 0.000 & 1.000 \\
+nominal & hgb goal classifier & 0.000 & 0.000 & 0.000 & 1.000 \\
+nominal & hmm sequence filter & 0.000 & 0.000 & 0.000 & 1.000 \\
+nominal & inverse reward fit & 0.062 & 0.086 & 1.426 & 0.154 \\
+nominal & knn memory retrieval & 0.000 & 0.000 & 0.000 & 1.000 \\
+nominal & logistic goal classifier & 0.000 & 0.000 & 0.000 & 1.000 \\
+nominal & mpc inferred goal & 0.000 & 0.000 & 0.000 & 1.000 \\
+nominal & observed only bc & 0.292 & 0.082 & 7.000 & 0.000 \\
+nominal & oracle goal & 0.000 & 0.000 & 0.000 & 1.000 \\
+nominal & particle belief planner & 0.000 & 0.000 & 0.000 & 1.000 \\
+nominal & random forest goal classifier & 0.000 & 0.000 & 0.000 & 1.000 \\
+nominal & ridge goal classifier & 0.000 & 0.000 & 0.000 & 1.000 \\
+obstacle induced correction & branch aware recovery v4 & -0.104 & 0.086 & -2.376 & 0.018 \\
+obstacle induced correction & conformal risk filter & -0.125 & 0.172 & -1.426 & 0.154 \\
+obstacle induced correction & correction bayes filter & -0.062 & 0.086 & -1.426 & 0.154 \\
+obstacle induced correction & ensemble uncertainty planner & -0.125 & 0.120 & -2.049 & 0.040 \\
+obstacle induced correction & hgb goal classifier & -0.021 & 0.096 & -0.424 & 0.672 \\
+obstacle induced correction & hmm sequence filter & -0.125 & 0.120 & -2.049 & 0.040 \\
+obstacle induced correction & inverse reward fit & -0.229 & 0.137 & -3.274 & 0.001 \\
+obstacle induced correction & knn memory retrieval & -0.229 & 0.122 & -3.667 & 0.000 \\
+obstacle induced correction & logistic goal classifier & -0.271 & 0.122 & -4.333 & 0.000 \\
+obstacle induced correction & mpc inferred goal & -0.250 & 0.151 & -3.240 & 0.001 \\
+obstacle induced correction & observed only bc & 0.375 & 0.102 & 7.179 & 0.000 \\
+obstacle induced correction & oracle goal & -0.417 & 0.087 & -9.354 & 0.000 \\
+obstacle induced correction & particle belief planner & -0.146 & 0.074 & -3.862 & 0.000 \\
+obstacle induced correction & random forest goal classifier & -0.188 & 0.096 & -3.813 & 0.000 \\
+obstacle induced correction & ridge goal classifier & -0.021 & 0.074 & -0.552 & 0.581 \\
+sparse correction & branch aware recovery v4 & -0.042 & 0.148 & -0.552 & 0.581 \\
+sparse correction & conformal risk filter & -0.042 & 0.135 & -0.607 & 0.544 \\
+sparse correction & correction bayes filter & 0.104 & 0.195 & 1.049 & 0.294 \\
+sparse correction & ensemble uncertainty planner & 0.000 & 0.107 & 0.000 & 1.000 \\
+sparse correction & hgb goal classifier & -0.083 & 0.138 & -1.183 & 0.237 \\
+sparse correction & hmm sequence filter & -0.062 & 0.163 & -0.753 & 0.451 \\
+sparse correction & inverse reward fit & -0.021 & 0.250 & -0.163 & 0.870 \\
+sparse correction & knn memory retrieval & -0.104 & 0.174 & -1.174 & 0.240 \\
+sparse correction & logistic goal classifier & -0.104 & 0.222 & -0.919 & 0.358 \\
+sparse correction & mpc inferred goal & -0.125 & 0.172 & -1.426 & 0.154 \\
+sparse correction & observed only bc & 0.417 & 0.163 & 5.000 & 0.000 \\
+sparse correction & oracle goal & -0.417 & 0.138 & -5.916 & 0.000 \\
+sparse correction & particle belief planner & -0.042 & 0.172 & -0.475 & 0.635 \\
+sparse correction & random forest goal classifier & -0.250 & 0.231 & -2.121 & 0.034 \\
+sparse correction & ridge goal classifier & -0.042 & 0.148 & -0.552 & 0.581 \\
+\bottomrule
+\end{longtable}
+\endgroup

@@ -1,13 +1,9 @@
-case,split,seed,episode,success,false_recovery,observed_corrections,final_dist,lesson
-0,combined_stress,6,3,0,1,5,0.40058,hidden goal shift plus noisy/dropout corrections delayed belief revision
-1,hidden_goal_shift,0,4,0,1,6,0.67343,hidden goal shift plus noisy/dropout corrections delayed belief revision
-2,combined_stress,1,3,0,1,6,0.71127,hidden goal shift plus noisy/dropout corrections delayed belief revision
-3,hidden_goal_shift,6,0,0,1,6,0.99023,hidden goal shift plus noisy/dropout corrections delayed belief revision
-4,hidden_goal_shift,1,6,0,1,4,1.03159,hidden goal shift plus noisy/dropout corrections delayed belief revision
-5,hidden_goal_shift,2,8,0,1,4,1.03215,hidden goal shift plus noisy/dropout corrections delayed belief revision
-6,combined_stress,1,10,0,1,2,1.04010,obstacle contact consumed correction budget and slowed recovery
-7,combined_stress,3,3,0,1,3,1.32692,hidden goal shift plus noisy/dropout corrections delayed belief revision
-8,hidden_goal_shift,3,0,0,1,6,1.35200,hidden goal shift plus noisy/dropout corrections delayed belief revision
-9,hidden_goal_shift,3,2,0,1,5,1.36005,hidden goal shift plus noisy/dropout corrections delayed belief revision
-10,combined_stress,6,11,1,1,1,0.00002,correction evidence did not collapse the branch set before commitment
-11,combined_stress,5,2,1,1,1,0.00003,correction evidence did not collapse the branch set before commitment
+case,split,seed,episode,true_goal,hint_goal,committed_goal,success,false_recovery,observed_corrections,diagnostic_steps,final_confidence,trajectory_samples
+1,adversarial_hint_shift,0,3,1,0,1,0,1,5,3,0.85367,0:-0.020:-0.072:g0:t3:c0;12:0.329:0.334:g0:t3:c0;24:0.355:0.246:g3:t3:c1;36:-0.354:-0.369:g3:t3:c2;48:-0.688:-0.546:g3:t1:c3;60:-0.687:-0.532:g3:t1:c4;71:-0.663:-0.521:g1:t1:c5
+2,adversarial_hint_shift,4,2,0,1,0,0,1,5,3,0.54664,0:-0.000:-0.044:g1:t2:c0;12:0.349:-0.393:g1:t2:c0;24:0.360:-0.228:g2:t2:c1;36:-0.358:0.393:g2:t0:c2;48:-0.689:0.551:g2:t0:c3;60:-0.689:0.536:g2:t0:c4;71:-0.664:0.520:g0:t0:c5
+3,conflicting_corrections,5,1,1,0,1,0,1,5,3,0.89091,0:-0.029:-0.006:g0:t2:c0;12:0.332:0.369:g0:t2:c0;24:0.349:0.538:g2:t1:c1;36:-0.354:0.283:g3:t1:c2;48:-0.692:-0.389:g3:t1:c3;60:-0.689:-0.551:g3:t1:c4;71:-0.663:-0.533:g1:t1:c5
+4,obstacle_induced_correction,4,0,3,0,3,0,1,5,3,0.98580,0:-0.097:-0.009:g0:t0:c0;12:0.283:0.360:g0:t0:c0;24:0.672:0.535:g0:t3:c1;36:0.691:0.530:g0:t3:c2;48:0.673:0.515:g0:t3:c3;60:0.430:0.513:g2:t3:c4;71:-0.283:0.360:g3:t3:c5
+5,adversarial_hint_shift,1,0,0,1,0,0,1,4,3,0.79263,0:-0.093:0.056:g1:t2:c0;12:0.288:-0.338:g1:t2:c0;24:0.348:-0.241:g2:t2:c1;36:-0.352:0.371:g2:t0:c2;48:-0.687:0.547:g2:t0:c3;60:-0.687:0.533:g2:t0:c4;71:-0.663:0.522:g0:t0:c5
+6,adversarial_hint_shift,2,2,0,2,0,0,1,4,3,0.90845,0:0.003:-0.044:g2:t3:c0;12:-0.440:0.273:g2:t3:c0;24:-0.688:0.203:g3:t3:c1;36:-0.694:-0.386:g3:t0:c1;48:-0.519:-0.544:g1:t0:c2;60:0.242:-0.519:g1:t0:c3;71:0.672:-0.501:g0:t0:c4
+7,adversarial_hint_shift,2,3,3,3,3,0,1,4,3,0.98726,0:0.009:-0.021:g3:t0:c0;12:-0.426:-0.351:g3:t0:c0;24:-0.396:-0.215:g0:t0:c1;36:0.328:0.392:g0:t0:c1;48:0.578:0.543:g2:t3:c2;60:-0.049:0.521:g2:t3:c3;71:-0.618:0.502:g3:t3:c4
+8,adversarial_hint_shift,5,5,1,0,1,0,1,4,3,0.99659,0:-0.035:-0.013:g0:t0:c0;12:0.323:0.363:g0:t0:c0;24:0.679:0.539:g0:t0:c1;36:0.703:0.521:g0:t1:c2;48:0.685:0.508:g0:t1:c3;60:0.681:0.431:g1:t1:c4;71:0.680:-0.153:g1:t1:c4

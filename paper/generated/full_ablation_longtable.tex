@@ -1,0 +1,65 @@
+\begingroup
+\tiny
+\setlength{\tabcolsep}{1.5pt}
+\renewcommand{\arraystretch}{0.92}
+\begin{longtable}{@{}p{0.18\linewidth} p{0.16\linewidth} r r r r@{}}
+\caption{Full ablation metrics.}\label{tab:full-ablation}\\
+\toprule
+method & split & mean\_success\_rate & mean\_false\_recovery\_rate & mean\_mean\_corrections & mean\_mean\_diagnostic\_steps \\
+\midrule
+\endfirsthead
+\toprule
+method & split & mean\_success\_rate & mean\_false\_recovery\_rate & mean\_mean\_corrections & mean\_mean\_diagnostic\_steps \\
+\midrule
+\endhead
+branch full v5 & combined stress & 0.500 & 0.500 & 3.094 & 3.000 \\
+branch full v5 & conflicting corrections & 0.625 & 0.375 & 2.656 & 3.000 \\
+branch full v5 & delayed correction & 0.688 & 0.312 & 1.875 & 3.000 \\
+branch full v5 & near symmetric goals & 0.688 & 0.312 & 2.125 & 3.000 \\
+branch no branch set & combined stress & 0.656 & 0.344 & 2.469 & 0.000 \\
+branch no branch set & conflicting corrections & 0.750 & 0.250 & 2.312 & 0.000 \\
+branch no branch set & delayed correction & 0.844 & 0.156 & 1.656 & 0.000 \\
+branch no branch set & near symmetric goals & 0.812 & 0.188 & 1.656 & 0.000 \\
+branch no conformal budget & combined stress & 0.562 & 0.438 & 3.062 & 3.000 \\
+branch no conformal budget & conflicting corrections & 0.719 & 0.281 & 2.375 & 3.000 \\
+branch no conformal budget & delayed correction & 0.688 & 0.312 & 1.812 & 3.000 \\
+branch no conformal budget & near symmetric goals & 0.656 & 0.344 & 2.250 & 3.000 \\
+branch no correction likelihood & combined stress & 0.062 & 0.938 & 4.719 & 3.000 \\
+branch no correction likelihood & conflicting corrections & 0.125 & 0.875 & 4.625 & 3.000 \\
+branch no correction likelihood & delayed correction & 0.094 & 0.906 & 3.656 & 3.000 \\
+branch no correction likelihood & near symmetric goals & 0.156 & 0.844 & 3.750 & 3.000 \\
+branch no diagnostic probe & combined stress & 0.750 & 0.250 & 2.500 & 0.000 \\
+branch no diagnostic probe & conflicting corrections & 0.875 & 0.125 & 2.062 & 0.000 \\
+branch no diagnostic probe & delayed correction & 0.750 & 0.250 & 1.781 & 0.000 \\
+branch no diagnostic probe & near symmetric goals & 0.750 & 0.250 & 1.750 & 0.000 \\
+branch no entropy commit penalty & combined stress & 0.562 & 0.438 & 3.125 & 3.000 \\
+branch no entropy commit penalty & conflicting corrections & 0.719 & 0.281 & 2.531 & 3.000 \\
+branch no entropy commit penalty & delayed correction & 0.750 & 0.250 & 1.812 & 3.000 \\
+branch no entropy commit penalty & near symmetric goals & 0.656 & 0.344 & 2.156 & 3.000 \\
+branch no failure memory & combined stress & 0.625 & 0.375 & 2.938 & 3.000 \\
+branch no failure memory & conflicting corrections & 0.625 & 0.375 & 2.625 & 3.000 \\
+branch no failure memory & delayed correction & 0.812 & 0.188 & 1.656 & 3.000 \\
+branch no failure memory & near symmetric goals & 0.688 & 0.312 & 2.031 & 3.000 \\
+branch no late correction guard & combined stress & 0.688 & 0.312 & 2.969 & 3.000 \\
+branch no late correction guard & conflicting corrections & 0.688 & 0.312 & 2.500 & 3.000 \\
+branch no late correction guard & delayed correction & 0.812 & 0.188 & 1.750 & 3.000 \\
+branch no late correction guard & near symmetric goals & 0.688 & 0.312 & 2.375 & 3.000 \\
+branch no obstacle disambiguation & combined stress & 0.625 & 0.375 & 3.062 & 3.000 \\
+branch no obstacle disambiguation & conflicting corrections & 0.719 & 0.281 & 2.438 & 3.000 \\
+branch no obstacle disambiguation & delayed correction & 0.688 & 0.312 & 1.938 & 3.000 \\
+branch no obstacle disambiguation & near symmetric goals & 0.625 & 0.375 & 2.188 & 3.000 \\
+branch no tail risk objective & combined stress & 0.594 & 0.406 & 3.031 & 3.000 \\
+branch no tail risk objective & conflicting corrections & 0.719 & 0.250 & 2.438 & 3.000 \\
+branch no tail risk objective & delayed correction & 0.625 & 0.375 & 1.938 & 3.000 \\
+branch no tail risk objective & near symmetric goals & 0.625 & 0.375 & 2.094 & 3.000 \\
+branch v4 replay & combined stress & 0.656 & 0.344 & 3.125 & 3.000 \\
+branch v4 replay & conflicting corrections & 0.750 & 0.250 & 2.531 & 3.000 \\
+branch v4 replay & delayed correction & 0.812 & 0.188 & 1.938 & 3.000 \\
+branch v4 replay & near symmetric goals & 0.688 & 0.312 & 2.031 & 3.000 \\
+classifier only branch & combined stress & 0.625 & 0.375 & 2.875 & 3.000 \\
+classifier only branch & conflicting corrections & 0.688 & 0.312 & 2.656 & 3.000 \\
+classifier only branch & delayed correction & 0.750 & 0.250 & 1.844 & 3.000 \\
+classifier only branch & near symmetric goals & 0.719 & 0.312 & 2.031 & 3.000 \\
+\bottomrule
+\end{longtable}
+\endgroup

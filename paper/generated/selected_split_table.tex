@@ -1,0 +1,20 @@
+\begin{table}[t]
+\centering
+\caption{Selected methods on combined extreme stress.}
+\label{tab:selected-split}
+\small
+\begin{tabular}{lrrrr}
+\toprule
+Method & Success & False rec. & Corrections & Goal acc. \\
+\midrule
+oracle goal & 1.000 & 0.000 & 0.104 & 1.000 \\
+mpc inferred goal & 0.354 & 0.646 & 2.667 & 0.812 \\
+random forest goal classifier & 0.333 & 0.667 & 2.708 & 0.833 \\
+conformal risk filter & 0.292 & 0.708 & 3.167 & 0.917 \\
+hgb goal classifier & 0.292 & 0.708 & 2.688 & 0.854 \\
+branch aware recovery v4 & 0.271 & 0.729 & 3.146 & 0.812 \\
+particle belief planner & 0.271 & 0.729 & 3.625 & 0.833 \\
+branch aware recovery v5 & 0.250 & 0.750 & 3.062 & 0.833 \\
+\bottomrule
+\end{tabular}
+\end{table}

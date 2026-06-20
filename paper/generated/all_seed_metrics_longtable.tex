@@ -1,0 +1,1937 @@
+\begingroup
+\tiny
+\setlength{\tabcolsep}{1.5pt}
+\renewcommand{\arraystretch}{0.92}
+\begin{longtable}{@{}p{0.14\linewidth} p{0.14\linewidth} r r r r r r@{}}
+\caption{All seed-level metrics.}\label{tab:all-seeds}\\
+\toprule
+method & split & seed & success\_rate & false\_recovery\_rate & mean\_corrections & mean\_diagnostic\_steps & goal\_accuracy\_rate \\
+\midrule
+\endfirsthead
+\toprule
+method & split & seed & success\_rate & false\_recovery\_rate & mean\_corrections & mean\_diagnostic\_steps & goal\_accuracy\_rate \\
+\midrule
+\endhead
+branch aware recovery v4 & adversarial hint shift & 0.000 & 0.667 & 0.333 & 3.000 & 3.000 & 1.000 \\
+branch aware recovery v4 & adversarial hint shift & 1.000 & 0.500 & 0.500 & 3.500 & 3.000 & 1.000 \\
+branch aware recovery v4 & adversarial hint shift & 2.000 & 0.500 & 0.500 & 3.500 & 3.000 & 0.833 \\
+branch aware recovery v4 & adversarial hint shift & 3.000 & 0.500 & 0.500 & 3.333 & 3.000 & 1.000 \\
+branch aware recovery v4 & adversarial hint shift & 4.000 & 0.833 & 0.167 & 2.833 & 3.000 & 1.000 \\
+branch aware recovery v4 & adversarial hint shift & 5.000 & 0.333 & 0.667 & 3.167 & 3.000 & 1.000 \\
+branch aware recovery v4 & adversarial hint shift & 6.000 & 0.167 & 0.833 & 4.167 & 3.000 & 0.833 \\
+branch aware recovery v4 & adversarial hint shift & 7.000 & 0.333 & 0.667 & 3.667 & 3.000 & 0.833 \\
+branch aware recovery v4 & ambiguous nonverbal correction & 0.000 & 1.000 & 0.000 & 1.000 & 3.000 & 1.000 \\
+branch aware recovery v4 & ambiguous nonverbal correction & 1.000 & 1.000 & 0.000 & 1.667 & 3.000 & 1.000 \\
+branch aware recovery v4 & ambiguous nonverbal correction & 2.000 & 1.000 & 0.000 & 1.500 & 3.000 & 1.000 \\
+branch aware recovery v4 & ambiguous nonverbal correction & 3.000 & 1.000 & 0.000 & 1.500 & 3.000 & 1.000 \\
+branch aware recovery v4 & ambiguous nonverbal correction & 4.000 & 1.000 & 0.000 & 1.333 & 3.000 & 1.000 \\
+branch aware recovery v4 & ambiguous nonverbal correction & 5.000 & 1.000 & 0.000 & 1.500 & 3.000 & 1.000 \\
+branch aware recovery v4 & ambiguous nonverbal correction & 6.000 & 1.000 & 0.000 & 1.667 & 3.000 & 1.000 \\
+branch aware recovery v4 & ambiguous nonverbal correction & 7.000 & 1.000 & 0.000 & 1.000 & 3.000 & 1.000 \\
+branch aware recovery v4 & combined extreme stress & 0.000 & 0.333 & 0.667 & 2.667 & 3.000 & 1.000 \\
+branch aware recovery v4 & combined extreme stress & 1.000 & 0.000 & 1.000 & 3.333 & 3.000 & 0.833 \\
+branch aware recovery v4 & combined extreme stress & 2.000 & 0.500 & 0.500 & 3.000 & 3.000 & 0.833 \\
+branch aware recovery v4 & combined extreme stress & 3.000 & 0.167 & 0.833 & 3.667 & 3.000 & 0.833 \\
+branch aware recovery v4 & combined extreme stress & 4.000 & 0.333 & 0.667 & 3.000 & 3.000 & 0.667 \\
+branch aware recovery v4 & combined extreme stress & 5.000 & 0.167 & 0.833 & 3.833 & 3.000 & 0.667 \\
+branch aware recovery v4 & combined extreme stress & 6.000 & 0.333 & 0.667 & 2.833 & 3.000 & 1.000 \\
+branch aware recovery v4 & combined extreme stress & 7.000 & 0.333 & 0.667 & 2.833 & 3.000 & 0.667 \\
+branch aware recovery v4 & combined stress & 0.000 & 0.833 & 0.167 & 2.000 & 3.000 & 1.000 \\
+branch aware recovery v4 & combined stress & 1.000 & 0.333 & 0.667 & 3.667 & 3.000 & 0.833 \\
+branch aware recovery v4 & combined stress & 2.000 & 1.000 & 0.000 & 2.333 & 3.000 & 1.000 \\
+branch aware recovery v4 & combined stress & 3.000 & 0.667 & 0.333 & 3.167 & 3.000 & 0.833 \\
+branch aware recovery v4 & combined stress & 4.000 & 0.500 & 0.500 & 3.000 & 3.000 & 1.000 \\
+branch aware recovery v4 & combined stress & 5.000 & 0.667 & 0.333 & 2.833 & 3.000 & 0.833 \\
+branch aware recovery v4 & combined stress & 6.000 & 0.333 & 0.667 & 3.333 & 3.000 & 1.000 \\
+branch aware recovery v4 & combined stress & 7.000 & 0.167 & 0.833 & 4.333 & 3.000 & 0.667 \\
+branch aware recovery v4 & conflicting corrections & 0.000 & 0.833 & 0.167 & 2.167 & 3.000 & 1.000 \\
+branch aware recovery v4 & conflicting corrections & 1.000 & 0.833 & 0.167 & 2.500 & 3.000 & 1.000 \\
+branch aware recovery v4 & conflicting corrections & 2.000 & 0.833 & 0.167 & 2.500 & 3.000 & 1.000 \\
+branch aware recovery v4 & conflicting corrections & 3.000 & 0.667 & 0.333 & 2.833 & 3.000 & 1.000 \\
+branch aware recovery v4 & conflicting corrections & 4.000 & 0.833 & 0.167 & 2.500 & 3.000 & 1.000 \\
+branch aware recovery v4 & conflicting corrections & 5.000 & 0.833 & 0.167 & 2.000 & 3.000 & 1.000 \\
+branch aware recovery v4 & conflicting corrections & 6.000 & 0.667 & 0.333 & 3.167 & 3.000 & 0.833 \\
+branch aware recovery v4 & conflicting corrections & 7.000 & 0.667 & 0.333 & 2.667 & 3.000 & 0.833 \\
+branch aware recovery v4 & correction dropout burst & 0.000 & 0.500 & 0.500 & 3.167 & 3.000 & 0.833 \\
+branch aware recovery v4 & correction dropout burst & 1.000 & 0.667 & 0.333 & 2.667 & 3.000 & 0.833 \\
+branch aware recovery v4 & correction dropout burst & 2.000 & 0.500 & 0.500 & 2.833 & 3.000 & 1.000 \\
+branch aware recovery v4 & correction dropout burst & 3.000 & 0.500 & 0.500 & 3.500 & 3.000 & 0.833 \\
+branch aware recovery v4 & correction dropout burst & 4.000 & 0.333 & 0.667 & 3.333 & 3.000 & 1.000 \\
+branch aware recovery v4 & correction dropout burst & 5.000 & 0.500 & 0.500 & 3.000 & 3.000 & 0.833 \\
+branch aware recovery v4 & correction dropout burst & 6.000 & 0.500 & 0.500 & 3.000 & 3.000 & 1.000 \\
+branch aware recovery v4 & correction dropout burst & 7.000 & 0.333 & 0.667 & 3.000 & 3.000 & 0.833 \\
+branch aware recovery v4 & delayed correction & 0.000 & 1.000 & 0.000 & 1.500 & 3.000 & 1.000 \\
+branch aware recovery v4 & delayed correction & 1.000 & 0.833 & 0.167 & 1.833 & 3.000 & 1.000 \\
+branch aware recovery v4 & delayed correction & 2.000 & 0.833 & 0.167 & 2.000 & 3.000 & 1.000 \\
+branch aware recovery v4 & delayed correction & 3.000 & 0.833 & 0.167 & 1.500 & 3.000 & 1.000 \\
+branch aware recovery v4 & delayed correction & 4.000 & 0.667 & 0.333 & 2.000 & 3.000 & 1.000 \\
+branch aware recovery v4 & delayed correction & 5.000 & 0.667 & 0.333 & 1.667 & 3.000 & 1.000 \\
+branch aware recovery v4 & delayed correction & 6.000 & 0.667 & 0.333 & 2.333 & 3.000 & 1.000 \\
+branch aware recovery v4 & delayed correction & 7.000 & 0.500 & 0.500 & 2.500 & 3.000 & 1.000 \\
+branch aware recovery v4 & embodiment control loss & 0.000 & 0.667 & 0.333 & 2.333 & 3.000 & 0.833 \\
+branch aware recovery v4 & embodiment control loss & 1.000 & 0.667 & 0.333 & 2.167 & 3.000 & 1.000 \\
+branch aware recovery v4 & embodiment control loss & 2.000 & 0.667 & 0.333 & 1.833 & 3.000 & 1.000 \\
+branch aware recovery v4 & embodiment control loss & 3.000 & 0.667 & 0.333 & 2.167 & 3.000 & 1.000 \\
+branch aware recovery v4 & embodiment control loss & 4.000 & 0.500 & 0.333 & 2.333 & 3.000 & 0.833 \\
+branch aware recovery v4 & embodiment control loss & 5.000 & 0.500 & 0.500 & 2.500 & 3.000 & 1.000 \\
+branch aware recovery v4 & embodiment control loss & 6.000 & 0.667 & 0.333 & 2.667 & 3.000 & 0.833 \\
+branch aware recovery v4 & embodiment control loss & 7.000 & 0.500 & 0.333 & 2.500 & 3.000 & 0.833 \\
+branch aware recovery v4 & embodiment shift & 0.000 & 0.833 & 0.167 & 1.333 & 3.000 & 0.833 \\
+branch aware recovery v4 & embodiment shift & 1.000 & 0.500 & 0.500 & 2.667 & 3.000 & 0.833 \\
+branch aware recovery v4 & embodiment shift & 2.000 & 0.833 & 0.167 & 2.000 & 3.000 & 1.000 \\
+branch aware recovery v4 & embodiment shift & 3.000 & 0.833 & 0.167 & 2.500 & 3.000 & 0.833 \\
+branch aware recovery v4 & embodiment shift & 4.000 & 1.000 & 0.000 & 1.167 & 3.000 & 1.000 \\
+branch aware recovery v4 & embodiment shift & 5.000 & 1.000 & 0.000 & 1.833 & 3.000 & 1.000 \\
+branch aware recovery v4 & embodiment shift & 6.000 & 0.833 & 0.167 & 2.500 & 3.000 & 1.000 \\
+branch aware recovery v4 & embodiment shift & 7.000 & 0.833 & 0.167 & 2.500 & 3.000 & 1.000 \\
+branch aware recovery v4 & hidden goal shift & 0.000 & 0.833 & 0.167 & 2.167 & 3.000 & 0.833 \\
+branch aware recovery v4 & hidden goal shift & 1.000 & 1.000 & 0.000 & 2.000 & 3.000 & 1.000 \\
+branch aware recovery v4 & hidden goal shift & 2.000 & 0.667 & 0.333 & 2.500 & 3.000 & 0.667 \\
+branch aware recovery v4 & hidden goal shift & 3.000 & 0.667 & 0.333 & 2.667 & 3.000 & 1.000 \\
+branch aware recovery v4 & hidden goal shift & 4.000 & 0.667 & 0.333 & 2.500 & 3.000 & 0.833 \\
+branch aware recovery v4 & hidden goal shift & 5.000 & 0.667 & 0.333 & 2.833 & 3.000 & 0.833 \\
+branch aware recovery v4 & hidden goal shift & 6.000 & 0.167 & 0.833 & 3.500 & 3.000 & 0.833 \\
+branch aware recovery v4 & hidden goal shift & 7.000 & 0.500 & 0.500 & 3.000 & 3.000 & 0.833 \\
+branch aware recovery v4 & misleading demonstration & 0.000 & 0.833 & 0.167 & 2.167 & 3.000 & 0.833 \\
+branch aware recovery v4 & misleading demonstration & 1.000 & 1.000 & 0.000 & 2.000 & 3.000 & 1.000 \\
+branch aware recovery v4 & misleading demonstration & 2.000 & 0.833 & 0.167 & 2.167 & 3.000 & 1.000 \\
+branch aware recovery v4 & misleading demonstration & 3.000 & 0.833 & 0.167 & 2.000 & 3.000 & 1.000 \\
+branch aware recovery v4 & misleading demonstration & 4.000 & 1.000 & 0.000 & 1.833 & 3.000 & 1.000 \\
+branch aware recovery v4 & misleading demonstration & 5.000 & 0.667 & 0.333 & 2.500 & 3.000 & 1.000 \\
+branch aware recovery v4 & misleading demonstration & 6.000 & 0.833 & 0.167 & 2.000 & 3.000 & 1.000 \\
+branch aware recovery v4 & misleading demonstration & 7.000 & 0.667 & 0.333 & 2.167 & 3.000 & 0.833 \\
+branch aware recovery v4 & near symmetric goals & 0.000 & 0.833 & 0.167 & 2.000 & 3.000 & 1.000 \\
+branch aware recovery v4 & near symmetric goals & 1.000 & 0.500 & 0.500 & 2.333 & 3.000 & 0.667 \\
+branch aware recovery v4 & near symmetric goals & 2.000 & 0.833 & 0.167 & 2.167 & 3.000 & 1.000 \\
+branch aware recovery v4 & near symmetric goals & 3.000 & 0.500 & 0.500 & 2.333 & 3.000 & 0.500 \\
+branch aware recovery v4 & near symmetric goals & 4.000 & 0.667 & 0.333 & 2.333 & 3.000 & 1.000 \\
+branch aware recovery v4 & near symmetric goals & 5.000 & 0.667 & 0.333 & 2.167 & 3.000 & 1.000 \\
+branch aware recovery v4 & near symmetric goals & 6.000 & 0.500 & 0.500 & 2.833 & 3.000 & 0.500 \\
+branch aware recovery v4 & near symmetric goals & 7.000 & 0.833 & 0.167 & 1.833 & 3.000 & 0.833 \\
+branch aware recovery v4 & nominal & 0.000 & 1.000 & 0.000 & 1.000 & 3.000 & 1.000 \\
+branch aware recovery v4 & nominal & 1.000 & 1.000 & 0.000 & 1.000 & 3.000 & 1.000 \\
+branch aware recovery v4 & nominal & 2.000 & 1.000 & 0.000 & 1.000 & 3.000 & 1.000 \\
+branch aware recovery v4 & nominal & 3.000 & 1.000 & 0.000 & 1.000 & 3.000 & 1.000 \\
+branch aware recovery v4 & nominal & 4.000 & 1.000 & 0.000 & 1.000 & 3.000 & 1.000 \\
+branch aware recovery v4 & nominal & 5.000 & 1.000 & 0.000 & 1.000 & 3.000 & 1.000 \\
+branch aware recovery v4 & nominal & 6.000 & 1.000 & 0.000 & 1.000 & 3.000 & 1.000 \\
+branch aware recovery v4 & nominal & 7.000 & 1.000 & 0.000 & 1.000 & 3.000 & 1.000 \\
+branch aware recovery v4 & obstacle induced correction & 0.000 & 0.500 & 0.500 & 2.667 & 3.000 & 0.833 \\
+branch aware recovery v4 & obstacle induced correction & 1.000 & 0.500 & 0.500 & 3.667 & 3.000 & 1.000 \\
+branch aware recovery v4 & obstacle induced correction & 2.000 & 0.667 & 0.333 & 2.333 & 3.000 & 0.833 \\
+branch aware recovery v4 & obstacle induced correction & 3.000 & 1.000 & 0.000 & 2.000 & 3.000 & 1.000 \\
+branch aware recovery v4 & obstacle induced correction & 4.000 & 0.667 & 0.333 & 2.500 & 3.000 & 1.000 \\
+branch aware recovery v4 & obstacle induced correction & 5.000 & 0.833 & 0.167 & 2.667 & 3.000 & 1.000 \\
+branch aware recovery v4 & obstacle induced correction & 6.000 & 0.667 & 0.333 & 3.167 & 3.000 & 1.000 \\
+branch aware recovery v4 & obstacle induced correction & 7.000 & 0.667 & 0.333 & 2.333 & 3.000 & 1.000 \\
+branch aware recovery v4 & sparse correction & 0.000 & 0.667 & 0.333 & 1.500 & 3.000 & 0.667 \\
+branch aware recovery v4 & sparse correction & 1.000 & 0.500 & 0.500 & 1.833 & 3.000 & 0.333 \\
+branch aware recovery v4 & sparse correction & 2.000 & 0.500 & 0.500 & 1.833 & 3.000 & 0.500 \\
+branch aware recovery v4 & sparse correction & 3.000 & 0.833 & 0.167 & 1.500 & 3.000 & 0.833 \\
+branch aware recovery v4 & sparse correction & 4.000 & 0.667 & 0.333 & 1.500 & 3.000 & 0.667 \\
+branch aware recovery v4 & sparse correction & 5.000 & 0.500 & 0.500 & 2.000 & 3.000 & 0.333 \\
+branch aware recovery v4 & sparse correction & 6.000 & 0.500 & 0.500 & 1.833 & 3.000 & 0.500 \\
+branch aware recovery v4 & sparse correction & 7.000 & 0.833 & 0.167 & 1.333 & 3.000 & 0.833 \\
+branch aware recovery v5 & adversarial hint shift & 0.000 & 0.167 & 0.833 & 3.667 & 3.000 & 1.000 \\
+branch aware recovery v5 & adversarial hint shift & 1.000 & 0.500 & 0.500 & 3.000 & 3.000 & 1.000 \\
+branch aware recovery v5 & adversarial hint shift & 2.000 & 0.333 & 0.667 & 3.333 & 3.000 & 1.000 \\
+branch aware recovery v5 & adversarial hint shift & 3.000 & 0.667 & 0.333 & 2.833 & 3.000 & 1.000 \\
+branch aware recovery v5 & adversarial hint shift & 4.000 & 0.333 & 0.667 & 3.500 & 3.000 & 1.000 \\
+branch aware recovery v5 & adversarial hint shift & 5.000 & 0.667 & 0.333 & 2.333 & 3.000 & 1.000 \\
+branch aware recovery v5 & adversarial hint shift & 6.000 & 0.500 & 0.500 & 2.833 & 3.000 & 0.833 \\
+branch aware recovery v5 & adversarial hint shift & 7.000 & 0.500 & 0.333 & 2.667 & 3.000 & 1.000 \\
+branch aware recovery v5 & ambiguous nonverbal correction & 0.000 & 1.000 & 0.000 & 1.000 & 3.000 & 1.000 \\
+branch aware recovery v5 & ambiguous nonverbal correction & 1.000 & 1.000 & 0.000 & 1.000 & 3.000 & 1.000 \\
+branch aware recovery v5 & ambiguous nonverbal correction & 2.000 & 1.000 & 0.000 & 1.333 & 3.000 & 1.000 \\
+branch aware recovery v5 & ambiguous nonverbal correction & 3.000 & 1.000 & 0.000 & 1.667 & 3.000 & 1.000 \\
+branch aware recovery v5 & ambiguous nonverbal correction & 4.000 & 1.000 & 0.000 & 1.000 & 3.000 & 1.000 \\
+branch aware recovery v5 & ambiguous nonverbal correction & 5.000 & 1.000 & 0.000 & 1.000 & 3.000 & 1.000 \\
+branch aware recovery v5 & ambiguous nonverbal correction & 6.000 & 1.000 & 0.000 & 1.333 & 3.000 & 1.000 \\
+branch aware recovery v5 & ambiguous nonverbal correction & 7.000 & 1.000 & 0.000 & 1.000 & 3.000 & 1.000 \\
+branch aware recovery v5 & combined extreme stress & 0.000 & 0.333 & 0.667 & 3.000 & 3.000 & 0.833 \\
+branch aware recovery v5 & combined extreme stress & 1.000 & 0.000 & 1.000 & 3.333 & 3.000 & 1.000 \\
+branch aware recovery v5 & combined extreme stress & 2.000 & 0.333 & 0.667 & 3.000 & 3.000 & 0.667 \\
+branch aware recovery v5 & combined extreme stress & 3.000 & 0.333 & 0.667 & 3.000 & 3.000 & 0.833 \\
+branch aware recovery v5 & combined extreme stress & 4.000 & 0.167 & 0.833 & 3.167 & 3.000 & 0.833 \\
+branch aware recovery v5 & combined extreme stress & 5.000 & 0.333 & 0.667 & 3.000 & 3.000 & 0.667 \\
+branch aware recovery v5 & combined extreme stress & 6.000 & 0.167 & 0.833 & 3.333 & 3.000 & 1.000 \\
+branch aware recovery v5 & combined extreme stress & 7.000 & 0.333 & 0.667 & 2.667 & 3.000 & 0.833 \\
+branch aware recovery v5 & combined stress & 0.000 & 0.500 & 0.500 & 2.667 & 3.000 & 1.000 \\
+branch aware recovery v5 & combined stress & 1.000 & 0.500 & 0.500 & 3.000 & 3.000 & 1.000 \\
+branch aware recovery v5 & combined stress & 2.000 & 0.667 & 0.333 & 3.000 & 3.000 & 1.000 \\
+branch aware recovery v5 & combined stress & 3.000 & 0.333 & 0.667 & 3.167 & 3.000 & 0.833 \\
+branch aware recovery v5 & combined stress & 4.000 & 0.333 & 0.667 & 3.333 & 3.000 & 0.833 \\
+branch aware recovery v5 & combined stress & 5.000 & 0.667 & 0.333 & 3.000 & 3.000 & 0.833 \\
+branch aware recovery v5 & combined stress & 6.000 & 0.667 & 0.333 & 3.333 & 3.000 & 0.667 \\
+branch aware recovery v5 & combined stress & 7.000 & 0.500 & 0.500 & 3.500 & 3.000 & 0.667 \\
+branch aware recovery v5 & conflicting corrections & 0.000 & 0.833 & 0.167 & 2.167 & 3.000 & 1.000 \\
+branch aware recovery v5 & conflicting corrections & 1.000 & 0.667 & 0.333 & 2.500 & 3.000 & 1.000 \\
+branch aware recovery v5 & conflicting corrections & 2.000 & 1.000 & 0.000 & 2.000 & 3.000 & 1.000 \\
+branch aware recovery v5 & conflicting corrections & 3.000 & 0.667 & 0.333 & 2.833 & 3.000 & 0.833 \\
+branch aware recovery v5 & conflicting corrections & 4.000 & 0.500 & 0.500 & 2.833 & 3.000 & 1.000 \\
+branch aware recovery v5 & conflicting corrections & 5.000 & 0.667 & 0.333 & 2.333 & 3.000 & 1.000 \\
+branch aware recovery v5 & conflicting corrections & 6.000 & 0.667 & 0.333 & 3.000 & 3.000 & 1.000 \\
+branch aware recovery v5 & conflicting corrections & 7.000 & 0.667 & 0.333 & 2.333 & 3.000 & 1.000 \\
+branch aware recovery v5 & correction dropout burst & 0.000 & 0.500 & 0.500 & 3.333 & 3.000 & 0.667 \\
+branch aware recovery v5 & correction dropout burst & 1.000 & 0.333 & 0.667 & 3.000 & 3.000 & 1.000 \\
+branch aware recovery v5 & correction dropout burst & 2.000 & 0.333 & 0.667 & 3.000 & 3.000 & 0.833 \\
+branch aware recovery v5 & correction dropout burst & 3.000 & 0.000 & 1.000 & 4.167 & 3.000 & 0.833 \\
+branch aware recovery v5 & correction dropout burst & 4.000 & 0.500 & 0.500 & 3.000 & 3.000 & 0.833 \\
+branch aware recovery v5 & correction dropout burst & 5.000 & 0.667 & 0.333 & 2.167 & 3.000 & 1.000 \\
+branch aware recovery v5 & correction dropout burst & 6.000 & 0.333 & 0.667 & 3.667 & 3.000 & 0.833 \\
+branch aware recovery v5 & correction dropout burst & 7.000 & 0.500 & 0.500 & 2.833 & 3.000 & 0.833 \\
+branch aware recovery v5 & delayed correction & 0.000 & 0.667 & 0.333 & 2.333 & 3.000 & 1.000 \\
+branch aware recovery v5 & delayed correction & 1.000 & 1.000 & 0.000 & 1.500 & 3.000 & 1.000 \\
+branch aware recovery v5 & delayed correction & 2.000 & 0.500 & 0.500 & 2.167 & 3.000 & 1.000 \\
+branch aware recovery v5 & delayed correction & 3.000 & 0.333 & 0.667 & 2.333 & 3.000 & 0.833 \\
+branch aware recovery v5 & delayed correction & 4.000 & 0.833 & 0.167 & 1.500 & 3.000 & 1.000 \\
+branch aware recovery v5 & delayed correction & 5.000 & 0.667 & 0.333 & 2.167 & 3.000 & 1.000 \\
+branch aware recovery v5 & delayed correction & 6.000 & 0.667 & 0.333 & 1.833 & 3.000 & 1.000 \\
+branch aware recovery v5 & delayed correction & 7.000 & 0.667 & 0.333 & 2.000 & 3.000 & 0.833 \\
+branch aware recovery v5 & embodiment control loss & 0.000 & 0.500 & 0.333 & 2.500 & 3.000 & 1.000 \\
+branch aware recovery v5 & embodiment control loss & 1.000 & 1.000 & 0.000 & 2.167 & 3.000 & 1.000 \\
+branch aware recovery v5 & embodiment control loss & 2.000 & 0.667 & 0.333 & 2.333 & 3.000 & 0.833 \\
+branch aware recovery v5 & embodiment control loss & 3.000 & 0.500 & 0.500 & 2.667 & 3.000 & 1.000 \\
+branch aware recovery v5 & embodiment control loss & 4.000 & 0.667 & 0.333 & 1.833 & 3.000 & 0.667 \\
+branch aware recovery v5 & embodiment control loss & 5.000 & 0.500 & 0.500 & 2.333 & 3.000 & 0.667 \\
+branch aware recovery v5 & embodiment control loss & 6.000 & 0.500 & 0.500 & 2.500 & 3.000 & 0.667 \\
+branch aware recovery v5 & embodiment control loss & 7.000 & 0.167 & 0.500 & 2.333 & 3.000 & 0.833 \\
+branch aware recovery v5 & embodiment shift & 0.000 & 0.833 & 0.167 & 1.333 & 3.000 & 0.833 \\
+branch aware recovery v5 & embodiment shift & 1.000 & 0.833 & 0.167 & 2.167 & 3.000 & 0.833 \\
+branch aware recovery v5 & embodiment shift & 2.000 & 1.000 & 0.000 & 1.833 & 3.000 & 1.000 \\
+branch aware recovery v5 & embodiment shift & 3.000 & 0.667 & 0.333 & 2.333 & 3.000 & 1.000 \\
+branch aware recovery v5 & embodiment shift & 4.000 & 1.000 & 0.000 & 1.333 & 3.000 & 1.000 \\
+branch aware recovery v5 & embodiment shift & 5.000 & 1.000 & 0.000 & 1.167 & 3.000 & 1.000 \\
+branch aware recovery v5 & embodiment shift & 6.000 & 1.000 & 0.000 & 1.500 & 3.000 & 1.000 \\
+branch aware recovery v5 & embodiment shift & 7.000 & 0.667 & 0.333 & 2.333 & 3.000 & 0.833 \\
+branch aware recovery v5 & hidden goal shift & 0.000 & 0.833 & 0.167 & 2.167 & 3.000 & 1.000 \\
+branch aware recovery v5 & hidden goal shift & 1.000 & 1.000 & 0.000 & 2.000 & 3.000 & 1.000 \\
+branch aware recovery v5 & hidden goal shift & 2.000 & 0.667 & 0.333 & 2.333 & 3.000 & 0.833 \\
+branch aware recovery v5 & hidden goal shift & 3.000 & 0.833 & 0.167 & 2.333 & 3.000 & 0.833 \\
+branch aware recovery v5 & hidden goal shift & 4.000 & 0.500 & 0.500 & 2.500 & 3.000 & 0.833 \\
+branch aware recovery v5 & hidden goal shift & 5.000 & 0.833 & 0.167 & 2.000 & 3.000 & 1.000 \\
+branch aware recovery v5 & hidden goal shift & 6.000 & 0.167 & 0.833 & 3.333 & 3.000 & 0.500 \\
+branch aware recovery v5 & hidden goal shift & 7.000 & 0.667 & 0.333 & 2.833 & 3.000 & 0.833 \\
+branch aware recovery v5 & misleading demonstration & 0.000 & 0.833 & 0.167 & 2.167 & 3.000 & 0.833 \\
+branch aware recovery v5 & misleading demonstration & 1.000 & 0.667 & 0.333 & 2.167 & 3.000 & 1.000 \\
+branch aware recovery v5 & misleading demonstration & 2.000 & 0.833 & 0.167 & 2.167 & 3.000 & 1.000 \\
+branch aware recovery v5 & misleading demonstration & 3.000 & 0.667 & 0.333 & 2.500 & 3.000 & 0.833 \\
+branch aware recovery v5 & misleading demonstration & 4.000 & 0.833 & 0.167 & 1.667 & 3.000 & 1.000 \\
+branch aware recovery v5 & misleading demonstration & 5.000 & 0.667 & 0.333 & 2.167 & 3.000 & 0.833 \\
+branch aware recovery v5 & misleading demonstration & 6.000 & 1.000 & 0.000 & 1.500 & 3.000 & 1.000 \\
+branch aware recovery v5 & misleading demonstration & 7.000 & 0.667 & 0.333 & 2.167 & 3.000 & 0.833 \\
+branch aware recovery v5 & near symmetric goals & 0.000 & 0.667 & 0.333 & 2.000 & 3.000 & 0.833 \\
+branch aware recovery v5 & near symmetric goals & 1.000 & 0.333 & 0.667 & 2.500 & 3.000 & 1.000 \\
+branch aware recovery v5 & near symmetric goals & 2.000 & 1.000 & 0.000 & 2.000 & 3.000 & 1.000 \\
+branch aware recovery v5 & near symmetric goals & 3.000 & 0.667 & 0.333 & 2.333 & 3.000 & 1.000 \\
+branch aware recovery v5 & near symmetric goals & 4.000 & 1.000 & 0.000 & 1.667 & 3.000 & 1.000 \\
+branch aware recovery v5 & near symmetric goals & 5.000 & 0.833 & 0.167 & 2.000 & 3.000 & 1.000 \\
+branch aware recovery v5 & near symmetric goals & 6.000 & 0.667 & 0.333 & 2.167 & 3.000 & 0.833 \\
+branch aware recovery v5 & near symmetric goals & 7.000 & 0.667 & 0.333 & 2.000 & 3.000 & 0.667 \\
+branch aware recovery v5 & nominal & 0.000 & 1.000 & 0.000 & 1.000 & 3.000 & 1.000 \\
+branch aware recovery v5 & nominal & 1.000 & 1.000 & 0.000 & 1.000 & 3.000 & 1.000 \\
+branch aware recovery v5 & nominal & 2.000 & 1.000 & 0.000 & 1.000 & 3.000 & 1.000 \\
+branch aware recovery v5 & nominal & 3.000 & 1.000 & 0.000 & 1.000 & 3.000 & 1.000 \\
+branch aware recovery v5 & nominal & 4.000 & 1.000 & 0.000 & 1.000 & 3.000 & 1.000 \\
+branch aware recovery v5 & nominal & 5.000 & 1.000 & 0.000 & 1.000 & 3.000 & 1.000 \\
+branch aware recovery v5 & nominal & 6.000 & 1.000 & 0.000 & 1.000 & 3.000 & 1.000 \\
+branch aware recovery v5 & nominal & 7.000 & 1.000 & 0.000 & 1.000 & 3.000 & 1.000 \\
+branch aware recovery v5 & obstacle induced correction & 0.000 & 0.333 & 0.667 & 2.833 & 3.000 & 0.833 \\
+branch aware recovery v5 & obstacle induced correction & 1.000 & 0.500 & 0.500 & 3.000 & 3.000 & 1.000 \\
+branch aware recovery v5 & obstacle induced correction & 2.000 & 0.667 & 0.333 & 2.167 & 3.000 & 1.000 \\
+branch aware recovery v5 & obstacle induced correction & 3.000 & 0.667 & 0.333 & 2.667 & 3.000 & 0.833 \\
+branch aware recovery v5 & obstacle induced correction & 4.000 & 0.500 & 0.500 & 3.000 & 3.000 & 1.000 \\
+branch aware recovery v5 & obstacle induced correction & 5.000 & 0.667 & 0.333 & 2.000 & 3.000 & 1.000 \\
+branch aware recovery v5 & obstacle induced correction & 6.000 & 0.667 & 0.333 & 2.833 & 3.000 & 1.000 \\
+branch aware recovery v5 & obstacle induced correction & 7.000 & 0.667 & 0.333 & 2.333 & 3.000 & 1.000 \\
+branch aware recovery v5 & sparse correction & 0.000 & 0.500 & 0.500 & 1.500 & 3.000 & 0.500 \\
+branch aware recovery v5 & sparse correction & 1.000 & 0.667 & 0.333 & 1.833 & 3.000 & 0.500 \\
+branch aware recovery v5 & sparse correction & 2.000 & 0.333 & 0.667 & 1.667 & 3.000 & 0.333 \\
+branch aware recovery v5 & sparse correction & 3.000 & 0.667 & 0.333 & 1.500 & 3.000 & 0.667 \\
+branch aware recovery v5 & sparse correction & 4.000 & 0.333 & 0.667 & 1.667 & 3.000 & 0.333 \\
+branch aware recovery v5 & sparse correction & 5.000 & 0.500 & 0.667 & 1.833 & 3.000 & 0.333 \\
+branch aware recovery v5 & sparse correction & 6.000 & 0.833 & 0.167 & 1.667 & 3.000 & 0.833 \\
+branch aware recovery v5 & sparse correction & 7.000 & 0.833 & 0.167 & 1.333 & 3.000 & 0.833 \\
+conformal risk filter & adversarial hint shift & 0.000 & 0.500 & 0.333 & 4.000 & 3.000 & 1.000 \\
+conformal risk filter & adversarial hint shift & 1.000 & 0.500 & 0.500 & 3.167 & 3.000 & 1.000 \\
+conformal risk filter & adversarial hint shift & 2.000 & 0.500 & 0.500 & 3.167 & 3.000 & 1.000 \\
+conformal risk filter & adversarial hint shift & 3.000 & 0.833 & 0.167 & 2.500 & 3.000 & 1.000 \\
+conformal risk filter & adversarial hint shift & 4.000 & 0.333 & 0.667 & 3.667 & 3.000 & 1.000 \\
+conformal risk filter & adversarial hint shift & 5.000 & 0.667 & 0.333 & 2.833 & 3.000 & 1.000 \\
+conformal risk filter & adversarial hint shift & 6.000 & 0.333 & 0.667 & 3.000 & 3.000 & 0.667 \\
+conformal risk filter & adversarial hint shift & 7.000 & 0.333 & 0.667 & 3.167 & 3.000 & 1.000 \\
+conformal risk filter & ambiguous nonverbal correction & 0.000 & 1.000 & 0.000 & 1.000 & 3.000 & 1.000 \\
+conformal risk filter & ambiguous nonverbal correction & 1.000 & 1.000 & 0.000 & 1.500 & 3.000 & 1.000 \\
+conformal risk filter & ambiguous nonverbal correction & 2.000 & 1.000 & 0.000 & 1.000 & 3.000 & 1.000 \\
+conformal risk filter & ambiguous nonverbal correction & 3.000 & 1.000 & 0.000 & 1.500 & 3.000 & 1.000 \\
+conformal risk filter & ambiguous nonverbal correction & 4.000 & 1.000 & 0.000 & 1.333 & 3.000 & 1.000 \\
+conformal risk filter & ambiguous nonverbal correction & 5.000 & 1.000 & 0.000 & 1.167 & 3.000 & 1.000 \\
+conformal risk filter & ambiguous nonverbal correction & 6.000 & 1.000 & 0.000 & 1.000 & 3.000 & 1.000 \\
+conformal risk filter & ambiguous nonverbal correction & 7.000 & 1.000 & 0.000 & 1.167 & 3.000 & 1.000 \\
+conformal risk filter & combined extreme stress & 0.000 & 0.167 & 0.833 & 3.333 & 3.000 & 0.833 \\
+conformal risk filter & combined extreme stress & 1.000 & 0.667 & 0.333 & 2.667 & 3.000 & 1.000 \\
+conformal risk filter & combined extreme stress & 2.000 & 0.333 & 0.667 & 3.167 & 3.000 & 1.000 \\
+conformal risk filter & combined extreme stress & 3.000 & 0.500 & 0.500 & 2.833 & 3.000 & 1.000 \\
+conformal risk filter & combined extreme stress & 4.000 & 0.000 & 1.000 & 3.500 & 3.000 & 0.833 \\
+conformal risk filter & combined extreme stress & 5.000 & 0.333 & 0.667 & 3.667 & 3.000 & 0.833 \\
+conformal risk filter & combined extreme stress & 6.000 & 0.167 & 0.833 & 3.000 & 3.000 & 1.000 \\
+conformal risk filter & combined extreme stress & 7.000 & 0.167 & 0.833 & 3.167 & 3.000 & 0.833 \\
+conformal risk filter & combined stress & 0.000 & 0.500 & 0.500 & 2.500 & 3.000 & 1.000 \\
+conformal risk filter & combined stress & 1.000 & 0.500 & 0.333 & 3.333 & 3.000 & 1.000 \\
+conformal risk filter & combined stress & 2.000 & 0.833 & 0.167 & 2.500 & 3.000 & 1.000 \\
+conformal risk filter & combined stress & 3.000 & 0.833 & 0.167 & 2.667 & 3.000 & 1.000 \\
+conformal risk filter & combined stress & 4.000 & 0.667 & 0.333 & 2.833 & 3.000 & 0.833 \\
+conformal risk filter & combined stress & 5.000 & 0.667 & 0.333 & 2.833 & 3.000 & 1.000 \\
+conformal risk filter & combined stress & 6.000 & 0.667 & 0.333 & 3.000 & 3.000 & 1.000 \\
+conformal risk filter & combined stress & 7.000 & 0.333 & 0.667 & 4.167 & 3.000 & 1.000 \\
+conformal risk filter & conflicting corrections & 0.000 & 0.667 & 0.333 & 2.333 & 3.000 & 0.833 \\
+conformal risk filter & conflicting corrections & 1.000 & 0.833 & 0.167 & 2.833 & 3.000 & 0.833 \\
+conformal risk filter & conflicting corrections & 2.000 & 0.833 & 0.167 & 2.167 & 3.000 & 1.000 \\
+conformal risk filter & conflicting corrections & 3.000 & 0.667 & 0.333 & 2.833 & 3.000 & 1.000 \\
+conformal risk filter & conflicting corrections & 4.000 & 0.833 & 0.167 & 2.000 & 3.000 & 1.000 \\
+conformal risk filter & conflicting corrections & 5.000 & 0.667 & 0.333 & 2.833 & 3.000 & 1.000 \\
+conformal risk filter & conflicting corrections & 6.000 & 0.667 & 0.333 & 2.833 & 3.000 & 0.833 \\
+conformal risk filter & conflicting corrections & 7.000 & 0.833 & 0.167 & 2.833 & 3.000 & 1.000 \\
+conformal risk filter & correction dropout burst & 0.000 & 0.333 & 0.667 & 3.500 & 3.000 & 0.833 \\
+conformal risk filter & correction dropout burst & 1.000 & 0.167 & 0.833 & 3.833 & 3.000 & 1.000 \\
+conformal risk filter & correction dropout burst & 2.000 & 0.333 & 0.667 & 3.500 & 3.000 & 0.667 \\
+conformal risk filter & correction dropout burst & 3.000 & 0.333 & 0.667 & 4.167 & 3.000 & 1.000 \\
+conformal risk filter & correction dropout burst & 4.000 & 0.500 & 0.500 & 3.167 & 3.000 & 0.833 \\
+conformal risk filter & correction dropout burst & 5.000 & 0.833 & 0.167 & 2.500 & 3.000 & 0.833 \\
+conformal risk filter & correction dropout burst & 6.000 & 0.667 & 0.333 & 2.667 & 3.000 & 1.000 \\
+conformal risk filter & correction dropout burst & 7.000 & 0.500 & 0.500 & 2.667 & 3.000 & 1.000 \\
+conformal risk filter & delayed correction & 0.000 & 0.833 & 0.167 & 2.333 & 3.000 & 1.000 \\
+conformal risk filter & delayed correction & 1.000 & 0.667 & 0.167 & 2.500 & 3.000 & 1.000 \\
+conformal risk filter & delayed correction & 2.000 & 0.833 & 0.167 & 2.333 & 3.000 & 1.000 \\
+conformal risk filter & delayed correction & 3.000 & 1.000 & 0.000 & 1.667 & 3.000 & 1.000 \\
+conformal risk filter & delayed correction & 4.000 & 0.833 & 0.167 & 1.667 & 3.000 & 1.000 \\
+conformal risk filter & delayed correction & 5.000 & 0.833 & 0.167 & 1.833 & 3.000 & 0.833 \\
+conformal risk filter & delayed correction & 6.000 & 0.833 & 0.167 & 1.667 & 3.000 & 1.000 \\
+conformal risk filter & delayed correction & 7.000 & 0.667 & 0.333 & 1.833 & 3.000 & 1.000 \\
+conformal risk filter & embodiment control loss & 0.000 & 0.667 & 0.167 & 2.167 & 3.000 & 0.833 \\
+conformal risk filter & embodiment control loss & 1.000 & 0.833 & 0.167 & 2.167 & 3.000 & 1.000 \\
+conformal risk filter & embodiment control loss & 2.000 & 0.833 & 0.167 & 1.500 & 3.000 & 1.000 \\
+conformal risk filter & embodiment control loss & 3.000 & 0.833 & 0.167 & 2.167 & 3.000 & 1.000 \\
+conformal risk filter & embodiment control loss & 4.000 & 0.667 & 0.333 & 2.000 & 3.000 & 1.000 \\
+conformal risk filter & embodiment control loss & 5.000 & 0.667 & 0.333 & 2.167 & 3.000 & 0.833 \\
+conformal risk filter & embodiment control loss & 6.000 & 0.333 & 0.667 & 2.833 & 3.000 & 1.000 \\
+conformal risk filter & embodiment control loss & 7.000 & 0.500 & 0.333 & 2.500 & 3.000 & 0.833 \\
+conformal risk filter & embodiment shift & 0.000 & 0.833 & 0.167 & 1.333 & 3.000 & 0.833 \\
+conformal risk filter & embodiment shift & 1.000 & 0.833 & 0.167 & 2.167 & 3.000 & 0.833 \\
+conformal risk filter & embodiment shift & 2.000 & 0.667 & 0.333 & 1.833 & 3.000 & 1.000 \\
+conformal risk filter & embodiment shift & 3.000 & 0.833 & 0.167 & 2.000 & 3.000 & 1.000 \\
+conformal risk filter & embodiment shift & 4.000 & 0.833 & 0.000 & 1.667 & 3.000 & 0.833 \\
+conformal risk filter & embodiment shift & 5.000 & 1.000 & 0.000 & 1.333 & 3.000 & 1.000 \\
+conformal risk filter & embodiment shift & 6.000 & 1.000 & 0.000 & 1.667 & 3.000 & 1.000 \\
+conformal risk filter & embodiment shift & 7.000 & 0.667 & 0.333 & 2.667 & 3.000 & 1.000 \\
+conformal risk filter & hidden goal shift & 0.000 & 0.833 & 0.167 & 2.167 & 3.000 & 1.000 \\
+conformal risk filter & hidden goal shift & 1.000 & 1.000 & 0.000 & 2.333 & 3.000 & 1.000 \\
+conformal risk filter & hidden goal shift & 2.000 & 1.000 & 0.000 & 1.667 & 3.000 & 1.000 \\
+conformal risk filter & hidden goal shift & 3.000 & 1.000 & 0.000 & 2.167 & 3.000 & 1.000 \\
+conformal risk filter & hidden goal shift & 4.000 & 0.833 & 0.167 & 2.000 & 3.000 & 1.000 \\
+conformal risk filter & hidden goal shift & 5.000 & 0.833 & 0.000 & 2.333 & 3.000 & 1.000 \\
+conformal risk filter & hidden goal shift & 6.000 & 0.500 & 0.500 & 2.833 & 3.000 & 0.667 \\
+conformal risk filter & hidden goal shift & 7.000 & 0.833 & 0.167 & 2.667 & 3.000 & 1.000 \\
+conformal risk filter & misleading demonstration & 0.000 & 0.833 & 0.167 & 2.167 & 3.000 & 0.833 \\
+conformal risk filter & misleading demonstration & 1.000 & 1.000 & 0.000 & 2.333 & 3.000 & 1.000 \\
+conformal risk filter & misleading demonstration & 2.000 & 1.000 & 0.000 & 2.000 & 3.000 & 1.000 \\
+conformal risk filter & misleading demonstration & 3.000 & 0.833 & 0.167 & 2.000 & 3.000 & 1.000 \\
+conformal risk filter & misleading demonstration & 4.000 & 1.000 & 0.000 & 1.500 & 3.000 & 1.000 \\
+conformal risk filter & misleading demonstration & 5.000 & 1.000 & 0.000 & 2.000 & 3.000 & 1.000 \\
+conformal risk filter & misleading demonstration & 6.000 & 1.000 & 0.000 & 1.667 & 3.000 & 1.000 \\
+conformal risk filter & misleading demonstration & 7.000 & 0.667 & 0.333 & 2.333 & 3.000 & 0.833 \\
+conformal risk filter & near symmetric goals & 0.000 & 0.667 & 0.333 & 2.167 & 3.000 & 1.000 \\
+conformal risk filter & near symmetric goals & 1.000 & 0.667 & 0.333 & 2.167 & 3.000 & 1.000 \\
+conformal risk filter & near symmetric goals & 2.000 & 1.000 & 0.000 & 2.000 & 3.000 & 1.000 \\
+conformal risk filter & near symmetric goals & 3.000 & 0.667 & 0.333 & 2.667 & 3.000 & 0.833 \\
+conformal risk filter & near symmetric goals & 4.000 & 1.000 & 0.000 & 1.833 & 3.000 & 1.000 \\
+conformal risk filter & near symmetric goals & 5.000 & 1.000 & 0.000 & 1.667 & 3.000 & 1.000 \\
+conformal risk filter & near symmetric goals & 6.000 & 0.667 & 0.333 & 2.000 & 3.000 & 0.667 \\
+conformal risk filter & near symmetric goals & 7.000 & 0.833 & 0.167 & 2.000 & 3.000 & 0.833 \\
+conformal risk filter & nominal & 0.000 & 1.000 & 0.000 & 1.000 & 3.000 & 1.000 \\
+conformal risk filter & nominal & 1.000 & 1.000 & 0.000 & 1.000 & 3.000 & 1.000 \\
+conformal risk filter & nominal & 2.000 & 1.000 & 0.000 & 1.167 & 3.000 & 1.000 \\
+conformal risk filter & nominal & 3.000 & 1.000 & 0.000 & 1.167 & 3.000 & 1.000 \\
+conformal risk filter & nominal & 4.000 & 1.000 & 0.000 & 1.000 & 3.000 & 1.000 \\
+conformal risk filter & nominal & 5.000 & 1.000 & 0.000 & 1.000 & 3.000 & 1.000 \\
+conformal risk filter & nominal & 6.000 & 1.000 & 0.000 & 1.000 & 3.000 & 1.000 \\
+conformal risk filter & nominal & 7.000 & 1.000 & 0.000 & 1.000 & 3.000 & 1.000 \\
+conformal risk filter & obstacle induced correction & 0.000 & 0.833 & 0.167 & 3.000 & 3.000 & 1.000 \\
+conformal risk filter & obstacle induced correction & 1.000 & 0.667 & 0.333 & 3.000 & 3.000 & 1.000 \\
+conformal risk filter & obstacle induced correction & 2.000 & 1.000 & 0.000 & 1.500 & 3.000 & 1.000 \\
+conformal risk filter & obstacle induced correction & 3.000 & 0.833 & 0.000 & 2.500 & 3.000 & 1.000 \\
+conformal risk filter & obstacle induced correction & 4.000 & 0.667 & 0.333 & 3.333 & 3.000 & 0.833 \\
+conformal risk filter & obstacle induced correction & 5.000 & 0.667 & 0.333 & 2.167 & 3.000 & 1.000 \\
+conformal risk filter & obstacle induced correction & 6.000 & 0.333 & 0.667 & 3.167 & 3.000 & 1.000 \\
+conformal risk filter & obstacle induced correction & 7.000 & 0.667 & 0.167 & 2.833 & 3.000 & 1.000 \\
+conformal risk filter & sparse correction & 0.000 & 0.500 & 0.500 & 2.000 & 3.000 & 0.500 \\
+conformal risk filter & sparse correction & 1.000 & 0.667 & 0.333 & 2.000 & 3.000 & 0.667 \\
+conformal risk filter & sparse correction & 2.000 & 0.333 & 0.667 & 1.833 & 3.000 & 0.333 \\
+conformal risk filter & sparse correction & 3.000 & 0.833 & 0.167 & 1.667 & 3.000 & 0.833 \\
+conformal risk filter & sparse correction & 4.000 & 0.500 & 0.500 & 1.833 & 3.000 & 0.500 \\
+conformal risk filter & sparse correction & 5.000 & 0.833 & 0.167 & 1.833 & 3.000 & 0.833 \\
+conformal risk filter & sparse correction & 6.000 & 0.500 & 0.500 & 1.667 & 3.000 & 0.500 \\
+conformal risk filter & sparse correction & 7.000 & 0.833 & 0.167 & 2.000 & 3.000 & 0.833 \\
+correction bayes filter & adversarial hint shift & 0.000 & 0.500 & 0.333 & 2.833 & 0.000 & 1.000 \\
+correction bayes filter & adversarial hint shift & 1.000 & 0.667 & 0.333 & 2.167 & 0.000 & 1.000 \\
+correction bayes filter & adversarial hint shift & 2.000 & 0.333 & 0.667 & 2.667 & 0.000 & 0.833 \\
+correction bayes filter & adversarial hint shift & 3.000 & 0.667 & 0.333 & 2.167 & 0.000 & 1.000 \\
+correction bayes filter & adversarial hint shift & 4.000 & 0.500 & 0.500 & 2.833 & 0.000 & 1.000 \\
+correction bayes filter & adversarial hint shift & 5.000 & 0.667 & 0.333 & 2.167 & 0.000 & 1.000 \\
+correction bayes filter & adversarial hint shift & 6.000 & 0.500 & 0.500 & 2.667 & 0.000 & 0.833 \\
+correction bayes filter & adversarial hint shift & 7.000 & 0.667 & 0.333 & 2.333 & 0.000 & 0.833 \\
+correction bayes filter & ambiguous nonverbal correction & 0.000 & 1.000 & 0.000 & 1.333 & 0.000 & 1.000 \\
+correction bayes filter & ambiguous nonverbal correction & 1.000 & 1.000 & 0.000 & 1.333 & 0.000 & 1.000 \\
+correction bayes filter & ambiguous nonverbal correction & 2.000 & 1.000 & 0.000 & 0.833 & 0.000 & 1.000 \\
+correction bayes filter & ambiguous nonverbal correction & 3.000 & 1.000 & 0.000 & 0.667 & 0.000 & 1.000 \\
+correction bayes filter & ambiguous nonverbal correction & 4.000 & 1.000 & 0.000 & 1.500 & 0.000 & 1.000 \\
+correction bayes filter & ambiguous nonverbal correction & 5.000 & 1.000 & 0.000 & 0.833 & 0.000 & 1.000 \\
+correction bayes filter & ambiguous nonverbal correction & 6.000 & 1.000 & 0.000 & 0.667 & 0.000 & 1.000 \\
+correction bayes filter & ambiguous nonverbal correction & 7.000 & 1.000 & 0.000 & 0.833 & 0.000 & 1.000 \\
+correction bayes filter & combined extreme stress & 0.000 & 0.167 & 0.833 & 3.167 & 0.000 & 1.000 \\
+correction bayes filter & combined extreme stress & 1.000 & 0.333 & 0.667 & 2.500 & 0.000 & 0.833 \\
+correction bayes filter & combined extreme stress & 2.000 & 0.500 & 0.500 & 2.333 & 0.000 & 0.833 \\
+correction bayes filter & combined extreme stress & 3.000 & 0.500 & 0.500 & 1.833 & 0.000 & 1.000 \\
+correction bayes filter & combined extreme stress & 4.000 & 0.167 & 0.833 & 2.833 & 0.000 & 0.667 \\
+correction bayes filter & combined extreme stress & 5.000 & 0.333 & 0.667 & 2.500 & 0.000 & 0.833 \\
+correction bayes filter & combined extreme stress & 6.000 & 0.333 & 0.667 & 2.667 & 0.000 & 1.000 \\
+correction bayes filter & combined extreme stress & 7.000 & 0.500 & 0.500 & 1.667 & 0.000 & 1.000 \\
+correction bayes filter & combined stress & 0.000 & 0.833 & 0.167 & 2.167 & 0.000 & 1.000 \\
+correction bayes filter & combined stress & 1.000 & 0.500 & 0.333 & 2.500 & 0.000 & 1.000 \\
+correction bayes filter & combined stress & 2.000 & 1.000 & 0.000 & 2.333 & 0.000 & 1.000 \\
+correction bayes filter & combined stress & 3.000 & 0.500 & 0.500 & 2.333 & 0.000 & 1.000 \\
+correction bayes filter & combined stress & 4.000 & 0.833 & 0.167 & 2.167 & 0.000 & 1.000 \\
+correction bayes filter & combined stress & 5.000 & 0.833 & 0.167 & 2.333 & 0.000 & 0.833 \\
+correction bayes filter & combined stress & 6.000 & 0.333 & 0.667 & 2.833 & 0.000 & 1.000 \\
+correction bayes filter & combined stress & 7.000 & 0.833 & 0.167 & 2.667 & 0.000 & 0.833 \\
+correction bayes filter & conflicting corrections & 0.000 & 0.833 & 0.167 & 1.667 & 0.000 & 1.000 \\
+correction bayes filter & conflicting corrections & 1.000 & 0.667 & 0.333 & 2.667 & 0.000 & 1.000 \\
+correction bayes filter & conflicting corrections & 2.000 & 0.833 & 0.167 & 2.167 & 0.000 & 1.000 \\
+correction bayes filter & conflicting corrections & 3.000 & 0.667 & 0.333 & 2.833 & 0.000 & 0.833 \\
+correction bayes filter & conflicting corrections & 4.000 & 0.833 & 0.167 & 2.167 & 0.000 & 1.000 \\
+correction bayes filter & conflicting corrections & 5.000 & 0.833 & 0.167 & 1.500 & 0.000 & 1.000 \\
+correction bayes filter & conflicting corrections & 6.000 & 0.500 & 0.333 & 2.333 & 0.000 & 0.833 \\
+correction bayes filter & conflicting corrections & 7.000 & 0.833 & 0.167 & 2.333 & 0.000 & 0.833 \\
+correction bayes filter & correction dropout burst & 0.000 & 0.333 & 0.667 & 3.333 & 0.000 & 0.833 \\
+correction bayes filter & correction dropout burst & 1.000 & 0.500 & 0.500 & 2.667 & 0.000 & 1.000 \\
+correction bayes filter & correction dropout burst & 2.000 & 0.333 & 0.667 & 2.833 & 0.000 & 0.833 \\
+correction bayes filter & correction dropout burst & 3.000 & 0.500 & 0.500 & 2.333 & 0.000 & 1.000 \\
+correction bayes filter & correction dropout burst & 4.000 & 0.500 & 0.500 & 3.167 & 0.000 & 1.000 \\
+correction bayes filter & correction dropout burst & 5.000 & 0.833 & 0.167 & 2.000 & 0.000 & 0.833 \\
+correction bayes filter & correction dropout burst & 6.000 & 0.667 & 0.333 & 2.333 & 0.000 & 1.000 \\
+correction bayes filter & correction dropout burst & 7.000 & 0.500 & 0.500 & 1.833 & 0.000 & 1.000 \\
+correction bayes filter & delayed correction & 0.000 & 0.833 & 0.167 & 1.833 & 0.000 & 1.000 \\
+correction bayes filter & delayed correction & 1.000 & 0.833 & 0.167 & 1.333 & 0.000 & 1.000 \\
+correction bayes filter & delayed correction & 2.000 & 0.500 & 0.500 & 2.333 & 0.000 & 1.000 \\
+correction bayes filter & delayed correction & 3.000 & 0.833 & 0.167 & 2.000 & 0.000 & 1.000 \\
+correction bayes filter & delayed correction & 4.000 & 0.333 & 0.667 & 2.500 & 0.000 & 1.000 \\
+correction bayes filter & delayed correction & 5.000 & 0.667 & 0.333 & 2.000 & 0.000 & 1.000 \\
+correction bayes filter & delayed correction & 6.000 & 0.667 & 0.333 & 2.333 & 0.000 & 1.000 \\
+correction bayes filter & delayed correction & 7.000 & 0.500 & 0.500 & 2.500 & 0.000 & 1.000 \\
+correction bayes filter & embodiment control loss & 0.000 & 0.667 & 0.167 & 2.167 & 0.000 & 0.833 \\
+correction bayes filter & embodiment control loss & 1.000 & 0.833 & 0.000 & 1.667 & 0.000 & 1.000 \\
+correction bayes filter & embodiment control loss & 2.000 & 0.833 & 0.167 & 1.167 & 0.000 & 1.000 \\
+correction bayes filter & embodiment control loss & 3.000 & 0.667 & 0.167 & 1.667 & 0.000 & 1.000 \\
+correction bayes filter & embodiment control loss & 4.000 & 0.667 & 0.333 & 1.667 & 0.000 & 1.000 \\
+correction bayes filter & embodiment control loss & 5.000 & 0.667 & 0.333 & 1.833 & 0.000 & 1.000 \\
+correction bayes filter & embodiment control loss & 6.000 & 0.333 & 0.667 & 2.833 & 0.000 & 1.000 \\
+correction bayes filter & embodiment control loss & 7.000 & 0.333 & 0.500 & 2.167 & 0.000 & 0.833 \\
+correction bayes filter & embodiment shift & 0.000 & 0.833 & 0.167 & 1.000 & 0.000 & 1.000 \\
+correction bayes filter & embodiment shift & 1.000 & 0.833 & 0.167 & 1.833 & 0.000 & 1.000 \\
+correction bayes filter & embodiment shift & 2.000 & 0.833 & 0.167 & 1.833 & 0.000 & 1.000 \\
+correction bayes filter & embodiment shift & 3.000 & 0.833 & 0.167 & 1.667 & 0.000 & 1.000 \\
+correction bayes filter & embodiment shift & 4.000 & 1.000 & 0.000 & 1.000 & 0.000 & 1.000 \\
+correction bayes filter & embodiment shift & 5.000 & 1.000 & 0.000 & 0.833 & 0.000 & 1.000 \\
+correction bayes filter & embodiment shift & 6.000 & 1.000 & 0.000 & 1.500 & 0.000 & 1.000 \\
+correction bayes filter & embodiment shift & 7.000 & 1.000 & 0.000 & 1.833 & 0.000 & 1.000 \\
+correction bayes filter & hidden goal shift & 0.000 & 1.000 & 0.000 & 1.667 & 0.000 & 1.000 \\
+correction bayes filter & hidden goal shift & 1.000 & 0.833 & 0.167 & 1.500 & 0.000 & 1.000 \\
+correction bayes filter & hidden goal shift & 2.000 & 0.833 & 0.167 & 1.500 & 0.000 & 0.833 \\
+correction bayes filter & hidden goal shift & 3.000 & 1.000 & 0.000 & 1.833 & 0.000 & 1.000 \\
+correction bayes filter & hidden goal shift & 4.000 & 1.000 & 0.000 & 1.667 & 0.000 & 1.000 \\
+correction bayes filter & hidden goal shift & 5.000 & 1.000 & 0.000 & 0.667 & 0.000 & 1.000 \\
+correction bayes filter & hidden goal shift & 6.000 & 0.500 & 0.500 & 2.333 & 0.000 & 0.833 \\
+correction bayes filter & hidden goal shift & 7.000 & 0.833 & 0.167 & 1.667 & 0.000 & 1.000 \\
+correction bayes filter & misleading demonstration & 0.000 & 0.833 & 0.167 & 2.333 & 0.000 & 0.833 \\
+correction bayes filter & misleading demonstration & 1.000 & 1.000 & 0.000 & 1.667 & 0.000 & 1.000 \\
+correction bayes filter & misleading demonstration & 2.000 & 0.833 & 0.167 & 1.667 & 0.000 & 1.000 \\
+correction bayes filter & misleading demonstration & 3.000 & 0.667 & 0.333 & 2.167 & 0.000 & 0.833 \\
+correction bayes filter & misleading demonstration & 4.000 & 1.000 & 0.000 & 1.833 & 0.000 & 1.000 \\
+correction bayes filter & misleading demonstration & 5.000 & 0.667 & 0.333 & 2.333 & 0.000 & 1.000 \\
+correction bayes filter & misleading demonstration & 6.000 & 1.000 & 0.000 & 1.667 & 0.000 & 1.000 \\
+correction bayes filter & misleading demonstration & 7.000 & 0.833 & 0.167 & 1.500 & 0.000 & 1.000 \\
+correction bayes filter & near symmetric goals & 0.000 & 0.667 & 0.333 & 1.833 & 0.000 & 1.000 \\
+correction bayes filter & near symmetric goals & 1.000 & 0.667 & 0.333 & 1.667 & 0.000 & 0.833 \\
+correction bayes filter & near symmetric goals & 2.000 & 1.000 & 0.000 & 1.333 & 0.000 & 1.000 \\
+correction bayes filter & near symmetric goals & 3.000 & 0.667 & 0.333 & 2.333 & 0.000 & 1.000 \\
+correction bayes filter & near symmetric goals & 4.000 & 1.000 & 0.000 & 1.167 & 0.000 & 1.000 \\
+correction bayes filter & near symmetric goals & 5.000 & 1.000 & 0.000 & 1.333 & 0.000 & 1.000 \\
+correction bayes filter & near symmetric goals & 6.000 & 0.500 & 0.500 & 2.500 & 0.000 & 0.667 \\
+correction bayes filter & near symmetric goals & 7.000 & 0.833 & 0.167 & 2.000 & 0.000 & 1.000 \\
+correction bayes filter & nominal & 0.000 & 1.000 & 0.000 & 0.333 & 0.000 & 1.000 \\
+correction bayes filter & nominal & 1.000 & 1.000 & 0.000 & 0.333 & 0.000 & 1.000 \\
+correction bayes filter & nominal & 2.000 & 1.000 & 0.000 & 0.500 & 0.000 & 1.000 \\
+correction bayes filter & nominal & 3.000 & 1.000 & 0.000 & 0.333 & 0.000 & 1.000 \\
+correction bayes filter & nominal & 4.000 & 1.000 & 0.000 & 0.167 & 0.000 & 1.000 \\
+correction bayes filter & nominal & 5.000 & 1.000 & 0.000 & 0.333 & 0.000 & 1.000 \\
+correction bayes filter & nominal & 6.000 & 1.000 & 0.000 & 0.167 & 0.000 & 1.000 \\
+correction bayes filter & nominal & 7.000 & 1.000 & 0.000 & 0.167 & 0.000 & 1.000 \\
+correction bayes filter & obstacle induced correction & 0.000 & 0.500 & 0.500 & 2.333 & 0.000 & 1.000 \\
+correction bayes filter & obstacle induced correction & 1.000 & 0.667 & 0.333 & 2.500 & 0.000 & 1.000 \\
+correction bayes filter & obstacle induced correction & 2.000 & 0.833 & 0.167 & 1.167 & 0.000 & 1.000 \\
+correction bayes filter & obstacle induced correction & 3.000 & 0.833 & 0.167 & 1.500 & 0.000 & 1.000 \\
+correction bayes filter & obstacle induced correction & 4.000 & 0.500 & 0.500 & 2.667 & 0.000 & 1.000 \\
+correction bayes filter & obstacle induced correction & 5.000 & 0.667 & 0.333 & 2.000 & 0.000 & 1.000 \\
+correction bayes filter & obstacle induced correction & 6.000 & 0.500 & 0.500 & 2.500 & 0.000 & 1.000 \\
+correction bayes filter & obstacle induced correction & 7.000 & 0.667 & 0.333 & 1.500 & 0.000 & 1.000 \\
+correction bayes filter & sparse correction & 0.000 & 0.500 & 0.500 & 1.667 & 0.000 & 0.667 \\
+correction bayes filter & sparse correction & 1.000 & 0.333 & 0.667 & 1.667 & 0.000 & 0.667 \\
+correction bayes filter & sparse correction & 2.000 & 0.667 & 0.333 & 1.167 & 0.000 & 0.667 \\
+correction bayes filter & sparse correction & 3.000 & 0.667 & 0.333 & 1.167 & 0.000 & 0.667 \\
+correction bayes filter & sparse correction & 4.000 & 0.167 & 0.833 & 1.667 & 0.000 & 0.667 \\
+correction bayes filter & sparse correction & 5.000 & 0.667 & 0.500 & 1.833 & 0.000 & 0.667 \\
+correction bayes filter & sparse correction & 6.000 & 0.500 & 0.500 & 1.500 & 0.000 & 0.667 \\
+correction bayes filter & sparse correction & 7.000 & 0.333 & 0.667 & 1.833 & 0.000 & 0.333 \\
+ensemble uncertainty planner & adversarial hint shift & 0.000 & 0.333 & 0.667 & 3.667 & 3.000 & 0.833 \\
+ensemble uncertainty planner & adversarial hint shift & 1.000 & 0.833 & 0.167 & 2.667 & 3.000 & 1.000 \\
+ensemble uncertainty planner & adversarial hint shift & 2.000 & 0.500 & 0.500 & 3.000 & 3.000 & 1.000 \\
+ensemble uncertainty planner & adversarial hint shift & 3.000 & 0.667 & 0.333 & 2.667 & 3.000 & 0.833 \\
+ensemble uncertainty planner & adversarial hint shift & 4.000 & 0.667 & 0.333 & 3.167 & 3.000 & 1.000 \\
+ensemble uncertainty planner & adversarial hint shift & 5.000 & 0.333 & 0.667 & 3.167 & 3.000 & 0.833 \\
+ensemble uncertainty planner & adversarial hint shift & 6.000 & 0.333 & 0.667 & 3.667 & 3.000 & 0.667 \\
+ensemble uncertainty planner & adversarial hint shift & 7.000 & 0.333 & 0.667 & 3.500 & 3.000 & 0.833 \\
+ensemble uncertainty planner & ambiguous nonverbal correction & 0.000 & 1.000 & 0.000 & 1.167 & 3.000 & 1.000 \\
+ensemble uncertainty planner & ambiguous nonverbal correction & 1.000 & 1.000 & 0.000 & 1.333 & 3.000 & 1.000 \\
+ensemble uncertainty planner & ambiguous nonverbal correction & 2.000 & 1.000 & 0.000 & 1.167 & 3.000 & 1.000 \\
+ensemble uncertainty planner & ambiguous nonverbal correction & 3.000 & 1.000 & 0.000 & 1.333 & 3.000 & 1.000 \\
+ensemble uncertainty planner & ambiguous nonverbal correction & 4.000 & 1.000 & 0.000 & 1.500 & 3.000 & 1.000 \\
+ensemble uncertainty planner & ambiguous nonverbal correction & 5.000 & 1.000 & 0.000 & 1.000 & 3.000 & 1.000 \\
+ensemble uncertainty planner & ambiguous nonverbal correction & 6.000 & 1.000 & 0.000 & 1.000 & 3.000 & 1.000 \\
+ensemble uncertainty planner & ambiguous nonverbal correction & 7.000 & 1.000 & 0.000 & 1.333 & 3.000 & 1.000 \\
+ensemble uncertainty planner & combined extreme stress & 0.000 & 0.333 & 0.667 & 3.167 & 3.000 & 0.500 \\
+ensemble uncertainty planner & combined extreme stress & 1.000 & 0.333 & 0.667 & 3.333 & 3.000 & 0.667 \\
+ensemble uncertainty planner & combined extreme stress & 2.000 & 0.667 & 0.333 & 2.000 & 3.000 & 1.000 \\
+ensemble uncertainty planner & combined extreme stress & 3.000 & 0.500 & 0.500 & 3.000 & 3.000 & 1.000 \\
+ensemble uncertainty planner & combined extreme stress & 4.000 & 0.333 & 0.667 & 3.000 & 3.000 & 0.833 \\
+ensemble uncertainty planner & combined extreme stress & 5.000 & 0.500 & 0.500 & 3.333 & 3.000 & 0.833 \\
+ensemble uncertainty planner & combined extreme stress & 6.000 & 0.167 & 0.833 & 3.500 & 3.000 & 0.833 \\
+ensemble uncertainty planner & combined extreme stress & 7.000 & 0.667 & 0.333 & 2.667 & 3.000 & 0.833 \\
+ensemble uncertainty planner & combined stress & 0.000 & 0.500 & 0.500 & 2.667 & 3.000 & 1.000 \\
+ensemble uncertainty planner & combined stress & 1.000 & 0.667 & 0.167 & 3.000 & 3.000 & 1.000 \\
+ensemble uncertainty planner & combined stress & 2.000 & 1.000 & 0.000 & 2.333 & 3.000 & 1.000 \\
+ensemble uncertainty planner & combined stress & 3.000 & 0.333 & 0.667 & 3.833 & 3.000 & 1.000 \\
+ensemble uncertainty planner & combined stress & 4.000 & 0.833 & 0.167 & 2.667 & 3.000 & 1.000 \\
+ensemble uncertainty planner & combined stress & 5.000 & 0.333 & 0.667 & 3.667 & 3.000 & 0.833 \\
+ensemble uncertainty planner & combined stress & 6.000 & 0.333 & 0.667 & 3.167 & 3.000 & 0.833 \\
+ensemble uncertainty planner & combined stress & 7.000 & 0.167 & 0.833 & 4.167 & 3.000 & 0.667 \\
+ensemble uncertainty planner & conflicting corrections & 0.000 & 0.667 & 0.333 & 2.500 & 3.000 & 0.833 \\
+ensemble uncertainty planner & conflicting corrections & 1.000 & 0.667 & 0.333 & 3.000 & 3.000 & 1.000 \\
+ensemble uncertainty planner & conflicting corrections & 2.000 & 1.000 & 0.000 & 2.333 & 3.000 & 1.000 \\
+ensemble uncertainty planner & conflicting corrections & 3.000 & 0.833 & 0.167 & 2.667 & 3.000 & 1.000 \\
+ensemble uncertainty planner & conflicting corrections & 4.000 & 0.667 & 0.333 & 2.833 & 3.000 & 1.000 \\
+ensemble uncertainty planner & conflicting corrections & 5.000 & 0.500 & 0.500 & 2.500 & 3.000 & 1.000 \\
+ensemble uncertainty planner & conflicting corrections & 6.000 & 0.667 & 0.500 & 3.167 & 3.000 & 0.833 \\
+ensemble uncertainty planner & conflicting corrections & 7.000 & 0.667 & 0.333 & 3.167 & 3.000 & 1.000 \\
+ensemble uncertainty planner & correction dropout burst & 0.000 & 0.333 & 0.667 & 3.833 & 3.000 & 1.000 \\
+ensemble uncertainty planner & correction dropout burst & 1.000 & 0.333 & 0.667 & 3.667 & 3.000 & 0.833 \\
+ensemble uncertainty planner & correction dropout burst & 2.000 & 0.333 & 0.667 & 3.500 & 3.000 & 1.000 \\
+ensemble uncertainty planner & correction dropout burst & 3.000 & 0.000 & 1.000 & 4.000 & 3.000 & 0.667 \\
+ensemble uncertainty planner & correction dropout burst & 4.000 & 0.667 & 0.333 & 3.000 & 3.000 & 1.000 \\
+ensemble uncertainty planner & correction dropout burst & 5.000 & 0.833 & 0.167 & 2.167 & 3.000 & 1.000 \\
+ensemble uncertainty planner & correction dropout burst & 6.000 & 0.333 & 0.667 & 3.000 & 3.000 & 0.833 \\
+ensemble uncertainty planner & correction dropout burst & 7.000 & 0.500 & 0.500 & 3.000 & 3.000 & 0.833 \\
+ensemble uncertainty planner & delayed correction & 0.000 & 1.000 & 0.000 & 1.500 & 3.000 & 1.000 \\
+ensemble uncertainty planner & delayed correction & 1.000 & 0.833 & 0.000 & 2.167 & 3.000 & 1.000 \\
+ensemble uncertainty planner & delayed correction & 2.000 & 0.667 & 0.333 & 2.667 & 3.000 & 1.000 \\
+ensemble uncertainty planner & delayed correction & 3.000 & 0.833 & 0.167 & 2.167 & 3.000 & 1.000 \\
+ensemble uncertainty planner & delayed correction & 4.000 & 0.500 & 0.500 & 1.833 & 3.000 & 1.000 \\
+ensemble uncertainty planner & delayed correction & 5.000 & 1.000 & 0.000 & 1.333 & 3.000 & 1.000 \\
+ensemble uncertainty planner & delayed correction & 6.000 & 0.667 & 0.333 & 2.000 & 3.000 & 1.000 \\
+ensemble uncertainty planner & delayed correction & 7.000 & 0.833 & 0.167 & 1.667 & 3.000 & 1.000 \\
+ensemble uncertainty planner & embodiment control loss & 0.000 & 0.500 & 0.500 & 2.667 & 3.000 & 1.000 \\
+ensemble uncertainty planner & embodiment control loss & 1.000 & 0.667 & 0.333 & 2.167 & 3.000 & 1.000 \\
+ensemble uncertainty planner & embodiment control loss & 2.000 & 0.667 & 0.333 & 1.833 & 3.000 & 1.000 \\
+ensemble uncertainty planner & embodiment control loss & 3.000 & 0.667 & 0.333 & 2.500 & 3.000 & 1.000 \\
+ensemble uncertainty planner & embodiment control loss & 4.000 & 0.667 & 0.333 & 2.167 & 3.000 & 1.000 \\
+ensemble uncertainty planner & embodiment control loss & 5.000 & 0.500 & 0.500 & 2.500 & 3.000 & 0.833 \\
+ensemble uncertainty planner & embodiment control loss & 6.000 & 0.333 & 0.667 & 3.000 & 3.000 & 0.833 \\
+ensemble uncertainty planner & embodiment control loss & 7.000 & 0.500 & 0.500 & 3.000 & 3.000 & 1.000 \\
+ensemble uncertainty planner & embodiment shift & 0.000 & 0.833 & 0.167 & 1.333 & 3.000 & 1.000 \\
+ensemble uncertainty planner & embodiment shift & 1.000 & 0.833 & 0.167 & 2.333 & 3.000 & 0.833 \\
+ensemble uncertainty planner & embodiment shift & 2.000 & 0.833 & 0.167 & 1.833 & 3.000 & 1.000 \\
+ensemble uncertainty planner & embodiment shift & 3.000 & 0.833 & 0.167 & 2.167 & 3.000 & 1.000 \\
+ensemble uncertainty planner & embodiment shift & 4.000 & 0.833 & 0.167 & 1.833 & 3.000 & 0.833 \\
+ensemble uncertainty planner & embodiment shift & 5.000 & 0.833 & 0.167 & 1.333 & 3.000 & 1.000 \\
+ensemble uncertainty planner & embodiment shift & 6.000 & 1.000 & 0.000 & 1.333 & 3.000 & 1.000 \\
+ensemble uncertainty planner & embodiment shift & 7.000 & 0.833 & 0.167 & 2.500 & 3.000 & 0.833 \\
+ensemble uncertainty planner & hidden goal shift & 0.000 & 0.833 & 0.167 & 2.500 & 3.000 & 1.000 \\
+ensemble uncertainty planner & hidden goal shift & 1.000 & 1.000 & 0.000 & 1.667 & 3.000 & 1.000 \\
+ensemble uncertainty planner & hidden goal shift & 2.000 & 1.000 & 0.000 & 1.667 & 3.000 & 1.000 \\
+ensemble uncertainty planner & hidden goal shift & 3.000 & 0.667 & 0.333 & 2.667 & 3.000 & 0.833 \\
+ensemble uncertainty planner & hidden goal shift & 4.000 & 0.833 & 0.167 & 2.167 & 3.000 & 0.833 \\
+ensemble uncertainty planner & hidden goal shift & 5.000 & 0.667 & 0.333 & 2.000 & 3.000 & 0.833 \\
+ensemble uncertainty planner & hidden goal shift & 6.000 & 0.333 & 0.667 & 3.000 & 3.000 & 0.833 \\
+ensemble uncertainty planner & hidden goal shift & 7.000 & 0.833 & 0.167 & 2.667 & 3.000 & 0.833 \\
+ensemble uncertainty planner & misleading demonstration & 0.000 & 0.833 & 0.167 & 2.167 & 3.000 & 0.833 \\
+ensemble uncertainty planner & misleading demonstration & 1.000 & 1.000 & 0.000 & 1.833 & 3.000 & 1.000 \\
+ensemble uncertainty planner & misleading demonstration & 2.000 & 1.000 & 0.000 & 1.833 & 3.000 & 1.000 \\
+ensemble uncertainty planner & misleading demonstration & 3.000 & 0.667 & 0.333 & 2.333 & 3.000 & 1.000 \\
+ensemble uncertainty planner & misleading demonstration & 4.000 & 0.833 & 0.167 & 1.833 & 3.000 & 1.000 \\
+ensemble uncertainty planner & misleading demonstration & 5.000 & 1.000 & 0.000 & 2.500 & 3.000 & 1.000 \\
+ensemble uncertainty planner & misleading demonstration & 6.000 & 1.000 & 0.000 & 1.333 & 3.000 & 1.000 \\
+ensemble uncertainty planner & misleading demonstration & 7.000 & 0.833 & 0.167 & 2.333 & 3.000 & 0.833 \\
+ensemble uncertainty planner & near symmetric goals & 0.000 & 0.667 & 0.333 & 2.000 & 3.000 & 1.000 \\
+ensemble uncertainty planner & near symmetric goals & 1.000 & 0.500 & 0.500 & 2.667 & 3.000 & 0.833 \\
+ensemble uncertainty planner & near symmetric goals & 2.000 & 0.667 & 0.333 & 2.333 & 3.000 & 0.833 \\
+ensemble uncertainty planner & near symmetric goals & 3.000 & 0.833 & 0.167 & 2.333 & 3.000 & 0.833 \\
+ensemble uncertainty planner & near symmetric goals & 4.000 & 1.000 & 0.000 & 1.667 & 3.000 & 1.000 \\
+ensemble uncertainty planner & near symmetric goals & 5.000 & 1.000 & 0.000 & 1.833 & 3.000 & 1.000 \\
+ensemble uncertainty planner & near symmetric goals & 6.000 & 0.667 & 0.333 & 2.000 & 3.000 & 0.667 \\
+ensemble uncertainty planner & near symmetric goals & 7.000 & 0.667 & 0.333 & 2.000 & 3.000 & 1.000 \\
+ensemble uncertainty planner & nominal & 0.000 & 1.000 & 0.000 & 1.000 & 3.000 & 1.000 \\
+ensemble uncertainty planner & nominal & 1.000 & 1.000 & 0.000 & 1.000 & 3.000 & 1.000 \\
+ensemble uncertainty planner & nominal & 2.000 & 1.000 & 0.000 & 1.167 & 3.000 & 1.000 \\
+ensemble uncertainty planner & nominal & 3.000 & 1.000 & 0.000 & 1.167 & 3.000 & 1.000 \\
+ensemble uncertainty planner & nominal & 4.000 & 1.000 & 0.000 & 1.000 & 3.000 & 1.000 \\
+ensemble uncertainty planner & nominal & 5.000 & 1.000 & 0.000 & 1.000 & 3.000 & 1.000 \\
+ensemble uncertainty planner & nominal & 6.000 & 1.000 & 0.000 & 1.167 & 3.000 & 1.000 \\
+ensemble uncertainty planner & nominal & 7.000 & 1.000 & 0.000 & 1.167 & 3.000 & 1.000 \\
+ensemble uncertainty planner & obstacle induced correction & 0.000 & 0.667 & 0.333 & 2.333 & 3.000 & 1.000 \\
+ensemble uncertainty planner & obstacle induced correction & 1.000 & 0.667 & 0.333 & 3.000 & 3.000 & 1.000 \\
+ensemble uncertainty planner & obstacle induced correction & 2.000 & 1.000 & 0.000 & 1.667 & 3.000 & 1.000 \\
+ensemble uncertainty planner & obstacle induced correction & 3.000 & 0.833 & 0.167 & 1.833 & 3.000 & 1.000 \\
+ensemble uncertainty planner & obstacle induced correction & 4.000 & 0.500 & 0.500 & 3.000 & 3.000 & 1.000 \\
+ensemble uncertainty planner & obstacle induced correction & 5.000 & 0.667 & 0.333 & 2.167 & 3.000 & 0.833 \\
+ensemble uncertainty planner & obstacle induced correction & 6.000 & 0.500 & 0.500 & 3.000 & 3.000 & 1.000 \\
+ensemble uncertainty planner & obstacle induced correction & 7.000 & 0.833 & 0.167 & 2.667 & 3.000 & 1.000 \\
+ensemble uncertainty planner & sparse correction & 0.000 & 0.333 & 0.667 & 1.833 & 3.000 & 0.333 \\
+ensemble uncertainty planner & sparse correction & 1.000 & 0.833 & 0.167 & 1.667 & 3.000 & 0.833 \\
+ensemble uncertainty planner & sparse correction & 2.000 & 0.167 & 0.833 & 2.000 & 3.000 & 0.167 \\
+ensemble uncertainty planner & sparse correction & 3.000 & 0.833 & 0.167 & 1.667 & 3.000 & 0.833 \\
+ensemble uncertainty planner & sparse correction & 4.000 & 0.500 & 0.500 & 2.000 & 3.000 & 0.500 \\
+ensemble uncertainty planner & sparse correction & 5.000 & 0.333 & 0.667 & 1.833 & 3.000 & 0.333 \\
+ensemble uncertainty planner & sparse correction & 6.000 & 0.833 & 0.167 & 1.500 & 3.000 & 0.833 \\
+ensemble uncertainty planner & sparse correction & 7.000 & 0.833 & 0.167 & 1.833 & 3.000 & 0.833 \\
+hgb goal classifier & adversarial hint shift & 0.000 & 0.333 & 0.667 & 3.500 & 0.000 & 0.667 \\
+hgb goal classifier & adversarial hint shift & 1.000 & 0.667 & 0.333 & 2.500 & 0.000 & 1.000 \\
+hgb goal classifier & adversarial hint shift & 2.000 & 0.500 & 0.500 & 2.500 & 0.000 & 0.833 \\
+hgb goal classifier & adversarial hint shift & 3.000 & 1.000 & 0.000 & 1.500 & 0.000 & 1.000 \\
+hgb goal classifier & adversarial hint shift & 4.000 & 0.500 & 0.500 & 3.000 & 0.000 & 0.833 \\
+hgb goal classifier & adversarial hint shift & 5.000 & 0.500 & 0.500 & 2.500 & 0.000 & 1.000 \\
+hgb goal classifier & adversarial hint shift & 6.000 & 0.500 & 0.500 & 2.833 & 0.000 & 1.000 \\
+hgb goal classifier & adversarial hint shift & 7.000 & 0.333 & 0.667 & 3.333 & 0.000 & 0.833 \\
+hgb goal classifier & ambiguous nonverbal correction & 0.000 & 1.000 & 0.000 & 1.333 & 0.000 & 1.000 \\
+hgb goal classifier & ambiguous nonverbal correction & 1.000 & 0.833 & 0.167 & 1.333 & 0.000 & 1.000 \\
+hgb goal classifier & ambiguous nonverbal correction & 2.000 & 1.000 & 0.000 & 0.833 & 0.000 & 1.000 \\
+hgb goal classifier & ambiguous nonverbal correction & 3.000 & 0.833 & 0.167 & 1.167 & 0.000 & 1.000 \\
+hgb goal classifier & ambiguous nonverbal correction & 4.000 & 1.000 & 0.000 & 1.500 & 0.000 & 1.000 \\
+hgb goal classifier & ambiguous nonverbal correction & 5.000 & 1.000 & 0.000 & 0.833 & 0.000 & 1.000 \\
+hgb goal classifier & ambiguous nonverbal correction & 6.000 & 1.000 & 0.000 & 0.667 & 0.000 & 1.000 \\
+hgb goal classifier & ambiguous nonverbal correction & 7.000 & 1.000 & 0.000 & 1.333 & 0.000 & 1.000 \\
+hgb goal classifier & combined extreme stress & 0.000 & 0.167 & 0.833 & 3.167 & 0.000 & 0.667 \\
+hgb goal classifier & combined extreme stress & 1.000 & 0.500 & 0.500 & 2.667 & 0.000 & 1.000 \\
+hgb goal classifier & combined extreme stress & 2.000 & 0.333 & 0.667 & 2.500 & 0.000 & 1.000 \\
+hgb goal classifier & combined extreme stress & 3.000 & 0.167 & 0.833 & 2.667 & 0.000 & 0.833 \\
+hgb goal classifier & combined extreme stress & 4.000 & 0.167 & 0.833 & 3.000 & 0.000 & 0.833 \\
+hgb goal classifier & combined extreme stress & 5.000 & 0.500 & 0.500 & 2.000 & 0.000 & 0.833 \\
+hgb goal classifier & combined extreme stress & 6.000 & 0.333 & 0.667 & 2.833 & 0.000 & 0.833 \\
+hgb goal classifier & combined extreme stress & 7.000 & 0.167 & 0.833 & 2.667 & 0.000 & 0.833 \\
+hgb goal classifier & combined stress & 0.000 & 0.667 & 0.333 & 2.167 & 0.000 & 0.833 \\
+hgb goal classifier & combined stress & 1.000 & 0.667 & 0.167 & 2.500 & 0.000 & 0.833 \\
+hgb goal classifier & combined stress & 2.000 & 1.000 & 0.000 & 2.000 & 0.000 & 1.000 \\
+hgb goal classifier & combined stress & 3.000 & 0.667 & 0.333 & 2.000 & 0.000 & 0.833 \\
+hgb goal classifier & combined stress & 4.000 & 0.667 & 0.333 & 2.667 & 0.000 & 0.833 \\
+hgb goal classifier & combined stress & 5.000 & 0.667 & 0.333 & 2.500 & 0.000 & 0.833 \\
+hgb goal classifier & combined stress & 6.000 & 0.500 & 0.500 & 2.500 & 0.000 & 0.833 \\
+hgb goal classifier & combined stress & 7.000 & 0.833 & 0.167 & 2.667 & 0.000 & 1.000 \\
+hgb goal classifier & conflicting corrections & 0.000 & 0.667 & 0.333 & 2.000 & 0.000 & 0.833 \\
+hgb goal classifier & conflicting corrections & 1.000 & 0.500 & 0.500 & 2.833 & 0.000 & 1.000 \\
+hgb goal classifier & conflicting corrections & 2.000 & 0.667 & 0.333 & 2.500 & 0.000 & 0.833 \\
+hgb goal classifier & conflicting corrections & 3.000 & 0.667 & 0.333 & 2.500 & 0.000 & 0.833 \\
+hgb goal classifier & conflicting corrections & 4.000 & 0.500 & 0.500 & 2.833 & 0.000 & 0.833 \\
+hgb goal classifier & conflicting corrections & 5.000 & 0.667 & 0.333 & 1.833 & 0.000 & 1.000 \\
+hgb goal classifier & conflicting corrections & 6.000 & 0.500 & 0.500 & 2.167 & 0.000 & 1.000 \\
+hgb goal classifier & conflicting corrections & 7.000 & 0.667 & 0.333 & 3.000 & 0.000 & 0.833 \\
+hgb goal classifier & correction dropout burst & 0.000 & 0.667 & 0.333 & 2.667 & 0.000 & 0.667 \\
+hgb goal classifier & correction dropout burst & 1.000 & 0.333 & 0.667 & 3.500 & 0.000 & 1.000 \\
+hgb goal classifier & correction dropout burst & 2.000 & 0.333 & 0.667 & 3.167 & 0.000 & 0.833 \\
+hgb goal classifier & correction dropout burst & 3.000 & 0.333 & 0.667 & 2.833 & 0.000 & 0.833 \\
+hgb goal classifier & correction dropout burst & 4.000 & 0.333 & 0.667 & 3.333 & 0.000 & 0.667 \\
+hgb goal classifier & correction dropout burst & 5.000 & 0.500 & 0.500 & 2.833 & 0.000 & 0.833 \\
+hgb goal classifier & correction dropout burst & 6.000 & 0.667 & 0.333 & 2.167 & 0.000 & 1.000 \\
+hgb goal classifier & correction dropout burst & 7.000 & 0.500 & 0.500 & 2.333 & 0.000 & 1.000 \\
+hgb goal classifier & delayed correction & 0.000 & 0.333 & 0.667 & 2.500 & 0.000 & 0.833 \\
+hgb goal classifier & delayed correction & 1.000 & 0.667 & 0.333 & 2.000 & 0.000 & 0.833 \\
+hgb goal classifier & delayed correction & 2.000 & 0.500 & 0.500 & 2.333 & 0.000 & 0.833 \\
+hgb goal classifier & delayed correction & 3.000 & 0.500 & 0.500 & 2.000 & 0.000 & 1.000 \\
+hgb goal classifier & delayed correction & 4.000 & 1.000 & 0.000 & 1.333 & 0.000 & 1.000 \\
+hgb goal classifier & delayed correction & 5.000 & 0.833 & 0.167 & 1.833 & 0.000 & 1.000 \\
+hgb goal classifier & delayed correction & 6.000 & 0.667 & 0.333 & 2.167 & 0.000 & 1.000 \\
+hgb goal classifier & delayed correction & 7.000 & 0.667 & 0.333 & 2.333 & 0.000 & 1.000 \\
+hgb goal classifier & embodiment control loss & 0.000 & 0.500 & 0.500 & 2.333 & 0.000 & 0.667 \\
+hgb goal classifier & embodiment control loss & 1.000 & 0.333 & 0.500 & 2.500 & 0.000 & 0.833 \\
+hgb goal classifier & embodiment control loss & 2.000 & 0.833 & 0.167 & 1.000 & 0.000 & 1.000 \\
+hgb goal classifier & embodiment control loss & 3.000 & 1.000 & 0.000 & 1.500 & 0.000 & 1.000 \\
+hgb goal classifier & embodiment control loss & 4.000 & 0.500 & 0.333 & 1.667 & 0.000 & 1.000 \\
+hgb goal classifier & embodiment control loss & 5.000 & 0.667 & 0.333 & 1.667 & 0.000 & 1.000 \\
+hgb goal classifier & embodiment control loss & 6.000 & 0.500 & 0.333 & 2.333 & 0.000 & 0.833 \\
+hgb goal classifier & embodiment control loss & 7.000 & 0.333 & 0.667 & 2.667 & 0.000 & 0.500 \\
+hgb goal classifier & embodiment shift & 0.000 & 0.833 & 0.167 & 1.167 & 0.000 & 1.000 \\
+hgb goal classifier & embodiment shift & 1.000 & 0.500 & 0.500 & 2.333 & 0.000 & 1.000 \\
+hgb goal classifier & embodiment shift & 2.000 & 0.833 & 0.167 & 1.667 & 0.000 & 1.000 \\
+hgb goal classifier & embodiment shift & 3.000 & 0.833 & 0.167 & 1.500 & 0.000 & 1.000 \\
+hgb goal classifier & embodiment shift & 4.000 & 1.000 & 0.000 & 0.833 & 0.000 & 1.000 \\
+hgb goal classifier & embodiment shift & 5.000 & 1.000 & 0.000 & 0.833 & 0.000 & 1.000 \\
+hgb goal classifier & embodiment shift & 6.000 & 1.000 & 0.000 & 1.167 & 0.000 & 1.000 \\
+hgb goal classifier & embodiment shift & 7.000 & 0.500 & 0.500 & 2.500 & 0.000 & 0.833 \\
+hgb goal classifier & hidden goal shift & 0.000 & 0.500 & 0.500 & 2.167 & 0.000 & 0.667 \\
+hgb goal classifier & hidden goal shift & 1.000 & 1.000 & 0.000 & 1.167 & 0.000 & 1.000 \\
+hgb goal classifier & hidden goal shift & 2.000 & 1.000 & 0.000 & 1.333 & 0.000 & 1.000 \\
+hgb goal classifier & hidden goal shift & 3.000 & 0.833 & 0.167 & 2.167 & 0.000 & 1.000 \\
+hgb goal classifier & hidden goal shift & 4.000 & 0.667 & 0.333 & 2.000 & 0.000 & 0.833 \\
+hgb goal classifier & hidden goal shift & 5.000 & 1.000 & 0.000 & 0.667 & 0.000 & 1.000 \\
+hgb goal classifier & hidden goal shift & 6.000 & 0.333 & 0.667 & 2.500 & 0.000 & 0.667 \\
+hgb goal classifier & hidden goal shift & 7.000 & 0.667 & 0.333 & 1.500 & 0.000 & 1.000 \\
+hgb goal classifier & misleading demonstration & 0.000 & 0.833 & 0.167 & 2.333 & 0.000 & 1.000 \\
+hgb goal classifier & misleading demonstration & 1.000 & 0.833 & 0.167 & 2.000 & 0.000 & 1.000 \\
+hgb goal classifier & misleading demonstration & 2.000 & 0.833 & 0.167 & 1.667 & 0.000 & 1.000 \\
+hgb goal classifier & misleading demonstration & 3.000 & 0.667 & 0.333 & 2.167 & 0.000 & 0.833 \\
+hgb goal classifier & misleading demonstration & 4.000 & 0.833 & 0.167 & 2.167 & 0.000 & 0.833 \\
+hgb goal classifier & misleading demonstration & 5.000 & 0.667 & 0.333 & 2.167 & 0.000 & 0.667 \\
+hgb goal classifier & misleading demonstration & 6.000 & 1.000 & 0.000 & 1.500 & 0.000 & 1.000 \\
+hgb goal classifier & misleading demonstration & 7.000 & 0.833 & 0.167 & 1.833 & 0.000 & 0.833 \\
+hgb goal classifier & near symmetric goals & 0.000 & 0.833 & 0.167 & 2.167 & 0.000 & 1.000 \\
+hgb goal classifier & near symmetric goals & 1.000 & 0.833 & 0.167 & 1.667 & 0.000 & 0.833 \\
+hgb goal classifier & near symmetric goals & 2.000 & 0.500 & 0.500 & 2.000 & 0.000 & 0.833 \\
+hgb goal classifier & near symmetric goals & 3.000 & 0.500 & 0.500 & 2.167 & 0.000 & 0.833 \\
+hgb goal classifier & near symmetric goals & 4.000 & 1.000 & 0.000 & 1.167 & 0.000 & 1.000 \\
+hgb goal classifier & near symmetric goals & 5.000 & 1.000 & 0.000 & 1.333 & 0.000 & 1.000 \\
+hgb goal classifier & near symmetric goals & 6.000 & 0.667 & 0.333 & 2.000 & 0.000 & 0.833 \\
+hgb goal classifier & near symmetric goals & 7.000 & 0.500 & 0.500 & 2.333 & 0.000 & 0.667 \\
+hgb goal classifier & nominal & 0.000 & 1.000 & 0.000 & 0.333 & 0.000 & 1.000 \\
+hgb goal classifier & nominal & 1.000 & 1.000 & 0.000 & 0.333 & 0.000 & 1.000 \\
+hgb goal classifier & nominal & 2.000 & 1.000 & 0.000 & 0.667 & 0.000 & 1.000 \\
+hgb goal classifier & nominal & 3.000 & 1.000 & 0.000 & 0.333 & 0.000 & 1.000 \\
+hgb goal classifier & nominal & 4.000 & 1.000 & 0.000 & 0.167 & 0.000 & 1.000 \\
+hgb goal classifier & nominal & 5.000 & 1.000 & 0.000 & 0.333 & 0.000 & 1.000 \\
+hgb goal classifier & nominal & 6.000 & 1.000 & 0.000 & 0.167 & 0.000 & 1.000 \\
+hgb goal classifier & nominal & 7.000 & 1.000 & 0.000 & 0.167 & 0.000 & 1.000 \\
+hgb goal classifier & obstacle induced correction & 0.000 & 0.500 & 0.500 & 2.500 & 0.000 & 1.000 \\
+hgb goal classifier & obstacle induced correction & 1.000 & 0.667 & 0.333 & 2.167 & 0.000 & 1.000 \\
+hgb goal classifier & obstacle induced correction & 2.000 & 0.833 & 0.167 & 1.167 & 0.000 & 1.000 \\
+hgb goal classifier & obstacle induced correction & 3.000 & 0.667 & 0.333 & 1.667 & 0.000 & 1.000 \\
+hgb goal classifier & obstacle induced correction & 4.000 & 0.500 & 0.500 & 2.833 & 0.000 & 0.833 \\
+hgb goal classifier & obstacle induced correction & 5.000 & 0.667 & 0.333 & 2.167 & 0.000 & 1.000 \\
+hgb goal classifier & obstacle induced correction & 6.000 & 0.500 & 0.500 & 2.333 & 0.000 & 0.833 \\
+hgb goal classifier & obstacle induced correction & 7.000 & 0.500 & 0.500 & 2.000 & 0.000 & 1.000 \\
+hgb goal classifier & sparse correction & 0.000 & 0.667 & 0.333 & 1.500 & 0.000 & 0.667 \\
+hgb goal classifier & sparse correction & 1.000 & 0.667 & 0.333 & 1.167 & 0.000 & 0.833 \\
+hgb goal classifier & sparse correction & 2.000 & 0.667 & 0.333 & 1.333 & 0.000 & 0.833 \\
+hgb goal classifier & sparse correction & 3.000 & 0.833 & 0.167 & 1.000 & 0.000 & 0.833 \\
+hgb goal classifier & sparse correction & 4.000 & 0.500 & 0.500 & 1.500 & 0.000 & 0.833 \\
+hgb goal classifier & sparse correction & 5.000 & 0.500 & 0.667 & 1.667 & 0.000 & 0.333 \\
+hgb goal classifier & sparse correction & 6.000 & 1.000 & 0.000 & 1.167 & 0.000 & 1.000 \\
+hgb goal classifier & sparse correction & 7.000 & 0.500 & 0.500 & 1.500 & 0.000 & 0.500 \\
+hmm sequence filter & adversarial hint shift & 0.000 & 0.333 & 0.667 & 3.333 & 0.000 & 1.000 \\
+hmm sequence filter & adversarial hint shift & 1.000 & 0.833 & 0.167 & 2.500 & 0.000 & 1.000 \\
+hmm sequence filter & adversarial hint shift & 2.000 & 0.333 & 0.667 & 2.333 & 0.000 & 1.000 \\
+hmm sequence filter & adversarial hint shift & 3.000 & 0.667 & 0.333 & 2.167 & 0.000 & 0.833 \\
+hmm sequence filter & adversarial hint shift & 4.000 & 0.500 & 0.500 & 2.667 & 0.000 & 1.000 \\
+hmm sequence filter & adversarial hint shift & 5.000 & 0.833 & 0.167 & 2.333 & 0.000 & 1.000 \\
+hmm sequence filter & adversarial hint shift & 6.000 & 0.500 & 0.500 & 2.500 & 0.000 & 1.000 \\
+hmm sequence filter & adversarial hint shift & 7.000 & 0.667 & 0.333 & 2.500 & 0.000 & 0.833 \\
+hmm sequence filter & ambiguous nonverbal correction & 0.000 & 1.000 & 0.000 & 1.333 & 0.000 & 1.000 \\
+hmm sequence filter & ambiguous nonverbal correction & 1.000 & 1.000 & 0.000 & 0.833 & 0.000 & 1.000 \\
+hmm sequence filter & ambiguous nonverbal correction & 2.000 & 1.000 & 0.000 & 1.000 & 0.000 & 1.000 \\
+hmm sequence filter & ambiguous nonverbal correction & 3.000 & 1.000 & 0.000 & 0.667 & 0.000 & 1.000 \\
+hmm sequence filter & ambiguous nonverbal correction & 4.000 & 1.000 & 0.000 & 1.333 & 0.000 & 1.000 \\
+hmm sequence filter & ambiguous nonverbal correction & 5.000 & 1.000 & 0.000 & 1.000 & 0.000 & 1.000 \\
+hmm sequence filter & ambiguous nonverbal correction & 6.000 & 1.000 & 0.000 & 0.667 & 0.000 & 1.000 \\
+hmm sequence filter & ambiguous nonverbal correction & 7.000 & 1.000 & 0.000 & 0.833 & 0.000 & 1.000 \\
+hmm sequence filter & combined extreme stress & 0.000 & 0.333 & 0.667 & 3.000 & 0.000 & 0.833 \\
+hmm sequence filter & combined extreme stress & 1.000 & 0.333 & 0.667 & 2.667 & 0.000 & 1.000 \\
+hmm sequence filter & combined extreme stress & 2.000 & 0.333 & 0.667 & 2.333 & 0.000 & 1.000 \\
+hmm sequence filter & combined extreme stress & 3.000 & 0.333 & 0.667 & 2.167 & 0.000 & 1.000 \\
+hmm sequence filter & combined extreme stress & 4.000 & 0.000 & 1.000 & 3.167 & 0.000 & 0.667 \\
+hmm sequence filter & combined extreme stress & 5.000 & 0.333 & 0.667 & 2.667 & 0.000 & 0.833 \\
+hmm sequence filter & combined extreme stress & 6.000 & 0.333 & 0.667 & 2.833 & 0.000 & 1.000 \\
+hmm sequence filter & combined extreme stress & 7.000 & 0.500 & 0.500 & 1.833 & 0.000 & 0.833 \\
+hmm sequence filter & combined stress & 0.000 & 0.833 & 0.167 & 2.000 & 0.000 & 1.000 \\
+hmm sequence filter & combined stress & 1.000 & 0.500 & 0.333 & 2.333 & 0.000 & 1.000 \\
+hmm sequence filter & combined stress & 2.000 & 1.000 & 0.000 & 2.333 & 0.000 & 1.000 \\
+hmm sequence filter & combined stress & 3.000 & 0.667 & 0.333 & 2.000 & 0.000 & 1.000 \\
+hmm sequence filter & combined stress & 4.000 & 0.833 & 0.167 & 2.000 & 0.000 & 1.000 \\
+hmm sequence filter & combined stress & 5.000 & 0.833 & 0.167 & 2.333 & 0.000 & 1.000 \\
+hmm sequence filter & combined stress & 6.000 & 0.667 & 0.333 & 2.500 & 0.000 & 1.000 \\
+hmm sequence filter & combined stress & 7.000 & 0.500 & 0.500 & 3.000 & 0.000 & 0.833 \\
+hmm sequence filter & conflicting corrections & 0.000 & 0.833 & 0.167 & 1.667 & 0.000 & 1.000 \\
+hmm sequence filter & conflicting corrections & 1.000 & 0.500 & 0.500 & 2.500 & 0.000 & 1.000 \\
+hmm sequence filter & conflicting corrections & 2.000 & 1.000 & 0.000 & 2.167 & 0.000 & 1.000 \\
+hmm sequence filter & conflicting corrections & 3.000 & 0.667 & 0.333 & 2.167 & 0.000 & 1.000 \\
+hmm sequence filter & conflicting corrections & 4.000 & 0.667 & 0.333 & 2.500 & 0.000 & 0.833 \\
+hmm sequence filter & conflicting corrections & 5.000 & 0.833 & 0.167 & 1.500 & 0.000 & 1.000 \\
+hmm sequence filter & conflicting corrections & 6.000 & 0.833 & 0.167 & 1.833 & 0.000 & 1.000 \\
+hmm sequence filter & conflicting corrections & 7.000 & 0.667 & 0.333 & 2.500 & 0.000 & 1.000 \\
+hmm sequence filter & correction dropout burst & 0.000 & 0.333 & 0.667 & 3.000 & 0.000 & 0.833 \\
+hmm sequence filter & correction dropout burst & 1.000 & 0.833 & 0.167 & 2.167 & 0.000 & 1.000 \\
+hmm sequence filter & correction dropout burst & 2.000 & 0.667 & 0.333 & 2.500 & 0.000 & 1.000 \\
+hmm sequence filter & correction dropout burst & 3.000 & 0.500 & 0.500 & 2.333 & 0.000 & 1.000 \\
+hmm sequence filter & correction dropout burst & 4.000 & 0.667 & 0.333 & 2.333 & 0.000 & 1.000 \\
+hmm sequence filter & correction dropout burst & 5.000 & 0.500 & 0.500 & 2.833 & 0.000 & 1.000 \\
+hmm sequence filter & correction dropout burst & 6.000 & 0.500 & 0.500 & 2.333 & 0.000 & 1.000 \\
+hmm sequence filter & correction dropout burst & 7.000 & 0.500 & 0.500 & 2.333 & 0.000 & 1.000 \\
+hmm sequence filter & delayed correction & 0.000 & 1.000 & 0.000 & 1.833 & 0.000 & 1.000 \\
+hmm sequence filter & delayed correction & 1.000 & 1.000 & 0.000 & 1.333 & 0.000 & 1.000 \\
+hmm sequence filter & delayed correction & 2.000 & 0.333 & 0.667 & 2.500 & 0.000 & 1.000 \\
+hmm sequence filter & delayed correction & 3.000 & 1.000 & 0.000 & 1.833 & 0.000 & 1.000 \\
+hmm sequence filter & delayed correction & 4.000 & 0.500 & 0.500 & 2.333 & 0.000 & 1.000 \\
+hmm sequence filter & delayed correction & 5.000 & 0.833 & 0.167 & 1.833 & 0.000 & 1.000 \\
+hmm sequence filter & delayed correction & 6.000 & 0.667 & 0.333 & 2.333 & 0.000 & 1.000 \\
+hmm sequence filter & delayed correction & 7.000 & 0.500 & 0.500 & 2.333 & 0.000 & 1.000 \\
+hmm sequence filter & embodiment control loss & 0.000 & 0.667 & 0.333 & 2.167 & 0.000 & 1.000 \\
+hmm sequence filter & embodiment control loss & 1.000 & 0.500 & 0.000 & 1.667 & 0.000 & 1.000 \\
+hmm sequence filter & embodiment control loss & 2.000 & 0.667 & 0.333 & 1.500 & 0.000 & 1.000 \\
+hmm sequence filter & embodiment control loss & 3.000 & 0.833 & 0.167 & 1.667 & 0.000 & 1.000 \\
+hmm sequence filter & embodiment control loss & 4.000 & 0.667 & 0.333 & 1.833 & 0.000 & 1.000 \\
+hmm sequence filter & embodiment control loss & 5.000 & 0.667 & 0.333 & 1.667 & 0.000 & 1.000 \\
+hmm sequence filter & embodiment control loss & 6.000 & 0.500 & 0.500 & 2.333 & 0.000 & 1.000 \\
+hmm sequence filter & embodiment control loss & 7.000 & 0.333 & 0.500 & 2.500 & 0.000 & 1.000 \\
+hmm sequence filter & embodiment shift & 0.000 & 0.833 & 0.167 & 0.833 & 0.000 & 1.000 \\
+hmm sequence filter & embodiment shift & 1.000 & 0.667 & 0.333 & 1.833 & 0.000 & 1.000 \\
+hmm sequence filter & embodiment shift & 2.000 & 0.667 & 0.333 & 1.833 & 0.000 & 1.000 \\
+hmm sequence filter & embodiment shift & 3.000 & 0.833 & 0.167 & 1.500 & 0.000 & 1.000 \\
+hmm sequence filter & embodiment shift & 4.000 & 1.000 & 0.000 & 0.833 & 0.000 & 1.000 \\
+hmm sequence filter & embodiment shift & 5.000 & 1.000 & 0.000 & 1.167 & 0.000 & 1.000 \\
+hmm sequence filter & embodiment shift & 6.000 & 1.000 & 0.000 & 1.000 & 0.000 & 1.000 \\
+hmm sequence filter & embodiment shift & 7.000 & 0.667 & 0.333 & 2.167 & 0.000 & 1.000 \\
+hmm sequence filter & hidden goal shift & 0.000 & 1.000 & 0.000 & 1.667 & 0.000 & 1.000 \\
+hmm sequence filter & hidden goal shift & 1.000 & 1.000 & 0.000 & 1.000 & 0.000 & 1.000 \\
+hmm sequence filter & hidden goal shift & 2.000 & 0.833 & 0.167 & 2.000 & 0.000 & 1.000 \\
+hmm sequence filter & hidden goal shift & 3.000 & 1.000 & 0.000 & 1.833 & 0.000 & 1.000 \\
+hmm sequence filter & hidden goal shift & 4.000 & 0.833 & 0.167 & 2.000 & 0.000 & 1.000 \\
+hmm sequence filter & hidden goal shift & 5.000 & 1.000 & 0.000 & 0.667 & 0.000 & 1.000 \\
+hmm sequence filter & hidden goal shift & 6.000 & 0.500 & 0.500 & 2.167 & 0.000 & 1.000 \\
+hmm sequence filter & hidden goal shift & 7.000 & 0.833 & 0.167 & 1.500 & 0.000 & 1.000 \\
+hmm sequence filter & misleading demonstration & 0.000 & 1.000 & 0.000 & 2.333 & 0.000 & 1.000 \\
+hmm sequence filter & misleading demonstration & 1.000 & 1.000 & 0.000 & 1.500 & 0.000 & 1.000 \\
+hmm sequence filter & misleading demonstration & 2.000 & 0.667 & 0.333 & 2.167 & 0.000 & 1.000 \\
+hmm sequence filter & misleading demonstration & 3.000 & 0.833 & 0.167 & 1.833 & 0.000 & 0.833 \\
+hmm sequence filter & misleading demonstration & 4.000 & 0.833 & 0.167 & 1.833 & 0.000 & 1.000 \\
+hmm sequence filter & misleading demonstration & 5.000 & 0.667 & 0.333 & 2.167 & 0.000 & 1.000 \\
+hmm sequence filter & misleading demonstration & 6.000 & 1.000 & 0.000 & 1.333 & 0.000 & 1.000 \\
+hmm sequence filter & misleading demonstration & 7.000 & 0.833 & 0.167 & 1.500 & 0.000 & 0.833 \\
+hmm sequence filter & near symmetric goals & 0.000 & 0.833 & 0.167 & 1.667 & 0.000 & 0.833 \\
+hmm sequence filter & near symmetric goals & 1.000 & 0.667 & 0.333 & 1.833 & 0.000 & 0.833 \\
+hmm sequence filter & near symmetric goals & 2.000 & 1.000 & 0.000 & 1.500 & 0.000 & 1.000 \\
+hmm sequence filter & near symmetric goals & 3.000 & 0.500 & 0.500 & 2.667 & 0.000 & 1.000 \\
+hmm sequence filter & near symmetric goals & 4.000 & 1.000 & 0.000 & 1.333 & 0.000 & 1.000 \\
+hmm sequence filter & near symmetric goals & 5.000 & 0.833 & 0.167 & 1.667 & 0.000 & 1.000 \\
+hmm sequence filter & near symmetric goals & 6.000 & 0.500 & 0.500 & 2.167 & 0.000 & 0.667 \\
+hmm sequence filter & near symmetric goals & 7.000 & 0.500 & 0.500 & 2.500 & 0.000 & 0.833 \\
+hmm sequence filter & nominal & 0.000 & 1.000 & 0.000 & 0.333 & 0.000 & 1.000 \\
+hmm sequence filter & nominal & 1.000 & 1.000 & 0.000 & 0.333 & 0.000 & 1.000 \\
+hmm sequence filter & nominal & 2.000 & 1.000 & 0.000 & 0.500 & 0.000 & 1.000 \\
+hmm sequence filter & nominal & 3.000 & 1.000 & 0.000 & 0.333 & 0.000 & 1.000 \\
+hmm sequence filter & nominal & 4.000 & 1.000 & 0.000 & 0.167 & 0.000 & 1.000 \\
+hmm sequence filter & nominal & 5.000 & 1.000 & 0.000 & 0.333 & 0.000 & 1.000 \\
+hmm sequence filter & nominal & 6.000 & 1.000 & 0.000 & 0.167 & 0.000 & 1.000 \\
+hmm sequence filter & nominal & 7.000 & 1.000 & 0.000 & 0.167 & 0.000 & 1.000 \\
+hmm sequence filter & obstacle induced correction & 0.000 & 0.833 & 0.167 & 1.667 & 0.000 & 1.000 \\
+hmm sequence filter & obstacle induced correction & 1.000 & 0.667 & 0.333 & 2.167 & 0.000 & 1.000 \\
+hmm sequence filter & obstacle induced correction & 2.000 & 0.833 & 0.167 & 1.167 & 0.000 & 1.000 \\
+hmm sequence filter & obstacle induced correction & 3.000 & 0.833 & 0.167 & 1.500 & 0.000 & 1.000 \\
+hmm sequence filter & obstacle induced correction & 4.000 & 0.500 & 0.500 & 2.667 & 0.000 & 1.000 \\
+hmm sequence filter & obstacle induced correction & 5.000 & 0.667 & 0.333 & 2.167 & 0.000 & 1.000 \\
+hmm sequence filter & obstacle induced correction & 6.000 & 0.667 & 0.333 & 2.000 & 0.000 & 1.000 \\
+hmm sequence filter & obstacle induced correction & 7.000 & 0.667 & 0.333 & 1.667 & 0.000 & 1.000 \\
+hmm sequence filter & sparse correction & 0.000 & 0.833 & 0.167 & 1.500 & 0.000 & 1.000 \\
+hmm sequence filter & sparse correction & 1.000 & 0.667 & 0.333 & 1.500 & 0.000 & 0.667 \\
+hmm sequence filter & sparse correction & 2.000 & 0.333 & 0.667 & 1.500 & 0.000 & 0.667 \\
+hmm sequence filter & sparse correction & 3.000 & 0.833 & 0.167 & 1.167 & 0.000 & 0.833 \\
+hmm sequence filter & sparse correction & 4.000 & 0.500 & 0.500 & 1.333 & 0.000 & 0.667 \\
+hmm sequence filter & sparse correction & 5.000 & 0.833 & 0.167 & 1.667 & 0.000 & 0.667 \\
+hmm sequence filter & sparse correction & 6.000 & 0.667 & 0.333 & 1.167 & 0.000 & 0.833 \\
+hmm sequence filter & sparse correction & 7.000 & 0.500 & 0.500 & 1.667 & 0.000 & 0.500 \\
+inverse reward fit & adversarial hint shift & 0.000 & 0.167 & 0.833 & 3.500 & 0.000 & 0.833 \\
+inverse reward fit & adversarial hint shift & 1.000 & 1.000 & 0.000 & 1.667 & 0.000 & 0.833 \\
+inverse reward fit & adversarial hint shift & 2.000 & 0.500 & 0.500 & 2.667 & 0.000 & 0.500 \\
+inverse reward fit & adversarial hint shift & 3.000 & 0.833 & 0.167 & 1.833 & 0.000 & 1.000 \\
+inverse reward fit & adversarial hint shift & 4.000 & 0.833 & 0.167 & 2.500 & 0.000 & 1.000 \\
+inverse reward fit & adversarial hint shift & 5.000 & 0.833 & 0.167 & 2.167 & 0.000 & 0.667 \\
+inverse reward fit & adversarial hint shift & 6.000 & 0.500 & 0.500 & 2.833 & 0.000 & 1.000 \\
+inverse reward fit & adversarial hint shift & 7.000 & 0.667 & 0.333 & 2.167 & 0.000 & 1.000 \\
+inverse reward fit & ambiguous nonverbal correction & 0.000 & 0.500 & 0.500 & 2.000 & 0.000 & 0.667 \\
+inverse reward fit & ambiguous nonverbal correction & 1.000 & 0.833 & 0.167 & 2.167 & 0.000 & 1.000 \\
+inverse reward fit & ambiguous nonverbal correction & 2.000 & 0.667 & 0.333 & 1.667 & 0.000 & 0.833 \\
+inverse reward fit & ambiguous nonverbal correction & 3.000 & 1.000 & 0.000 & 1.333 & 0.000 & 1.000 \\
+inverse reward fit & ambiguous nonverbal correction & 4.000 & 0.667 & 0.333 & 2.000 & 0.000 & 1.000 \\
+inverse reward fit & ambiguous nonverbal correction & 5.000 & 0.667 & 0.333 & 2.167 & 0.000 & 1.000 \\
+inverse reward fit & ambiguous nonverbal correction & 6.000 & 1.000 & 0.000 & 1.333 & 0.000 & 1.000 \\
+inverse reward fit & ambiguous nonverbal correction & 7.000 & 1.000 & 0.000 & 2.167 & 0.000 & 1.000 \\
+inverse reward fit & combined extreme stress & 0.000 & 0.167 & 0.833 & 3.167 & 0.000 & 0.667 \\
+inverse reward fit & combined extreme stress & 1.000 & 0.333 & 0.667 & 2.667 & 0.000 & 1.000 \\
+inverse reward fit & combined extreme stress & 2.000 & 0.667 & 0.333 & 2.000 & 0.000 & 1.000 \\
+inverse reward fit & combined extreme stress & 3.000 & 0.333 & 0.667 & 2.000 & 0.000 & 0.833 \\
+inverse reward fit & combined extreme stress & 4.000 & 0.167 & 0.833 & 2.833 & 0.000 & 1.000 \\
+inverse reward fit & combined extreme stress & 5.000 & 0.333 & 0.667 & 2.333 & 0.000 & 0.833 \\
+inverse reward fit & combined extreme stress & 6.000 & 0.833 & 0.167 & 2.000 & 0.000 & 0.833 \\
+inverse reward fit & combined extreme stress & 7.000 & 0.000 & 1.000 & 3.167 & 0.000 & 1.000 \\
+inverse reward fit & combined stress & 0.000 & 0.333 & 0.667 & 2.500 & 0.000 & 0.833 \\
+inverse reward fit & combined stress & 1.000 & 0.333 & 0.500 & 2.167 & 0.000 & 1.000 \\
+inverse reward fit & combined stress & 2.000 & 0.500 & 0.500 & 2.167 & 0.000 & 1.000 \\
+inverse reward fit & combined stress & 3.000 & 0.667 & 0.333 & 1.833 & 0.000 & 1.000 \\
+inverse reward fit & combined stress & 4.000 & 0.667 & 0.333 & 2.167 & 0.000 & 1.000 \\
+inverse reward fit & combined stress & 5.000 & 0.667 & 0.333 & 2.833 & 0.000 & 1.000 \\
+inverse reward fit & combined stress & 6.000 & 0.667 & 0.333 & 1.833 & 0.000 & 1.000 \\
+inverse reward fit & combined stress & 7.000 & 0.333 & 0.667 & 3.167 & 0.000 & 0.667 \\
+inverse reward fit & conflicting corrections & 0.000 & 0.667 & 0.333 & 1.667 & 0.000 & 0.833 \\
+inverse reward fit & conflicting corrections & 1.000 & 0.833 & 0.167 & 2.167 & 0.000 & 0.833 \\
+inverse reward fit & conflicting corrections & 2.000 & 0.833 & 0.167 & 2.333 & 0.000 & 1.000 \\
+inverse reward fit & conflicting corrections & 3.000 & 0.500 & 0.500 & 2.500 & 0.000 & 0.833 \\
+inverse reward fit & conflicting corrections & 4.000 & 0.833 & 0.167 & 2.500 & 0.000 & 0.667 \\
+inverse reward fit & conflicting corrections & 5.000 & 0.833 & 0.167 & 1.500 & 0.000 & 1.000 \\
+inverse reward fit & conflicting corrections & 6.000 & 0.667 & 0.333 & 2.000 & 0.000 & 0.833 \\
+inverse reward fit & conflicting corrections & 7.000 & 0.833 & 0.167 & 2.000 & 0.000 & 1.000 \\
+inverse reward fit & correction dropout burst & 0.000 & 0.333 & 0.667 & 2.833 & 0.000 & 1.000 \\
+inverse reward fit & correction dropout burst & 1.000 & 0.500 & 0.500 & 2.833 & 0.000 & 0.833 \\
+inverse reward fit & correction dropout burst & 2.000 & 0.500 & 0.500 & 2.667 & 0.000 & 1.000 \\
+inverse reward fit & correction dropout burst & 3.000 & 0.500 & 0.500 & 2.333 & 0.000 & 0.667 \\
+inverse reward fit & correction dropout burst & 4.000 & 0.667 & 0.333 & 2.167 & 0.000 & 0.833 \\
+inverse reward fit & correction dropout burst & 5.000 & 0.333 & 0.667 & 2.833 & 0.000 & 0.833 \\
+inverse reward fit & correction dropout burst & 6.000 & 0.500 & 0.500 & 2.167 & 0.000 & 1.000 \\
+inverse reward fit & correction dropout burst & 7.000 & 0.667 & 0.333 & 1.667 & 0.000 & 1.000 \\
+inverse reward fit & delayed correction & 0.000 & 0.833 & 0.167 & 2.000 & 0.000 & 0.333 \\
+inverse reward fit & delayed correction & 1.000 & 0.667 & 0.333 & 1.833 & 0.000 & 0.667 \\
+inverse reward fit & delayed correction & 2.000 & 0.833 & 0.167 & 2.167 & 0.000 & 0.167 \\
+inverse reward fit & delayed correction & 3.000 & 0.833 & 0.167 & 1.833 & 0.000 & 0.833 \\
+inverse reward fit & delayed correction & 4.000 & 0.833 & 0.167 & 1.833 & 0.000 & 0.667 \\
+inverse reward fit & delayed correction & 5.000 & 0.833 & 0.167 & 2.000 & 0.000 & 0.333 \\
+inverse reward fit & delayed correction & 6.000 & 0.667 & 0.333 & 2.333 & 0.000 & 0.167 \\
+inverse reward fit & delayed correction & 7.000 & 0.833 & 0.167 & 2.167 & 0.000 & 0.333 \\
+inverse reward fit & embodiment control loss & 0.000 & 0.333 & 0.500 & 2.333 & 0.000 & 1.000 \\
+inverse reward fit & embodiment control loss & 1.000 & 0.500 & 0.167 & 1.500 & 0.000 & 0.833 \\
+inverse reward fit & embodiment control loss & 2.000 & 0.667 & 0.167 & 1.000 & 0.000 & 1.000 \\
+inverse reward fit & embodiment control loss & 3.000 & 0.833 & 0.167 & 1.500 & 0.000 & 1.000 \\
+inverse reward fit & embodiment control loss & 4.000 & 0.500 & 0.500 & 1.333 & 0.000 & 1.000 \\
+inverse reward fit & embodiment control loss & 5.000 & 0.667 & 0.333 & 1.833 & 0.000 & 0.500 \\
+inverse reward fit & embodiment control loss & 6.000 & 0.500 & 0.500 & 2.167 & 0.000 & 1.000 \\
+inverse reward fit & embodiment control loss & 7.000 & 0.333 & 0.500 & 2.333 & 0.000 & 0.667 \\
+inverse reward fit & embodiment shift & 0.000 & 0.667 & 0.333 & 1.333 & 0.000 & 0.667 \\
+inverse reward fit & embodiment shift & 1.000 & 0.667 & 0.333 & 2.500 & 0.000 & 0.833 \\
+inverse reward fit & embodiment shift & 2.000 & 0.667 & 0.333 & 2.667 & 0.000 & 0.667 \\
+inverse reward fit & embodiment shift & 3.000 & 0.667 & 0.333 & 2.167 & 0.000 & 0.667 \\
+inverse reward fit & embodiment shift & 4.000 & 1.000 & 0.000 & 1.333 & 0.000 & 0.833 \\
+inverse reward fit & embodiment shift & 5.000 & 1.000 & 0.000 & 1.333 & 0.000 & 0.833 \\
+inverse reward fit & embodiment shift & 6.000 & 0.833 & 0.167 & 2.000 & 0.000 & 1.000 \\
+inverse reward fit & embodiment shift & 7.000 & 0.500 & 0.500 & 2.500 & 0.000 & 0.333 \\
+inverse reward fit & hidden goal shift & 0.000 & 0.833 & 0.167 & 1.833 & 0.000 & 0.667 \\
+inverse reward fit & hidden goal shift & 1.000 & 0.667 & 0.333 & 2.000 & 0.000 & 0.667 \\
+inverse reward fit & hidden goal shift & 2.000 & 0.833 & 0.167 & 1.833 & 0.000 & 0.500 \\
+inverse reward fit & hidden goal shift & 3.000 & 0.500 & 0.500 & 2.167 & 0.000 & 0.833 \\
+inverse reward fit & hidden goal shift & 4.000 & 0.833 & 0.167 & 2.000 & 0.000 & 0.333 \\
+inverse reward fit & hidden goal shift & 5.000 & 0.667 & 0.333 & 1.167 & 0.000 & 1.000 \\
+inverse reward fit & hidden goal shift & 6.000 & 0.167 & 0.833 & 2.833 & 0.000 & 0.833 \\
+inverse reward fit & hidden goal shift & 7.000 & 0.667 & 0.333 & 1.833 & 0.000 & 0.500 \\
+inverse reward fit & misleading demonstration & 0.000 & 1.000 & 0.000 & 2.167 & 0.000 & 1.000 \\
+inverse reward fit & misleading demonstration & 1.000 & 0.500 & 0.500 & 1.833 & 0.000 & 0.667 \\
+inverse reward fit & misleading demonstration & 2.000 & 0.833 & 0.167 & 1.500 & 0.000 & 1.000 \\
+inverse reward fit & misleading demonstration & 3.000 & 0.667 & 0.333 & 1.833 & 0.000 & 0.833 \\
+inverse reward fit & misleading demonstration & 4.000 & 1.000 & 0.000 & 1.333 & 0.000 & 1.000 \\
+inverse reward fit & misleading demonstration & 5.000 & 0.500 & 0.500 & 2.000 & 0.000 & 0.667 \\
+inverse reward fit & misleading demonstration & 6.000 & 1.000 & 0.000 & 1.333 & 0.000 & 1.000 \\
+inverse reward fit & misleading demonstration & 7.000 & 0.833 & 0.167 & 1.667 & 0.000 & 1.000 \\
+inverse reward fit & near symmetric goals & 0.000 & 0.833 & 0.167 & 1.667 & 0.000 & 1.000 \\
+inverse reward fit & near symmetric goals & 1.000 & 0.667 & 0.333 & 1.667 & 0.000 & 0.667 \\
+inverse reward fit & near symmetric goals & 2.000 & 0.500 & 0.500 & 1.833 & 0.000 & 1.000 \\
+inverse reward fit & near symmetric goals & 3.000 & 0.667 & 0.333 & 2.333 & 0.000 & 0.833 \\
+inverse reward fit & near symmetric goals & 4.000 & 0.833 & 0.167 & 1.500 & 0.000 & 1.000 \\
+inverse reward fit & near symmetric goals & 5.000 & 1.000 & 0.000 & 1.333 & 0.000 & 0.833 \\
+inverse reward fit & near symmetric goals & 6.000 & 0.667 & 0.333 & 1.833 & 0.000 & 1.000 \\
+inverse reward fit & near symmetric goals & 7.000 & 1.000 & 0.000 & 2.000 & 0.000 & 0.833 \\
+inverse reward fit & nominal & 0.000 & 1.000 & 0.000 & 0.667 & 0.000 & 1.000 \\
+inverse reward fit & nominal & 1.000 & 1.000 & 0.000 & 0.667 & 0.000 & 1.000 \\
+inverse reward fit & nominal & 2.000 & 1.000 & 0.000 & 1.000 & 0.000 & 1.000 \\
+inverse reward fit & nominal & 3.000 & 0.833 & 0.167 & 0.667 & 0.000 & 1.000 \\
+inverse reward fit & nominal & 4.000 & 1.000 & 0.000 & 0.333 & 0.000 & 1.000 \\
+inverse reward fit & nominal & 5.000 & 0.667 & 0.333 & 0.667 & 0.000 & 0.833 \\
+inverse reward fit & nominal & 6.000 & 1.000 & 0.000 & 0.333 & 0.000 & 1.000 \\
+inverse reward fit & nominal & 7.000 & 1.000 & 0.000 & 0.333 & 0.000 & 1.000 \\
+inverse reward fit & obstacle induced correction & 0.000 & 1.000 & 0.000 & 1.500 & 0.000 & 0.667 \\
+inverse reward fit & obstacle induced correction & 1.000 & 0.667 & 0.333 & 2.333 & 0.000 & 0.667 \\
+inverse reward fit & obstacle induced correction & 2.000 & 1.000 & 0.000 & 1.000 & 0.000 & 1.000 \\
+inverse reward fit & obstacle induced correction & 3.000 & 0.833 & 0.167 & 1.500 & 0.000 & 0.833 \\
+inverse reward fit & obstacle induced correction & 4.000 & 0.667 & 0.333 & 2.333 & 0.000 & 0.833 \\
+inverse reward fit & obstacle induced correction & 5.000 & 0.667 & 0.333 & 2.167 & 0.000 & 1.000 \\
+inverse reward fit & obstacle induced correction & 6.000 & 0.833 & 0.167 & 2.000 & 0.000 & 1.000 \\
+inverse reward fit & obstacle induced correction & 7.000 & 0.833 & 0.167 & 1.167 & 0.000 & 1.000 \\
+inverse reward fit & sparse correction & 0.000 & 1.000 & 0.000 & 1.667 & 0.000 & 0.500 \\
+inverse reward fit & sparse correction & 1.000 & 0.667 & 0.333 & 1.167 & 0.000 & 0.167 \\
+inverse reward fit & sparse correction & 2.000 & 0.500 & 0.500 & 1.333 & 0.000 & 0.667 \\
+inverse reward fit & sparse correction & 3.000 & 0.500 & 0.500 & 1.667 & 0.000 & 0.333 \\
+inverse reward fit & sparse correction & 4.000 & 0.833 & 0.167 & 1.167 & 0.000 & 0.667 \\
+inverse reward fit & sparse correction & 5.000 & 0.500 & 0.500 & 1.667 & 0.000 & 0.000 \\
+inverse reward fit & sparse correction & 6.000 & 0.500 & 0.500 & 1.333 & 0.000 & 0.667 \\
+inverse reward fit & sparse correction & 7.000 & 0.333 & 0.667 & 1.833 & 0.000 & 0.167 \\
+knn memory retrieval & adversarial hint shift & 0.000 & 0.667 & 0.333 & 2.500 & 0.000 & 0.833 \\
+knn memory retrieval & adversarial hint shift & 1.000 & 0.500 & 0.500 & 2.333 & 0.000 & 1.000 \\
+knn memory retrieval & adversarial hint shift & 2.000 & 0.333 & 0.667 & 2.833 & 0.000 & 0.833 \\
+knn memory retrieval & adversarial hint shift & 3.000 & 0.833 & 0.167 & 1.833 & 0.000 & 0.833 \\
+knn memory retrieval & adversarial hint shift & 4.000 & 0.667 & 0.333 & 2.500 & 0.000 & 1.000 \\
+knn memory retrieval & adversarial hint shift & 5.000 & 0.667 & 0.333 & 2.667 & 0.000 & 1.000 \\
+knn memory retrieval & adversarial hint shift & 6.000 & 0.333 & 0.667 & 3.167 & 0.000 & 0.833 \\
+knn memory retrieval & adversarial hint shift & 7.000 & 0.667 & 0.333 & 2.333 & 0.000 & 1.000 \\
+knn memory retrieval & ambiguous nonverbal correction & 0.000 & 1.000 & 0.000 & 1.000 & 0.000 & 1.000 \\
+knn memory retrieval & ambiguous nonverbal correction & 1.000 & 0.833 & 0.167 & 1.667 & 0.000 & 1.000 \\
+knn memory retrieval & ambiguous nonverbal correction & 2.000 & 1.000 & 0.000 & 1.167 & 0.000 & 1.000 \\
+knn memory retrieval & ambiguous nonverbal correction & 3.000 & 1.000 & 0.000 & 1.000 & 0.000 & 1.000 \\
+knn memory retrieval & ambiguous nonverbal correction & 4.000 & 0.833 & 0.167 & 1.833 & 0.000 & 0.833 \\
+knn memory retrieval & ambiguous nonverbal correction & 5.000 & 1.000 & 0.000 & 1.167 & 0.000 & 1.000 \\
+knn memory retrieval & ambiguous nonverbal correction & 6.000 & 1.000 & 0.000 & 0.667 & 0.000 & 1.000 \\
+knn memory retrieval & ambiguous nonverbal correction & 7.000 & 1.000 & 0.000 & 1.167 & 0.000 & 1.000 \\
+knn memory retrieval & combined extreme stress & 0.000 & 0.333 & 0.667 & 3.000 & 0.000 & 0.667 \\
+knn memory retrieval & combined extreme stress & 1.000 & 0.000 & 1.000 & 3.333 & 0.000 & 0.833 \\
+knn memory retrieval & combined extreme stress & 2.000 & 0.333 & 0.667 & 2.500 & 0.000 & 0.833 \\
+knn memory retrieval & combined extreme stress & 3.000 & 0.333 & 0.667 & 2.167 & 0.000 & 1.000 \\
+knn memory retrieval & combined extreme stress & 4.000 & 0.500 & 0.500 & 2.500 & 0.000 & 0.833 \\
+knn memory retrieval & combined extreme stress & 5.000 & 0.500 & 0.500 & 2.333 & 0.000 & 0.833 \\
+knn memory retrieval & combined extreme stress & 6.000 & 0.333 & 0.667 & 3.167 & 0.000 & 0.833 \\
+knn memory retrieval & combined extreme stress & 7.000 & 0.000 & 1.000 & 2.833 & 0.000 & 1.000 \\
+knn memory retrieval & combined stress & 0.000 & 1.000 & 0.000 & 1.667 & 0.000 & 1.000 \\
+knn memory retrieval & combined stress & 1.000 & 0.833 & 0.167 & 2.000 & 0.000 & 0.833 \\
+knn memory retrieval & combined stress & 2.000 & 1.000 & 0.000 & 2.167 & 0.000 & 1.000 \\
+knn memory retrieval & combined stress & 3.000 & 0.667 & 0.333 & 2.000 & 0.000 & 1.000 \\
+knn memory retrieval & combined stress & 4.000 & 0.833 & 0.167 & 2.000 & 0.000 & 1.000 \\
+knn memory retrieval & combined stress & 5.000 & 0.833 & 0.167 & 2.000 & 0.000 & 1.000 \\
+knn memory retrieval & combined stress & 6.000 & 0.667 & 0.333 & 2.500 & 0.000 & 1.000 \\
+knn memory retrieval & combined stress & 7.000 & 0.667 & 0.333 & 2.500 & 0.000 & 0.833 \\
+knn memory retrieval & conflicting corrections & 0.000 & 0.667 & 0.333 & 2.000 & 0.000 & 1.000 \\
+knn memory retrieval & conflicting corrections & 1.000 & 0.667 & 0.333 & 2.333 & 0.000 & 1.000 \\
+knn memory retrieval & conflicting corrections & 2.000 & 0.833 & 0.167 & 2.000 & 0.000 & 1.000 \\
+knn memory retrieval & conflicting corrections & 3.000 & 0.500 & 0.500 & 3.000 & 0.000 & 1.000 \\
+knn memory retrieval & conflicting corrections & 4.000 & 0.500 & 0.500 & 2.333 & 0.000 & 0.833 \\
+knn memory retrieval & conflicting corrections & 5.000 & 0.833 & 0.167 & 1.500 & 0.000 & 1.000 \\
+knn memory retrieval & conflicting corrections & 6.000 & 0.667 & 0.333 & 2.167 & 0.000 & 0.833 \\
+knn memory retrieval & conflicting corrections & 7.000 & 0.667 & 0.333 & 3.000 & 0.000 & 1.000 \\
+knn memory retrieval & correction dropout burst & 0.000 & 0.500 & 0.500 & 2.833 & 0.000 & 0.833 \\
+knn memory retrieval & correction dropout burst & 1.000 & 0.500 & 0.500 & 2.333 & 0.000 & 1.000 \\
+knn memory retrieval & correction dropout burst & 2.000 & 0.500 & 0.500 & 2.667 & 0.000 & 0.667 \\
+knn memory retrieval & correction dropout burst & 3.000 & 0.333 & 0.667 & 2.833 & 0.000 & 0.833 \\
+knn memory retrieval & correction dropout burst & 4.000 & 0.500 & 0.500 & 2.500 & 0.000 & 0.833 \\
+knn memory retrieval & correction dropout burst & 5.000 & 0.667 & 0.333 & 3.000 & 0.000 & 0.833 \\
+knn memory retrieval & correction dropout burst & 6.000 & 0.667 & 0.333 & 2.167 & 0.000 & 1.000 \\
+knn memory retrieval & correction dropout burst & 7.000 & 0.500 & 0.500 & 2.500 & 0.000 & 1.000 \\
+knn memory retrieval & delayed correction & 0.000 & 0.833 & 0.167 & 1.667 & 0.000 & 1.000 \\
+knn memory retrieval & delayed correction & 1.000 & 0.833 & 0.167 & 1.667 & 0.000 & 1.000 \\
+knn memory retrieval & delayed correction & 2.000 & 0.667 & 0.333 & 2.333 & 0.000 & 1.000 \\
+knn memory retrieval & delayed correction & 3.000 & 0.500 & 0.500 & 2.167 & 0.000 & 1.000 \\
+knn memory retrieval & delayed correction & 4.000 & 0.833 & 0.167 & 1.667 & 0.000 & 1.000 \\
+knn memory retrieval & delayed correction & 5.000 & 0.833 & 0.167 & 1.833 & 0.000 & 1.000 \\
+knn memory retrieval & delayed correction & 6.000 & 1.000 & 0.000 & 1.667 & 0.000 & 1.000 \\
+knn memory retrieval & delayed correction & 7.000 & 1.000 & 0.000 & 1.333 & 0.000 & 1.000 \\
+knn memory retrieval & embodiment control loss & 0.000 & 0.833 & 0.167 & 1.667 & 0.000 & 1.000 \\
+knn memory retrieval & embodiment control loss & 1.000 & 0.667 & 0.000 & 1.333 & 0.000 & 1.000 \\
+knn memory retrieval & embodiment control loss & 2.000 & 0.833 & 0.167 & 1.333 & 0.000 & 1.000 \\
+knn memory retrieval & embodiment control loss & 3.000 & 0.833 & 0.167 & 1.667 & 0.000 & 1.000 \\
+knn memory retrieval & embodiment control loss & 4.000 & 0.667 & 0.333 & 1.333 & 0.000 & 1.000 \\
+knn memory retrieval & embodiment control loss & 5.000 & 0.500 & 0.500 & 2.500 & 0.000 & 0.667 \\
+knn memory retrieval & embodiment control loss & 6.000 & 0.500 & 0.333 & 2.500 & 0.000 & 1.000 \\
+knn memory retrieval & embodiment control loss & 7.000 & 0.333 & 0.333 & 2.500 & 0.000 & 1.000 \\
+knn memory retrieval & embodiment shift & 0.000 & 1.000 & 0.000 & 1.167 & 0.000 & 1.000 \\
+knn memory retrieval & embodiment shift & 1.000 & 0.833 & 0.167 & 1.500 & 0.000 & 0.833 \\
+knn memory retrieval & embodiment shift & 2.000 & 0.833 & 0.167 & 2.167 & 0.000 & 1.000 \\
+knn memory retrieval & embodiment shift & 3.000 & 0.833 & 0.167 & 2.000 & 0.000 & 1.000 \\
+knn memory retrieval & embodiment shift & 4.000 & 1.000 & 0.000 & 1.167 & 0.000 & 1.000 \\
+knn memory retrieval & embodiment shift & 5.000 & 0.833 & 0.167 & 1.500 & 0.000 & 0.833 \\
+knn memory retrieval & embodiment shift & 6.000 & 1.000 & 0.000 & 1.167 & 0.000 & 1.000 \\
+knn memory retrieval & embodiment shift & 7.000 & 0.833 & 0.167 & 2.000 & 0.000 & 1.000 \\
+knn memory retrieval & hidden goal shift & 0.000 & 1.000 & 0.000 & 1.667 & 0.000 & 1.000 \\
+knn memory retrieval & hidden goal shift & 1.000 & 0.667 & 0.333 & 1.833 & 0.000 & 1.000 \\
+knn memory retrieval & hidden goal shift & 2.000 & 0.667 & 0.333 & 2.000 & 0.000 & 0.833 \\
+knn memory retrieval & hidden goal shift & 3.000 & 0.833 & 0.167 & 1.833 & 0.000 & 1.000 \\
+knn memory retrieval & hidden goal shift & 4.000 & 0.833 & 0.167 & 1.667 & 0.000 & 0.833 \\
+knn memory retrieval & hidden goal shift & 5.000 & 0.833 & 0.167 & 0.667 & 0.000 & 0.833 \\
+knn memory retrieval & hidden goal shift & 6.000 & 0.667 & 0.333 & 2.000 & 0.000 & 1.000 \\
+knn memory retrieval & hidden goal shift & 7.000 & 0.833 & 0.167 & 1.667 & 0.000 & 1.000 \\
+knn memory retrieval & misleading demonstration & 0.000 & 0.833 & 0.167 & 2.333 & 0.000 & 1.000 \\
+knn memory retrieval & misleading demonstration & 1.000 & 0.833 & 0.167 & 2.000 & 0.000 & 1.000 \\
+knn memory retrieval & misleading demonstration & 2.000 & 1.000 & 0.000 & 1.833 & 0.000 & 1.000 \\
+knn memory retrieval & misleading demonstration & 3.000 & 0.833 & 0.167 & 2.167 & 0.000 & 0.833 \\
+knn memory retrieval & misleading demonstration & 4.000 & 1.000 & 0.000 & 1.500 & 0.000 & 1.000 \\
+knn memory retrieval & misleading demonstration & 5.000 & 0.667 & 0.333 & 2.500 & 0.000 & 1.000 \\
+knn memory retrieval & misleading demonstration & 6.000 & 1.000 & 0.000 & 1.833 & 0.000 & 1.000 \\
+knn memory retrieval & misleading demonstration & 7.000 & 0.833 & 0.167 & 1.667 & 0.000 & 1.000 \\
+knn memory retrieval & near symmetric goals & 0.000 & 0.667 & 0.333 & 1.667 & 0.000 & 1.000 \\
+knn memory retrieval & near symmetric goals & 1.000 & 0.667 & 0.333 & 1.667 & 0.000 & 0.833 \\
+knn memory retrieval & near symmetric goals & 2.000 & 0.833 & 0.167 & 1.500 & 0.000 & 1.000 \\
+knn memory retrieval & near symmetric goals & 3.000 & 0.833 & 0.167 & 2.000 & 0.000 & 0.833 \\
+knn memory retrieval & near symmetric goals & 4.000 & 1.000 & 0.000 & 1.667 & 0.000 & 1.000 \\
+knn memory retrieval & near symmetric goals & 5.000 & 1.000 & 0.000 & 1.333 & 0.000 & 1.000 \\
+knn memory retrieval & near symmetric goals & 6.000 & 0.667 & 0.333 & 2.667 & 0.000 & 1.000 \\
+knn memory retrieval & near symmetric goals & 7.000 & 0.667 & 0.333 & 2.667 & 0.000 & 0.833 \\
+knn memory retrieval & nominal & 0.000 & 1.000 & 0.000 & 0.667 & 0.000 & 1.000 \\
+knn memory retrieval & nominal & 1.000 & 1.000 & 0.000 & 0.333 & 0.000 & 1.000 \\
+knn memory retrieval & nominal & 2.000 & 1.000 & 0.000 & 0.500 & 0.000 & 1.000 \\
+knn memory retrieval & nominal & 3.000 & 1.000 & 0.000 & 0.333 & 0.000 & 1.000 \\
+knn memory retrieval & nominal & 4.000 & 1.000 & 0.000 & 0.167 & 0.000 & 1.000 \\
+knn memory retrieval & nominal & 5.000 & 1.000 & 0.000 & 0.500 & 0.000 & 1.000 \\
+knn memory retrieval & nominal & 6.000 & 1.000 & 0.000 & 0.167 & 0.000 & 1.000 \\
+knn memory retrieval & nominal & 7.000 & 1.000 & 0.000 & 0.167 & 0.000 & 1.000 \\
+knn memory retrieval & obstacle induced correction & 0.000 & 0.833 & 0.167 & 1.667 & 0.000 & 1.000 \\
+knn memory retrieval & obstacle induced correction & 1.000 & 0.833 & 0.167 & 2.000 & 0.000 & 1.000 \\
+knn memory retrieval & obstacle induced correction & 2.000 & 0.833 & 0.167 & 1.333 & 0.000 & 1.000 \\
+knn memory retrieval & obstacle induced correction & 3.000 & 1.000 & 0.000 & 1.000 & 0.000 & 1.000 \\
+knn memory retrieval & obstacle induced correction & 4.000 & 0.833 & 0.167 & 2.667 & 0.000 & 1.000 \\
+knn memory retrieval & obstacle induced correction & 5.000 & 0.833 & 0.167 & 2.167 & 0.000 & 1.000 \\
+knn memory retrieval & obstacle induced correction & 6.000 & 0.667 & 0.333 & 2.333 & 0.000 & 1.000 \\
+knn memory retrieval & obstacle induced correction & 7.000 & 0.667 & 0.333 & 1.667 & 0.000 & 1.000 \\
+knn memory retrieval & sparse correction & 0.000 & 0.667 & 0.333 & 1.500 & 0.000 & 0.833 \\
+knn memory retrieval & sparse correction & 1.000 & 0.500 & 0.500 & 1.667 & 0.000 & 0.500 \\
+knn memory retrieval & sparse correction & 2.000 & 0.667 & 0.333 & 1.167 & 0.000 & 0.667 \\
+knn memory retrieval & sparse correction & 3.000 & 1.000 & 0.000 & 1.333 & 0.000 & 1.000 \\
+knn memory retrieval & sparse correction & 4.000 & 0.667 & 0.333 & 1.333 & 0.000 & 1.000 \\
+knn memory retrieval & sparse correction & 5.000 & 0.667 & 0.333 & 1.667 & 0.000 & 0.667 \\
+knn memory retrieval & sparse correction & 6.000 & 0.500 & 0.500 & 1.500 & 0.000 & 0.667 \\
+knn memory retrieval & sparse correction & 7.000 & 0.833 & 0.167 & 1.833 & 0.000 & 0.833 \\
+logistic goal classifier & adversarial hint shift & 0.000 & 0.500 & 0.500 & 3.000 & 0.000 & 1.000 \\
+logistic goal classifier & adversarial hint shift & 1.000 & 0.833 & 0.167 & 1.833 & 0.000 & 1.000 \\
+logistic goal classifier & adversarial hint shift & 2.000 & 0.333 & 0.667 & 2.500 & 0.000 & 1.000 \\
+logistic goal classifier & adversarial hint shift & 3.000 & 0.833 & 0.167 & 2.167 & 0.000 & 1.000 \\
+logistic goal classifier & adversarial hint shift & 4.000 & 0.833 & 0.167 & 2.167 & 0.000 & 1.000 \\
+logistic goal classifier & adversarial hint shift & 5.000 & 0.667 & 0.333 & 2.667 & 0.000 & 0.833 \\
+logistic goal classifier & adversarial hint shift & 6.000 & 0.833 & 0.167 & 2.167 & 0.000 & 1.000 \\
+logistic goal classifier & adversarial hint shift & 7.000 & 0.833 & 0.167 & 2.000 & 0.000 & 1.000 \\
+logistic goal classifier & ambiguous nonverbal correction & 0.000 & 1.000 & 0.000 & 1.000 & 0.000 & 1.000 \\
+logistic goal classifier & ambiguous nonverbal correction & 1.000 & 1.000 & 0.000 & 1.000 & 0.000 & 1.000 \\
+logistic goal classifier & ambiguous nonverbal correction & 2.000 & 1.000 & 0.000 & 1.000 & 0.000 & 1.000 \\
+logistic goal classifier & ambiguous nonverbal correction & 3.000 & 1.000 & 0.000 & 1.167 & 0.000 & 1.000 \\
+logistic goal classifier & ambiguous nonverbal correction & 4.000 & 1.000 & 0.000 & 1.333 & 0.000 & 1.000 \\
+logistic goal classifier & ambiguous nonverbal correction & 5.000 & 1.000 & 0.000 & 1.000 & 0.000 & 1.000 \\
+logistic goal classifier & ambiguous nonverbal correction & 6.000 & 1.000 & 0.000 & 0.833 & 0.000 & 1.000 \\
+logistic goal classifier & ambiguous nonverbal correction & 7.000 & 1.000 & 0.000 & 1.000 & 0.000 & 1.000 \\
+logistic goal classifier & combined extreme stress & 0.000 & 0.500 & 0.500 & 2.500 & 0.000 & 1.000 \\
+logistic goal classifier & combined extreme stress & 1.000 & 0.000 & 1.000 & 3.333 & 0.000 & 0.833 \\
+logistic goal classifier & combined extreme stress & 2.000 & 0.167 & 0.833 & 3.333 & 0.000 & 1.000 \\
+logistic goal classifier & combined extreme stress & 3.000 & 0.167 & 0.833 & 2.667 & 0.000 & 0.833 \\
+logistic goal classifier & combined extreme stress & 4.000 & 0.333 & 0.667 & 2.500 & 0.000 & 0.833 \\
+logistic goal classifier & combined extreme stress & 5.000 & 0.500 & 0.500 & 1.833 & 0.000 & 1.000 \\
+logistic goal classifier & combined extreme stress & 6.000 & 0.167 & 0.833 & 3.000 & 0.000 & 1.000 \\
+logistic goal classifier & combined extreme stress & 7.000 & 0.333 & 0.667 & 2.667 & 0.000 & 0.833 \\
+logistic goal classifier & combined stress & 0.000 & 0.833 & 0.167 & 2.000 & 0.000 & 1.000 \\
+logistic goal classifier & combined stress & 1.000 & 0.667 & 0.333 & 2.167 & 0.000 & 1.000 \\
+logistic goal classifier & combined stress & 2.000 & 1.000 & 0.000 & 2.000 & 0.000 & 1.000 \\
+logistic goal classifier & combined stress & 3.000 & 0.500 & 0.500 & 2.500 & 0.000 & 0.833 \\
+logistic goal classifier & combined stress & 4.000 & 0.833 & 0.167 & 2.167 & 0.000 & 0.833 \\
+logistic goal classifier & combined stress & 5.000 & 0.833 & 0.167 & 2.167 & 0.000 & 1.000 \\
+logistic goal classifier & combined stress & 6.000 & 0.500 & 0.500 & 2.167 & 0.000 & 1.000 \\
+logistic goal classifier & combined stress & 7.000 & 0.667 & 0.333 & 2.333 & 0.000 & 1.000 \\
+logistic goal classifier & conflicting corrections & 0.000 & 0.833 & 0.167 & 1.667 & 0.000 & 1.000 \\
+logistic goal classifier & conflicting corrections & 1.000 & 0.667 & 0.333 & 2.000 & 0.000 & 1.000 \\
+logistic goal classifier & conflicting corrections & 2.000 & 1.000 & 0.000 & 1.833 & 0.000 & 1.000 \\
+logistic goal classifier & conflicting corrections & 3.000 & 0.833 & 0.167 & 2.333 & 0.000 & 0.833 \\
+logistic goal classifier & conflicting corrections & 4.000 & 0.833 & 0.167 & 1.667 & 0.000 & 1.000 \\
+logistic goal classifier & conflicting corrections & 5.000 & 0.833 & 0.167 & 2.000 & 0.000 & 1.000 \\
+logistic goal classifier & conflicting corrections & 6.000 & 0.833 & 0.167 & 1.667 & 0.000 & 1.000 \\
+logistic goal classifier & conflicting corrections & 7.000 & 0.667 & 0.333 & 2.667 & 0.000 & 1.000 \\
+logistic goal classifier & correction dropout burst & 0.000 & 0.667 & 0.333 & 2.667 & 0.000 & 1.000 \\
+logistic goal classifier & correction dropout burst & 1.000 & 1.000 & 0.000 & 1.667 & 0.000 & 1.000 \\
+logistic goal classifier & correction dropout burst & 2.000 & 0.833 & 0.167 & 2.000 & 0.000 & 1.000 \\
+logistic goal classifier & correction dropout burst & 3.000 & 0.333 & 0.667 & 2.667 & 0.000 & 1.000 \\
+logistic goal classifier & correction dropout burst & 4.000 & 0.500 & 0.500 & 2.500 & 0.000 & 0.833 \\
+logistic goal classifier & correction dropout burst & 5.000 & 0.667 & 0.333 & 2.333 & 0.000 & 1.000 \\
+logistic goal classifier & correction dropout burst & 6.000 & 0.500 & 0.500 & 2.167 & 0.000 & 1.000 \\
+logistic goal classifier & correction dropout burst & 7.000 & 0.667 & 0.333 & 1.667 & 0.000 & 1.000 \\
+logistic goal classifier & delayed correction & 0.000 & 0.833 & 0.167 & 1.500 & 0.000 & 1.000 \\
+logistic goal classifier & delayed correction & 1.000 & 0.833 & 0.167 & 1.333 & 0.000 & 1.000 \\
+logistic goal classifier & delayed correction & 2.000 & 0.833 & 0.167 & 2.000 & 0.000 & 1.000 \\
+logistic goal classifier & delayed correction & 3.000 & 0.833 & 0.167 & 2.000 & 0.000 & 1.000 \\
+logistic goal classifier & delayed correction & 4.000 & 0.833 & 0.167 & 1.667 & 0.000 & 1.000 \\
+logistic goal classifier & delayed correction & 5.000 & 1.000 & 0.000 & 1.500 & 0.000 & 1.000 \\
+logistic goal classifier & delayed correction & 6.000 & 0.833 & 0.167 & 2.000 & 0.000 & 1.000 \\
+logistic goal classifier & delayed correction & 7.000 & 1.000 & 0.000 & 1.167 & 0.000 & 1.000 \\
+logistic goal classifier & embodiment control loss & 0.000 & 0.500 & 0.500 & 2.167 & 0.000 & 1.000 \\
+logistic goal classifier & embodiment control loss & 1.000 & 0.667 & 0.167 & 1.667 & 0.000 & 1.000 \\
+logistic goal classifier & embodiment control loss & 2.000 & 0.833 & 0.167 & 1.000 & 0.000 & 1.000 \\
+logistic goal classifier & embodiment control loss & 3.000 & 0.667 & 0.333 & 2.167 & 0.000 & 0.833 \\
+logistic goal classifier & embodiment control loss & 4.000 & 0.667 & 0.333 & 1.500 & 0.000 & 1.000 \\
+logistic goal classifier & embodiment control loss & 5.000 & 0.500 & 0.500 & 2.167 & 0.000 & 0.667 \\
+logistic goal classifier & embodiment control loss & 6.000 & 0.667 & 0.333 & 2.000 & 0.000 & 1.000 \\
+logistic goal classifier & embodiment control loss & 7.000 & 0.500 & 0.500 & 2.000 & 0.000 & 0.833 \\
+logistic goal classifier & embodiment shift & 0.000 & 1.000 & 0.000 & 0.833 & 0.000 & 1.000 \\
+logistic goal classifier & embodiment shift & 1.000 & 0.833 & 0.167 & 1.833 & 0.000 & 1.000 \\
+logistic goal classifier & embodiment shift & 2.000 & 1.000 & 0.000 & 1.667 & 0.000 & 1.000 \\
+logistic goal classifier & embodiment shift & 3.000 & 0.667 & 0.333 & 2.333 & 0.000 & 1.000 \\
+logistic goal classifier & embodiment shift & 4.000 & 1.000 & 0.000 & 0.833 & 0.000 & 1.000 \\
+logistic goal classifier & embodiment shift & 5.000 & 0.833 & 0.167 & 1.000 & 0.000 & 1.000 \\
+logistic goal classifier & embodiment shift & 6.000 & 1.000 & 0.000 & 1.167 & 0.000 & 1.000 \\
+logistic goal classifier & embodiment shift & 7.000 & 0.833 & 0.167 & 2.000 & 0.000 & 1.000 \\
+logistic goal classifier & hidden goal shift & 0.000 & 1.000 & 0.000 & 1.500 & 0.000 & 1.000 \\
+logistic goal classifier & hidden goal shift & 1.000 & 0.833 & 0.167 & 1.333 & 0.000 & 0.833 \\
+logistic goal classifier & hidden goal shift & 2.000 & 1.000 & 0.000 & 1.500 & 0.000 & 1.000 \\
+logistic goal classifier & hidden goal shift & 3.000 & 1.000 & 0.000 & 1.833 & 0.000 & 1.000 \\
+logistic goal classifier & hidden goal shift & 4.000 & 0.833 & 0.167 & 2.000 & 0.000 & 0.833 \\
+logistic goal classifier & hidden goal shift & 5.000 & 0.833 & 0.167 & 0.667 & 0.000 & 1.000 \\
+logistic goal classifier & hidden goal shift & 6.000 & 0.500 & 0.500 & 2.000 & 0.000 & 0.833 \\
+logistic goal classifier & hidden goal shift & 7.000 & 0.833 & 0.167 & 1.667 & 0.000 & 0.833 \\
+logistic goal classifier & misleading demonstration & 0.000 & 1.000 & 0.000 & 2.333 & 0.000 & 1.000 \\
+logistic goal classifier & misleading demonstration & 1.000 & 0.833 & 0.167 & 1.833 & 0.000 & 1.000 \\
+logistic goal classifier & misleading demonstration & 2.000 & 0.833 & 0.167 & 2.000 & 0.000 & 1.000 \\
+logistic goal classifier & misleading demonstration & 3.000 & 0.833 & 0.167 & 2.333 & 0.000 & 0.833 \\
+logistic goal classifier & misleading demonstration & 4.000 & 1.000 & 0.000 & 1.333 & 0.000 & 1.000 \\
+logistic goal classifier & misleading demonstration & 5.000 & 1.000 & 0.000 & 2.167 & 0.000 & 1.000 \\
+logistic goal classifier & misleading demonstration & 6.000 & 1.000 & 0.000 & 1.500 & 0.000 & 1.000 \\
+logistic goal classifier & misleading demonstration & 7.000 & 0.833 & 0.167 & 1.500 & 0.000 & 1.000 \\
+logistic goal classifier & near symmetric goals & 0.000 & 0.667 & 0.333 & 2.000 & 0.000 & 0.833 \\
+logistic goal classifier & near symmetric goals & 1.000 & 0.667 & 0.333 & 2.167 & 0.000 & 0.833 \\
+logistic goal classifier & near symmetric goals & 2.000 & 1.000 & 0.000 & 1.333 & 0.000 & 1.000 \\
+logistic goal classifier & near symmetric goals & 3.000 & 0.833 & 0.167 & 2.167 & 0.000 & 1.000 \\
+logistic goal classifier & near symmetric goals & 4.000 & 1.000 & 0.000 & 1.500 & 0.000 & 1.000 \\
+logistic goal classifier & near symmetric goals & 5.000 & 1.000 & 0.000 & 1.500 & 0.000 & 1.000 \\
+logistic goal classifier & near symmetric goals & 6.000 & 0.833 & 0.167 & 2.500 & 0.000 & 1.000 \\
+logistic goal classifier & near symmetric goals & 7.000 & 1.000 & 0.000 & 1.833 & 0.000 & 1.000 \\
+logistic goal classifier & nominal & 0.000 & 1.000 & 0.000 & 0.333 & 0.000 & 1.000 \\
+logistic goal classifier & nominal & 1.000 & 1.000 & 0.000 & 0.333 & 0.000 & 1.000 \\
+logistic goal classifier & nominal & 2.000 & 1.000 & 0.000 & 0.500 & 0.000 & 1.000 \\
+logistic goal classifier & nominal & 3.000 & 1.000 & 0.000 & 0.333 & 0.000 & 1.000 \\
+logistic goal classifier & nominal & 4.000 & 1.000 & 0.000 & 0.167 & 0.000 & 1.000 \\
+logistic goal classifier & nominal & 5.000 & 1.000 & 0.000 & 0.333 & 0.000 & 1.000 \\
+logistic goal classifier & nominal & 6.000 & 1.000 & 0.000 & 0.167 & 0.000 & 1.000 \\
+logistic goal classifier & nominal & 7.000 & 1.000 & 0.000 & 0.167 & 0.000 & 1.000 \\
+logistic goal classifier & obstacle induced correction & 0.000 & 0.667 & 0.333 & 2.000 & 0.000 & 0.833 \\
+logistic goal classifier & obstacle induced correction & 1.000 & 1.000 & 0.000 & 1.833 & 0.000 & 1.000 \\
+logistic goal classifier & obstacle induced correction & 2.000 & 1.000 & 0.000 & 0.833 & 0.000 & 1.000 \\
+logistic goal classifier & obstacle induced correction & 3.000 & 0.667 & 0.333 & 1.833 & 0.000 & 1.000 \\
+logistic goal classifier & obstacle induced correction & 4.000 & 0.833 & 0.167 & 2.000 & 0.000 & 1.000 \\
+logistic goal classifier & obstacle induced correction & 5.000 & 0.667 & 0.333 & 2.500 & 0.000 & 1.000 \\
+logistic goal classifier & obstacle induced correction & 6.000 & 1.000 & 0.000 & 1.500 & 0.000 & 1.000 \\
+logistic goal classifier & obstacle induced correction & 7.000 & 1.000 & 0.000 & 1.167 & 0.000 & 1.000 \\
+logistic goal classifier & sparse correction & 0.000 & 0.667 & 0.333 & 1.500 & 0.000 & 0.667 \\
+logistic goal classifier & sparse correction & 1.000 & 0.500 & 0.500 & 1.333 & 0.000 & 0.667 \\
+logistic goal classifier & sparse correction & 2.000 & 0.833 & 0.167 & 1.000 & 0.000 & 0.833 \\
+logistic goal classifier & sparse correction & 3.000 & 0.833 & 0.167 & 1.333 & 0.000 & 0.833 \\
+logistic goal classifier & sparse correction & 4.000 & 0.667 & 0.333 & 1.333 & 0.000 & 1.000 \\
+logistic goal classifier & sparse correction & 5.000 & 0.833 & 0.167 & 1.500 & 0.000 & 0.833 \\
+logistic goal classifier & sparse correction & 6.000 & 0.333 & 0.667 & 1.500 & 0.000 & 0.500 \\
+logistic goal classifier & sparse correction & 7.000 & 0.833 & 0.167 & 1.667 & 0.000 & 0.833 \\
+mpc inferred goal & adversarial hint shift & 0.000 & 0.500 & 0.500 & 2.667 & 0.000 & 1.000 \\
+mpc inferred goal & adversarial hint shift & 1.000 & 0.833 & 0.167 & 2.167 & 0.000 & 1.000 \\
+mpc inferred goal & adversarial hint shift & 2.000 & 0.167 & 0.833 & 2.667 & 0.000 & 1.000 \\
+mpc inferred goal & adversarial hint shift & 3.000 & 0.833 & 0.167 & 1.833 & 0.000 & 1.000 \\
+mpc inferred goal & adversarial hint shift & 4.000 & 0.667 & 0.333 & 2.667 & 0.000 & 0.833 \\
+mpc inferred goal & adversarial hint shift & 5.000 & 0.500 & 0.500 & 2.833 & 0.000 & 1.000 \\
+mpc inferred goal & adversarial hint shift & 6.000 & 0.500 & 0.500 & 3.000 & 0.000 & 0.833 \\
+mpc inferred goal & adversarial hint shift & 7.000 & 0.667 & 0.333 & 2.500 & 0.000 & 1.000 \\
+mpc inferred goal & ambiguous nonverbal correction & 0.000 & 1.000 & 0.000 & 1.000 & 0.000 & 1.000 \\
+mpc inferred goal & ambiguous nonverbal correction & 1.000 & 1.000 & 0.000 & 1.000 & 0.000 & 1.000 \\
+mpc inferred goal & ambiguous nonverbal correction & 2.000 & 1.000 & 0.000 & 0.833 & 0.000 & 1.000 \\
+mpc inferred goal & ambiguous nonverbal correction & 3.000 & 1.000 & 0.000 & 0.833 & 0.000 & 1.000 \\
+mpc inferred goal & ambiguous nonverbal correction & 4.000 & 1.000 & 0.000 & 1.000 & 0.000 & 1.000 \\
+mpc inferred goal & ambiguous nonverbal correction & 5.000 & 1.000 & 0.000 & 1.000 & 0.000 & 1.000 \\
+mpc inferred goal & ambiguous nonverbal correction & 6.000 & 1.000 & 0.000 & 0.833 & 0.000 & 1.000 \\
+mpc inferred goal & ambiguous nonverbal correction & 7.000 & 1.000 & 0.000 & 0.833 & 0.000 & 1.000 \\
+mpc inferred goal & combined extreme stress & 0.000 & 0.167 & 0.833 & 3.167 & 0.000 & 0.833 \\
+mpc inferred goal & combined extreme stress & 1.000 & 0.333 & 0.667 & 3.333 & 0.000 & 0.667 \\
+mpc inferred goal & combined extreme stress & 2.000 & 0.167 & 0.833 & 3.000 & 0.000 & 1.000 \\
+mpc inferred goal & combined extreme stress & 3.000 & 0.333 & 0.667 & 2.167 & 0.000 & 0.833 \\
+mpc inferred goal & combined extreme stress & 4.000 & 0.333 & 0.667 & 2.833 & 0.000 & 0.667 \\
+mpc inferred goal & combined extreme stress & 5.000 & 0.500 & 0.500 & 2.167 & 0.000 & 1.000 \\
+mpc inferred goal & combined extreme stress & 6.000 & 0.333 & 0.667 & 2.833 & 0.000 & 0.500 \\
+mpc inferred goal & combined extreme stress & 7.000 & 0.667 & 0.333 & 1.833 & 0.000 & 1.000 \\
+mpc inferred goal & combined stress & 0.000 & 0.667 & 0.333 & 2.000 & 0.000 & 1.000 \\
+mpc inferred goal & combined stress & 1.000 & 0.667 & 0.333 & 2.167 & 0.000 & 0.833 \\
+mpc inferred goal & combined stress & 2.000 & 0.833 & 0.167 & 2.167 & 0.000 & 1.000 \\
+mpc inferred goal & combined stress & 3.000 & 0.667 & 0.333 & 2.000 & 0.000 & 1.000 \\
+mpc inferred goal & combined stress & 4.000 & 0.833 & 0.167 & 1.667 & 0.000 & 1.000 \\
+mpc inferred goal & combined stress & 5.000 & 0.833 & 0.167 & 2.333 & 0.000 & 1.000 \\
+mpc inferred goal & combined stress & 6.000 & 0.667 & 0.333 & 2.000 & 0.000 & 1.000 \\
+mpc inferred goal & combined stress & 7.000 & 0.833 & 0.167 & 2.500 & 0.000 & 0.833 \\
+mpc inferred goal & conflicting corrections & 0.000 & 0.833 & 0.167 & 1.667 & 0.000 & 1.000 \\
+mpc inferred goal & conflicting corrections & 1.000 & 0.667 & 0.333 & 2.667 & 0.000 & 0.833 \\
+mpc inferred goal & conflicting corrections & 2.000 & 0.833 & 0.167 & 1.833 & 0.000 & 1.000 \\
+mpc inferred goal & conflicting corrections & 3.000 & 0.833 & 0.167 & 2.500 & 0.000 & 0.833 \\
+mpc inferred goal & conflicting corrections & 4.000 & 0.667 & 0.333 & 2.167 & 0.000 & 1.000 \\
+mpc inferred goal & conflicting corrections & 5.000 & 0.667 & 0.333 & 2.167 & 0.000 & 0.833 \\
+mpc inferred goal & conflicting corrections & 6.000 & 1.000 & 0.000 & 1.500 & 0.000 & 1.000 \\
+mpc inferred goal & conflicting corrections & 7.000 & 0.667 & 0.333 & 3.000 & 0.000 & 1.000 \\
+mpc inferred goal & correction dropout burst & 0.000 & 0.500 & 0.500 & 2.833 & 0.000 & 0.667 \\
+mpc inferred goal & correction dropout burst & 1.000 & 0.667 & 0.333 & 2.000 & 0.000 & 1.000 \\
+mpc inferred goal & correction dropout burst & 2.000 & 0.500 & 0.500 & 2.500 & 0.000 & 0.667 \\
+mpc inferred goal & correction dropout burst & 3.000 & 0.500 & 0.500 & 2.333 & 0.000 & 1.000 \\
+mpc inferred goal & correction dropout burst & 4.000 & 0.667 & 0.333 & 2.500 & 0.000 & 0.833 \\
+mpc inferred goal & correction dropout burst & 5.000 & 0.667 & 0.333 & 2.167 & 0.000 & 1.000 \\
+mpc inferred goal & correction dropout burst & 6.000 & 0.500 & 0.500 & 2.167 & 0.000 & 1.000 \\
+mpc inferred goal & correction dropout burst & 7.000 & 0.667 & 0.333 & 1.667 & 0.000 & 1.000 \\
+mpc inferred goal & delayed correction & 0.000 & 0.833 & 0.167 & 1.833 & 0.000 & 1.000 \\
+mpc inferred goal & delayed correction & 1.000 & 0.833 & 0.167 & 1.167 & 0.000 & 1.000 \\
+mpc inferred goal & delayed correction & 2.000 & 0.667 & 0.333 & 2.167 & 0.000 & 1.000 \\
+mpc inferred goal & delayed correction & 3.000 & 0.667 & 0.333 & 2.000 & 0.000 & 1.000 \\
+mpc inferred goal & delayed correction & 4.000 & 1.000 & 0.000 & 1.833 & 0.000 & 1.000 \\
+mpc inferred goal & delayed correction & 5.000 & 0.833 & 0.167 & 1.833 & 0.000 & 1.000 \\
+mpc inferred goal & delayed correction & 6.000 & 0.667 & 0.333 & 2.167 & 0.000 & 1.000 \\
+mpc inferred goal & delayed correction & 7.000 & 0.833 & 0.167 & 1.667 & 0.000 & 1.000 \\
+mpc inferred goal & embodiment control loss & 0.000 & 0.667 & 0.167 & 1.667 & 0.000 & 1.000 \\
+mpc inferred goal & embodiment control loss & 1.000 & 0.833 & 0.167 & 1.667 & 0.000 & 0.833 \\
+mpc inferred goal & embodiment control loss & 2.000 & 0.833 & 0.167 & 1.000 & 0.000 & 1.000 \\
+mpc inferred goal & embodiment control loss & 3.000 & 0.833 & 0.167 & 2.000 & 0.000 & 1.000 \\
+mpc inferred goal & embodiment control loss & 4.000 & 0.500 & 0.333 & 1.500 & 0.000 & 1.000 \\
+mpc inferred goal & embodiment control loss & 5.000 & 0.667 & 0.333 & 1.833 & 0.000 & 1.000 \\
+mpc inferred goal & embodiment control loss & 6.000 & 0.500 & 0.333 & 2.167 & 0.000 & 1.000 \\
+mpc inferred goal & embodiment control loss & 7.000 & 0.667 & 0.333 & 2.000 & 0.000 & 1.000 \\
+mpc inferred goal & embodiment shift & 0.000 & 0.833 & 0.167 & 0.833 & 0.000 & 1.000 \\
+mpc inferred goal & embodiment shift & 1.000 & 0.833 & 0.167 & 1.833 & 0.000 & 1.000 \\
+mpc inferred goal & embodiment shift & 2.000 & 0.667 & 0.333 & 1.667 & 0.000 & 1.000 \\
+mpc inferred goal & embodiment shift & 3.000 & 0.833 & 0.167 & 2.000 & 0.000 & 1.000 \\
+mpc inferred goal & embodiment shift & 4.000 & 1.000 & 0.000 & 0.667 & 0.000 & 1.000 \\
+mpc inferred goal & embodiment shift & 5.000 & 1.000 & 0.000 & 1.167 & 0.000 & 1.000 \\
+mpc inferred goal & embodiment shift & 6.000 & 1.000 & 0.000 & 1.167 & 0.000 & 1.000 \\
+mpc inferred goal & embodiment shift & 7.000 & 0.833 & 0.167 & 2.167 & 0.000 & 1.000 \\
+mpc inferred goal & hidden goal shift & 0.000 & 0.833 & 0.167 & 1.667 & 0.000 & 1.000 \\
+mpc inferred goal & hidden goal shift & 1.000 & 1.000 & 0.000 & 1.167 & 0.000 & 1.000 \\
+mpc inferred goal & hidden goal shift & 2.000 & 1.000 & 0.000 & 1.333 & 0.000 & 1.000 \\
+mpc inferred goal & hidden goal shift & 3.000 & 0.833 & 0.167 & 2.167 & 0.000 & 1.000 \\
+mpc inferred goal & hidden goal shift & 4.000 & 0.833 & 0.167 & 1.667 & 0.000 & 0.833 \\
+mpc inferred goal & hidden goal shift & 5.000 & 1.000 & 0.000 & 0.667 & 0.000 & 1.000 \\
+mpc inferred goal & hidden goal shift & 6.000 & 0.500 & 0.500 & 2.333 & 0.000 & 1.000 \\
+mpc inferred goal & hidden goal shift & 7.000 & 0.833 & 0.167 & 1.833 & 0.000 & 1.000 \\
+mpc inferred goal & misleading demonstration & 0.000 & 1.000 & 0.000 & 2.167 & 0.000 & 0.833 \\
+mpc inferred goal & misleading demonstration & 1.000 & 1.000 & 0.000 & 1.667 & 0.000 & 1.000 \\
+mpc inferred goal & misleading demonstration & 2.000 & 1.000 & 0.000 & 1.500 & 0.000 & 1.000 \\
+mpc inferred goal & misleading demonstration & 3.000 & 0.667 & 0.333 & 2.333 & 0.000 & 0.667 \\
+mpc inferred goal & misleading demonstration & 4.000 & 1.000 & 0.000 & 1.333 & 0.000 & 1.000 \\
+mpc inferred goal & misleading demonstration & 5.000 & 0.667 & 0.333 & 2.333 & 0.000 & 0.667 \\
+mpc inferred goal & misleading demonstration & 6.000 & 1.000 & 0.000 & 1.500 & 0.000 & 1.000 \\
+mpc inferred goal & misleading demonstration & 7.000 & 0.833 & 0.167 & 1.500 & 0.000 & 1.000 \\
+mpc inferred goal & near symmetric goals & 0.000 & 0.833 & 0.167 & 2.000 & 0.000 & 0.833 \\
+mpc inferred goal & near symmetric goals & 1.000 & 0.667 & 0.333 & 1.833 & 0.000 & 0.833 \\
+mpc inferred goal & near symmetric goals & 2.000 & 0.833 & 0.167 & 2.000 & 0.000 & 0.833 \\
+mpc inferred goal & near symmetric goals & 3.000 & 0.667 & 0.333 & 2.000 & 0.000 & 0.667 \\
+mpc inferred goal & near symmetric goals & 4.000 & 1.000 & 0.000 & 1.333 & 0.000 & 1.000 \\
+mpc inferred goal & near symmetric goals & 5.000 & 0.833 & 0.167 & 1.500 & 0.000 & 0.833 \\
+mpc inferred goal & near symmetric goals & 6.000 & 0.500 & 0.500 & 2.333 & 0.000 & 0.833 \\
+mpc inferred goal & near symmetric goals & 7.000 & 0.833 & 0.167 & 1.833 & 0.000 & 0.833 \\
+mpc inferred goal & nominal & 0.000 & 1.000 & 0.000 & 0.333 & 0.000 & 1.000 \\
+mpc inferred goal & nominal & 1.000 & 1.000 & 0.000 & 0.333 & 0.000 & 1.000 \\
+mpc inferred goal & nominal & 2.000 & 1.000 & 0.000 & 0.667 & 0.000 & 1.000 \\
+mpc inferred goal & nominal & 3.000 & 1.000 & 0.000 & 0.333 & 0.000 & 1.000 \\
+mpc inferred goal & nominal & 4.000 & 1.000 & 0.000 & 0.167 & 0.000 & 1.000 \\
+mpc inferred goal & nominal & 5.000 & 1.000 & 0.000 & 0.333 & 0.000 & 1.000 \\
+mpc inferred goal & nominal & 6.000 & 1.000 & 0.000 & 0.333 & 0.000 & 1.000 \\
+mpc inferred goal & nominal & 7.000 & 1.000 & 0.000 & 0.333 & 0.000 & 1.000 \\
+mpc inferred goal & obstacle induced correction & 0.000 & 1.000 & 0.000 & 1.500 & 0.000 & 1.000 \\
+mpc inferred goal & obstacle induced correction & 1.000 & 0.667 & 0.333 & 2.000 & 0.000 & 1.000 \\
+mpc inferred goal & obstacle induced correction & 2.000 & 1.000 & 0.000 & 0.833 & 0.000 & 1.000 \\
+mpc inferred goal & obstacle induced correction & 3.000 & 1.000 & 0.000 & 1.333 & 0.000 & 1.000 \\
+mpc inferred goal & obstacle induced correction & 4.000 & 0.500 & 0.500 & 2.667 & 0.000 & 1.000 \\
+mpc inferred goal & obstacle induced correction & 5.000 & 0.667 & 0.333 & 2.833 & 0.000 & 1.000 \\
+mpc inferred goal & obstacle induced correction & 6.000 & 1.000 & 0.000 & 1.833 & 0.000 & 1.000 \\
+mpc inferred goal & obstacle induced correction & 7.000 & 0.833 & 0.167 & 1.833 & 0.000 & 1.000 \\
+mpc inferred goal & sparse correction & 0.000 & 0.667 & 0.333 & 1.833 & 0.000 & 0.833 \\
+mpc inferred goal & sparse correction & 1.000 & 0.833 & 0.167 & 1.167 & 0.000 & 0.833 \\
+mpc inferred goal & sparse correction & 2.000 & 0.667 & 0.333 & 1.333 & 0.000 & 0.833 \\
+mpc inferred goal & sparse correction & 3.000 & 0.667 & 0.333 & 1.333 & 0.000 & 0.667 \\
+mpc inferred goal & sparse correction & 4.000 & 0.833 & 0.167 & 1.000 & 0.000 & 0.833 \\
+mpc inferred goal & sparse correction & 5.000 & 0.667 & 0.500 & 1.833 & 0.000 & 0.667 \\
+mpc inferred goal & sparse correction & 6.000 & 0.500 & 0.500 & 1.667 & 0.000 & 0.667 \\
+mpc inferred goal & sparse correction & 7.000 & 0.833 & 0.167 & 1.667 & 0.000 & 0.833 \\
+observed only bc & adversarial hint shift & 0.000 & 0.167 & 0.833 & 4.000 & 0.000 & 0.167 \\
+observed only bc & adversarial hint shift & 1.000 & 0.000 & 1.000 & 4.333 & 0.000 & 0.000 \\
+observed only bc & adversarial hint shift & 2.000 & 0.167 & 0.833 & 3.667 & 0.000 & 0.167 \\
+observed only bc & adversarial hint shift & 3.000 & 0.000 & 1.000 & 4.333 & 0.000 & 0.000 \\
+observed only bc & adversarial hint shift & 4.000 & 0.000 & 1.000 & 4.333 & 0.000 & 0.000 \\
+observed only bc & adversarial hint shift & 5.000 & 0.000 & 1.000 & 4.833 & 0.000 & 0.000 \\
+observed only bc & adversarial hint shift & 6.000 & 0.000 & 1.000 & 4.667 & 0.000 & 0.000 \\
+observed only bc & adversarial hint shift & 7.000 & 0.000 & 1.000 & 5.000 & 0.000 & 0.000 \\
+observed only bc & ambiguous nonverbal correction & 0.000 & 0.000 & 1.000 & 4.000 & 0.000 & 0.000 \\
+observed only bc & ambiguous nonverbal correction & 1.000 & 0.167 & 0.833 & 3.333 & 0.000 & 0.167 \\
+observed only bc & ambiguous nonverbal correction & 2.000 & 0.167 & 0.833 & 3.333 & 0.000 & 0.167 \\
+observed only bc & ambiguous nonverbal correction & 3.000 & 0.333 & 0.667 & 2.667 & 0.000 & 0.333 \\
+observed only bc & ambiguous nonverbal correction & 4.000 & 0.000 & 1.000 & 4.000 & 0.000 & 0.000 \\
+observed only bc & ambiguous nonverbal correction & 5.000 & 0.167 & 0.833 & 3.333 & 0.000 & 0.167 \\
+observed only bc & ambiguous nonverbal correction & 6.000 & 0.333 & 0.667 & 2.667 & 0.000 & 0.333 \\
+observed only bc & ambiguous nonverbal correction & 7.000 & 0.167 & 0.833 & 3.333 & 0.000 & 0.167 \\
+observed only bc & combined extreme stress & 0.000 & 0.000 & 1.000 & 4.000 & 0.000 & 0.000 \\
+observed only bc & combined extreme stress & 1.000 & 0.000 & 1.000 & 4.000 & 0.000 & 0.000 \\
+observed only bc & combined extreme stress & 2.000 & 0.000 & 1.000 & 4.000 & 0.000 & 0.000 \\
+observed only bc & combined extreme stress & 3.000 & 0.167 & 0.833 & 3.000 & 0.000 & 0.167 \\
+observed only bc & combined extreme stress & 4.000 & 0.000 & 1.000 & 3.833 & 0.000 & 0.000 \\
+observed only bc & combined extreme stress & 5.000 & 0.167 & 0.833 & 3.167 & 0.000 & 0.167 \\
+observed only bc & combined extreme stress & 6.000 & 0.000 & 1.000 & 4.000 & 0.000 & 0.000 \\
+observed only bc & combined extreme stress & 7.000 & 0.000 & 1.000 & 3.667 & 0.000 & 0.000 \\
+observed only bc & combined stress & 0.000 & 0.000 & 1.000 & 4.667 & 0.000 & 0.000 \\
+observed only bc & combined stress & 1.000 & 0.167 & 0.833 & 3.833 & 0.000 & 0.167 \\
+observed only bc & combined stress & 2.000 & 0.000 & 1.000 & 4.833 & 0.000 & 0.000 \\
+observed only bc & combined stress & 3.000 & 0.000 & 1.000 & 4.333 & 0.000 & 0.000 \\
+observed only bc & combined stress & 4.000 & 0.000 & 1.000 & 4.667 & 0.000 & 0.000 \\
+observed only bc & combined stress & 5.000 & 0.000 & 1.000 & 4.833 & 0.000 & 0.000 \\
+observed only bc & combined stress & 6.000 & 0.000 & 1.000 & 4.500 & 0.000 & 0.000 \\
+observed only bc & combined stress & 7.000 & 0.333 & 0.667 & 3.333 & 0.000 & 0.333 \\
+observed only bc & conflicting corrections & 0.000 & 0.167 & 0.833 & 3.833 & 0.000 & 0.167 \\
+observed only bc & conflicting corrections & 1.000 & 0.167 & 0.833 & 4.167 & 0.000 & 0.167 \\
+observed only bc & conflicting corrections & 2.000 & 0.167 & 0.833 & 4.333 & 0.000 & 0.167 \\
+observed only bc & conflicting corrections & 3.000 & 0.167 & 0.833 & 4.333 & 0.000 & 0.167 \\
+observed only bc & conflicting corrections & 4.000 & 0.167 & 0.833 & 4.500 & 0.000 & 0.167 \\
+observed only bc & conflicting corrections & 5.000 & 0.167 & 0.833 & 3.833 & 0.000 & 0.167 \\
+observed only bc & conflicting corrections & 6.000 & 0.167 & 0.833 & 3.667 & 0.000 & 0.167 \\
+observed only bc & conflicting corrections & 7.000 & 0.167 & 0.833 & 4.500 & 0.000 & 0.167 \\
+observed only bc & correction dropout burst & 0.000 & 0.167 & 0.833 & 4.000 & 0.000 & 0.167 \\
+observed only bc & correction dropout burst & 1.000 & 0.000 & 1.000 & 4.667 & 0.000 & 0.000 \\
+observed only bc & correction dropout burst & 2.000 & 0.000 & 1.000 & 4.833 & 0.000 & 0.000 \\
+observed only bc & correction dropout burst & 3.000 & 0.167 & 0.833 & 3.500 & 0.000 & 0.167 \\
+observed only bc & correction dropout burst & 4.000 & 0.167 & 0.833 & 4.167 & 0.000 & 0.167 \\
+observed only bc & correction dropout burst & 5.000 & 0.000 & 1.000 & 5.000 & 0.000 & 0.000 \\
+observed only bc & correction dropout burst & 6.000 & 0.000 & 1.000 & 4.833 & 0.000 & 0.000 \\
+observed only bc & correction dropout burst & 7.000 & 0.000 & 1.000 & 4.167 & 0.000 & 0.000 \\
+observed only bc & delayed correction & 0.000 & 0.000 & 1.000 & 3.833 & 0.000 & 0.000 \\
+observed only bc & delayed correction & 1.000 & 0.500 & 0.500 & 2.167 & 0.000 & 0.500 \\
+observed only bc & delayed correction & 2.000 & 0.167 & 0.833 & 3.333 & 0.000 & 0.167 \\
+observed only bc & delayed correction & 3.000 & 0.167 & 0.833 & 3.333 & 0.000 & 0.167 \\
+observed only bc & delayed correction & 4.000 & 0.000 & 1.000 & 3.500 & 0.000 & 0.000 \\
+observed only bc & delayed correction & 5.000 & 0.000 & 1.000 & 3.833 & 0.000 & 0.000 \\
+observed only bc & delayed correction & 6.000 & 0.000 & 1.000 & 3.833 & 0.000 & 0.000 \\
+observed only bc & delayed correction & 7.000 & 0.000 & 1.000 & 3.667 & 0.000 & 0.000 \\
+observed only bc & embodiment control loss & 0.000 & 0.333 & 0.667 & 2.667 & 0.000 & 0.333 \\
+observed only bc & embodiment control loss & 1.000 & 0.333 & 0.667 & 3.000 & 0.000 & 0.333 \\
+observed only bc & embodiment control loss & 2.000 & 0.167 & 0.833 & 2.833 & 0.000 & 0.167 \\
+observed only bc & embodiment control loss & 3.000 & 0.167 & 0.833 & 3.167 & 0.000 & 0.167 \\
+observed only bc & embodiment control loss & 4.000 & 0.167 & 0.833 & 2.833 & 0.000 & 0.167 \\
+observed only bc & embodiment control loss & 5.000 & 0.167 & 0.833 & 3.333 & 0.000 & 0.167 \\
+observed only bc & embodiment control loss & 6.000 & 0.000 & 1.000 & 4.000 & 0.000 & 0.000 \\
+observed only bc & embodiment control loss & 7.000 & 0.000 & 1.000 & 4.000 & 0.000 & 0.000 \\
+observed only bc & embodiment shift & 0.000 & 0.333 & 0.667 & 2.333 & 0.000 & 0.333 \\
+observed only bc & embodiment shift & 1.000 & 0.000 & 1.000 & 3.667 & 0.000 & 0.000 \\
+observed only bc & embodiment shift & 2.000 & 0.000 & 1.000 & 4.000 & 0.000 & 0.000 \\
+observed only bc & embodiment shift & 3.000 & 0.000 & 1.000 & 3.833 & 0.000 & 0.000 \\
+observed only bc & embodiment shift & 4.000 & 0.333 & 0.667 & 2.500 & 0.000 & 0.333 \\
+observed only bc & embodiment shift & 5.000 & 0.500 & 0.500 & 2.333 & 0.000 & 0.500 \\
+observed only bc & embodiment shift & 6.000 & 0.333 & 0.667 & 2.667 & 0.000 & 0.333 \\
+observed only bc & embodiment shift & 7.000 & 0.167 & 0.833 & 3.333 & 0.000 & 0.167 \\
+observed only bc & hidden goal shift & 0.000 & 0.333 & 0.667 & 2.667 & 0.000 & 0.333 \\
+observed only bc & hidden goal shift & 1.000 & 0.333 & 0.667 & 2.500 & 0.000 & 0.333 \\
+observed only bc & hidden goal shift & 2.000 & 0.167 & 0.833 & 3.167 & 0.000 & 0.167 \\
+observed only bc & hidden goal shift & 3.000 & 0.167 & 0.833 & 3.167 & 0.000 & 0.167 \\
+observed only bc & hidden goal shift & 4.000 & 0.333 & 0.667 & 2.667 & 0.000 & 0.333 \\
+observed only bc & hidden goal shift & 5.000 & 0.500 & 0.500 & 1.333 & 0.000 & 0.500 \\
+observed only bc & hidden goal shift & 6.000 & 0.000 & 1.000 & 3.167 & 0.000 & 0.000 \\
+observed only bc & hidden goal shift & 7.000 & 0.167 & 0.833 & 2.500 & 0.000 & 0.167 \\
+observed only bc & misleading demonstration & 0.000 & 0.000 & 1.000 & 4.000 & 0.000 & 0.000 \\
+observed only bc & misleading demonstration & 1.000 & 0.000 & 1.000 & 3.833 & 0.000 & 0.000 \\
+observed only bc & misleading demonstration & 2.000 & 0.000 & 1.000 & 3.667 & 0.000 & 0.000 \\
+observed only bc & misleading demonstration & 3.000 & 0.167 & 0.833 & 3.500 & 0.000 & 0.167 \\
+observed only bc & misleading demonstration & 4.000 & 0.000 & 1.000 & 4.000 & 0.000 & 0.000 \\
+observed only bc & misleading demonstration & 5.000 & 0.000 & 1.000 & 4.000 & 0.000 & 0.000 \\
+observed only bc & misleading demonstration & 6.000 & 0.000 & 1.000 & 4.000 & 0.000 & 0.000 \\
+observed only bc & misleading demonstration & 7.000 & 0.000 & 1.000 & 3.500 & 0.000 & 0.000 \\
+observed only bc & near symmetric goals & 0.000 & 0.000 & 1.000 & 3.667 & 0.000 & 0.000 \\
+observed only bc & near symmetric goals & 1.000 & 0.167 & 0.833 & 3.000 & 0.000 & 0.167 \\
+observed only bc & near symmetric goals & 2.000 & 0.167 & 0.833 & 3.333 & 0.000 & 0.167 \\
+observed only bc & near symmetric goals & 3.000 & 0.000 & 1.000 & 3.833 & 0.000 & 0.000 \\
+observed only bc & near symmetric goals & 4.000 & 0.000 & 1.000 & 3.667 & 0.000 & 0.000 \\
+observed only bc & near symmetric goals & 5.000 & 0.167 & 0.833 & 2.833 & 0.000 & 0.167 \\
+observed only bc & near symmetric goals & 6.000 & 0.333 & 0.667 & 3.167 & 0.000 & 0.333 \\
+observed only bc & near symmetric goals & 7.000 & 0.167 & 0.833 & 3.667 & 0.000 & 0.167 \\
+observed only bc & nominal & 0.000 & 0.667 & 0.333 & 1.000 & 0.000 & 0.667 \\
+observed only bc & nominal & 1.000 & 0.667 & 0.333 & 1.000 & 0.000 & 0.667 \\
+observed only bc & nominal & 2.000 & 0.500 & 0.500 & 1.500 & 0.000 & 0.500 \\
+observed only bc & nominal & 3.000 & 0.667 & 0.333 & 1.000 & 0.000 & 0.667 \\
+observed only bc & nominal & 4.000 & 0.833 & 0.167 & 0.500 & 0.000 & 0.833 \\
+observed only bc & nominal & 5.000 & 0.667 & 0.333 & 1.000 & 0.000 & 0.667 \\
+observed only bc & nominal & 6.000 & 0.833 & 0.167 & 0.500 & 0.000 & 0.833 \\
+observed only bc & nominal & 7.000 & 0.833 & 0.167 & 0.500 & 0.000 & 0.833 \\
+observed only bc & obstacle induced correction & 0.000 & 0.167 & 0.833 & 3.833 & 0.000 & 0.167 \\
+observed only bc & obstacle induced correction & 1.000 & 0.333 & 0.667 & 3.333 & 0.000 & 0.333 \\
+observed only bc & obstacle induced correction & 2.000 & 0.167 & 0.833 & 3.667 & 0.000 & 0.167 \\
+observed only bc & obstacle induced correction & 3.000 & 0.333 & 0.667 & 3.167 & 0.000 & 0.333 \\
+observed only bc & obstacle induced correction & 4.000 & 0.167 & 0.833 & 3.833 & 0.000 & 0.167 \\
+observed only bc & obstacle induced correction & 5.000 & 0.167 & 0.833 & 4.333 & 0.000 & 0.167 \\
+observed only bc & obstacle induced correction & 6.000 & 0.167 & 0.833 & 3.667 & 0.000 & 0.167 \\
+observed only bc & obstacle induced correction & 7.000 & 0.167 & 0.833 & 3.500 & 0.000 & 0.167 \\
+observed only bc & sparse correction & 0.000 & 0.167 & 0.833 & 1.833 & 0.000 & 0.167 \\
+observed only bc & sparse correction & 1.000 & 0.333 & 0.667 & 1.500 & 0.000 & 0.333 \\
+observed only bc & sparse correction & 2.000 & 0.167 & 0.833 & 1.667 & 0.000 & 0.167 \\
+observed only bc & sparse correction & 3.000 & 0.167 & 0.833 & 1.667 & 0.000 & 0.167 \\
+observed only bc & sparse correction & 4.000 & 0.167 & 0.833 & 1.667 & 0.000 & 0.167 \\
+observed only bc & sparse correction & 5.000 & 0.167 & 0.833 & 1.833 & 0.000 & 0.167 \\
+observed only bc & sparse correction & 6.000 & 0.167 & 0.833 & 1.667 & 0.000 & 0.167 \\
+observed only bc & sparse correction & 7.000 & 0.000 & 1.000 & 2.000 & 0.000 & 0.000 \\
+oracle goal & adversarial hint shift & 0.000 & 1.000 & 0.000 & 0.000 & 0.000 & 1.000 \\
+oracle goal & adversarial hint shift & 1.000 & 1.000 & 0.000 & 0.000 & 0.000 & 1.000 \\
+oracle goal & adversarial hint shift & 2.000 & 1.000 & 0.000 & 0.000 & 0.000 & 1.000 \\
+oracle goal & adversarial hint shift & 3.000 & 1.000 & 0.000 & 0.000 & 0.000 & 1.000 \\
+oracle goal & adversarial hint shift & 4.000 & 1.000 & 0.000 & 0.000 & 0.000 & 1.000 \\
+oracle goal & adversarial hint shift & 5.000 & 1.000 & 0.000 & 0.000 & 0.000 & 1.000 \\
+oracle goal & adversarial hint shift & 6.000 & 1.000 & 0.000 & 0.000 & 0.000 & 1.000 \\
+oracle goal & adversarial hint shift & 7.000 & 1.000 & 0.000 & 0.000 & 0.000 & 1.000 \\
+oracle goal & ambiguous nonverbal correction & 0.000 & 1.000 & 0.000 & 0.000 & 0.000 & 1.000 \\
+oracle goal & ambiguous nonverbal correction & 1.000 & 1.000 & 0.000 & 0.000 & 0.000 & 1.000 \\
+oracle goal & ambiguous nonverbal correction & 2.000 & 1.000 & 0.000 & 0.000 & 0.000 & 1.000 \\
+oracle goal & ambiguous nonverbal correction & 3.000 & 1.000 & 0.000 & 0.000 & 0.000 & 1.000 \\
+oracle goal & ambiguous nonverbal correction & 4.000 & 1.000 & 0.000 & 0.000 & 0.000 & 1.000 \\
+oracle goal & ambiguous nonverbal correction & 5.000 & 1.000 & 0.000 & 0.000 & 0.000 & 1.000 \\
+oracle goal & ambiguous nonverbal correction & 6.000 & 1.000 & 0.000 & 0.000 & 0.000 & 1.000 \\
+oracle goal & ambiguous nonverbal correction & 7.000 & 1.000 & 0.000 & 0.000 & 0.000 & 1.000 \\
+oracle goal & combined extreme stress & 0.000 & 1.000 & 0.000 & 0.000 & 0.000 & 1.000 \\
+oracle goal & combined extreme stress & 1.000 & 1.000 & 0.000 & 0.167 & 0.000 & 1.000 \\
+oracle goal & combined extreme stress & 2.000 & 1.000 & 0.000 & 0.167 & 0.000 & 1.000 \\
+oracle goal & combined extreme stress & 3.000 & 1.000 & 0.000 & 0.000 & 0.000 & 1.000 \\
+oracle goal & combined extreme stress & 4.000 & 1.000 & 0.000 & 0.167 & 0.000 & 1.000 \\
+oracle goal & combined extreme stress & 5.000 & 1.000 & 0.000 & 0.000 & 0.000 & 1.000 \\
+oracle goal & combined extreme stress & 6.000 & 1.000 & 0.000 & 0.333 & 0.000 & 1.000 \\
+oracle goal & combined extreme stress & 7.000 & 1.000 & 0.000 & 0.000 & 0.000 & 1.000 \\
+oracle goal & combined stress & 0.000 & 1.000 & 0.000 & 0.000 & 0.000 & 1.000 \\
+oracle goal & combined stress & 1.000 & 1.000 & 0.000 & 0.167 & 0.000 & 1.000 \\
+oracle goal & combined stress & 2.000 & 1.000 & 0.000 & 0.000 & 0.000 & 1.000 \\
+oracle goal & combined stress & 3.000 & 1.000 & 0.000 & 0.000 & 0.000 & 1.000 \\
+oracle goal & combined stress & 4.000 & 1.000 & 0.000 & 0.000 & 0.000 & 1.000 \\
+oracle goal & combined stress & 5.000 & 1.000 & 0.000 & 0.000 & 0.000 & 1.000 \\
+oracle goal & combined stress & 6.000 & 1.000 & 0.000 & 0.167 & 0.000 & 1.000 \\
+oracle goal & combined stress & 7.000 & 1.000 & 0.000 & 0.000 & 0.000 & 1.000 \\
+oracle goal & conflicting corrections & 0.000 & 1.000 & 0.000 & 0.000 & 0.000 & 1.000 \\
+oracle goal & conflicting corrections & 1.000 & 1.000 & 0.000 & 0.000 & 0.000 & 1.000 \\
+oracle goal & conflicting corrections & 2.000 & 1.000 & 0.000 & 0.167 & 0.000 & 1.000 \\
+oracle goal & conflicting corrections & 3.000 & 1.000 & 0.000 & 0.000 & 0.000 & 1.000 \\
+oracle goal & conflicting corrections & 4.000 & 1.000 & 0.000 & 0.000 & 0.000 & 1.000 \\
+oracle goal & conflicting corrections & 5.000 & 1.000 & 0.000 & 0.000 & 0.000 & 1.000 \\
+oracle goal & conflicting corrections & 6.000 & 1.000 & 0.000 & 0.000 & 0.000 & 1.000 \\
+oracle goal & conflicting corrections & 7.000 & 1.000 & 0.000 & 0.000 & 0.000 & 1.000 \\
+oracle goal & correction dropout burst & 0.000 & 1.000 & 0.000 & 0.000 & 0.000 & 1.000 \\
+oracle goal & correction dropout burst & 1.000 & 1.000 & 0.000 & 0.000 & 0.000 & 1.000 \\
+oracle goal & correction dropout burst & 2.000 & 1.000 & 0.000 & 0.000 & 0.000 & 1.000 \\
+oracle goal & correction dropout burst & 3.000 & 1.000 & 0.000 & 0.000 & 0.000 & 1.000 \\
+oracle goal & correction dropout burst & 4.000 & 1.000 & 0.000 & 0.000 & 0.000 & 1.000 \\
+oracle goal & correction dropout burst & 5.000 & 1.000 & 0.000 & 0.000 & 0.000 & 1.000 \\
+oracle goal & correction dropout burst & 6.000 & 1.000 & 0.000 & 0.000 & 0.000 & 1.000 \\
+oracle goal & correction dropout burst & 7.000 & 1.000 & 0.000 & 0.000 & 0.000 & 1.000 \\
+oracle goal & delayed correction & 0.000 & 1.000 & 0.000 & 0.000 & 0.000 & 1.000 \\
+oracle goal & delayed correction & 1.000 & 1.000 & 0.000 & 0.000 & 0.000 & 1.000 \\
+oracle goal & delayed correction & 2.000 & 1.000 & 0.000 & 0.000 & 0.000 & 1.000 \\
+oracle goal & delayed correction & 3.000 & 1.000 & 0.000 & 0.000 & 0.000 & 1.000 \\
+oracle goal & delayed correction & 4.000 & 1.000 & 0.000 & 0.000 & 0.000 & 1.000 \\
+oracle goal & delayed correction & 5.000 & 1.000 & 0.000 & 0.000 & 0.000 & 1.000 \\
+oracle goal & delayed correction & 6.000 & 1.000 & 0.000 & 0.000 & 0.000 & 1.000 \\
+oracle goal & delayed correction & 7.000 & 1.000 & 0.000 & 0.000 & 0.000 & 1.000 \\
+oracle goal & embodiment control loss & 0.000 & 1.000 & 0.000 & 0.167 & 0.000 & 1.000 \\
+oracle goal & embodiment control loss & 1.000 & 1.000 & 0.000 & 0.000 & 0.000 & 1.000 \\
+oracle goal & embodiment control loss & 2.000 & 1.000 & 0.000 & 0.000 & 0.000 & 1.000 \\
+oracle goal & embodiment control loss & 3.000 & 1.000 & 0.000 & 0.000 & 0.000 & 1.000 \\
+oracle goal & embodiment control loss & 4.000 & 1.000 & 0.000 & 0.000 & 0.000 & 1.000 \\
+oracle goal & embodiment control loss & 5.000 & 1.000 & 0.000 & 0.000 & 0.000 & 1.000 \\
+oracle goal & embodiment control loss & 6.000 & 1.000 & 0.000 & 0.000 & 0.000 & 1.000 \\
+oracle goal & embodiment control loss & 7.000 & 1.000 & 0.000 & 0.000 & 0.000 & 1.000 \\
+oracle goal & embodiment shift & 0.000 & 1.000 & 0.000 & 0.000 & 0.000 & 1.000 \\
+oracle goal & embodiment shift & 1.000 & 1.000 & 0.000 & 0.000 & 0.000 & 1.000 \\
+oracle goal & embodiment shift & 2.000 & 1.000 & 0.000 & 0.000 & 0.000 & 1.000 \\
+oracle goal & embodiment shift & 3.000 & 1.000 & 0.000 & 0.000 & 0.000 & 1.000 \\
+oracle goal & embodiment shift & 4.000 & 1.000 & 0.000 & 0.000 & 0.000 & 1.000 \\
+oracle goal & embodiment shift & 5.000 & 1.000 & 0.000 & 0.000 & 0.000 & 1.000 \\
+oracle goal & embodiment shift & 6.000 & 1.000 & 0.000 & 0.000 & 0.000 & 1.000 \\
+oracle goal & embodiment shift & 7.000 & 1.000 & 0.000 & 0.000 & 0.000 & 1.000 \\
+oracle goal & hidden goal shift & 0.000 & 1.000 & 0.000 & 0.000 & 0.000 & 1.000 \\
+oracle goal & hidden goal shift & 1.000 & 1.000 & 0.000 & 0.000 & 0.000 & 1.000 \\
+oracle goal & hidden goal shift & 2.000 & 1.000 & 0.000 & 0.000 & 0.000 & 1.000 \\
+oracle goal & hidden goal shift & 3.000 & 1.000 & 0.000 & 0.000 & 0.000 & 1.000 \\
+oracle goal & hidden goal shift & 4.000 & 1.000 & 0.000 & 0.000 & 0.000 & 1.000 \\
+oracle goal & hidden goal shift & 5.000 & 1.000 & 0.000 & 0.000 & 0.000 & 1.000 \\
+oracle goal & hidden goal shift & 6.000 & 1.000 & 0.000 & 0.167 & 0.000 & 1.000 \\
+oracle goal & hidden goal shift & 7.000 & 1.000 & 0.000 & 0.000 & 0.000 & 1.000 \\
+oracle goal & misleading demonstration & 0.000 & 1.000 & 0.000 & 0.000 & 0.000 & 1.000 \\
+oracle goal & misleading demonstration & 1.000 & 1.000 & 0.000 & 0.000 & 0.000 & 1.000 \\
+oracle goal & misleading demonstration & 2.000 & 1.000 & 0.000 & 0.000 & 0.000 & 1.000 \\
+oracle goal & misleading demonstration & 3.000 & 1.000 & 0.000 & 0.000 & 0.000 & 1.000 \\
+oracle goal & misleading demonstration & 4.000 & 1.000 & 0.000 & 0.000 & 0.000 & 1.000 \\
+oracle goal & misleading demonstration & 5.000 & 1.000 & 0.000 & 0.000 & 0.000 & 1.000 \\
+oracle goal & misleading demonstration & 6.000 & 1.000 & 0.000 & 0.000 & 0.000 & 1.000 \\
+oracle goal & misleading demonstration & 7.000 & 1.000 & 0.000 & 0.000 & 0.000 & 1.000 \\
+oracle goal & near symmetric goals & 0.000 & 1.000 & 0.000 & 0.000 & 0.000 & 1.000 \\
+oracle goal & near symmetric goals & 1.000 & 1.000 & 0.000 & 0.000 & 0.000 & 1.000 \\
+oracle goal & near symmetric goals & 2.000 & 1.000 & 0.000 & 0.000 & 0.000 & 1.000 \\
+oracle goal & near symmetric goals & 3.000 & 1.000 & 0.000 & 0.000 & 0.000 & 1.000 \\
+oracle goal & near symmetric goals & 4.000 & 1.000 & 0.000 & 0.000 & 0.000 & 1.000 \\
+oracle goal & near symmetric goals & 5.000 & 1.000 & 0.000 & 0.000 & 0.000 & 1.000 \\
+oracle goal & near symmetric goals & 6.000 & 1.000 & 0.000 & 0.000 & 0.000 & 1.000 \\
+oracle goal & near symmetric goals & 7.000 & 1.000 & 0.000 & 0.000 & 0.000 & 1.000 \\
+oracle goal & nominal & 0.000 & 1.000 & 0.000 & 0.000 & 0.000 & 1.000 \\
+oracle goal & nominal & 1.000 & 1.000 & 0.000 & 0.000 & 0.000 & 1.000 \\
+oracle goal & nominal & 2.000 & 1.000 & 0.000 & 0.000 & 0.000 & 1.000 \\
+oracle goal & nominal & 3.000 & 1.000 & 0.000 & 0.000 & 0.000 & 1.000 \\
+oracle goal & nominal & 4.000 & 1.000 & 0.000 & 0.000 & 0.000 & 1.000 \\
+oracle goal & nominal & 5.000 & 1.000 & 0.000 & 0.000 & 0.000 & 1.000 \\
+oracle goal & nominal & 6.000 & 1.000 & 0.000 & 0.000 & 0.000 & 1.000 \\
+oracle goal & nominal & 7.000 & 1.000 & 0.000 & 0.000 & 0.000 & 1.000 \\
+oracle goal & obstacle induced correction & 0.000 & 1.000 & 0.000 & 0.167 & 0.000 & 1.000 \\
+oracle goal & obstacle induced correction & 1.000 & 1.000 & 0.000 & 0.000 & 0.000 & 1.000 \\
+oracle goal & obstacle induced correction & 2.000 & 1.000 & 0.000 & 0.000 & 0.000 & 1.000 \\
+oracle goal & obstacle induced correction & 3.000 & 1.000 & 0.000 & 0.167 & 0.000 & 1.000 \\
+oracle goal & obstacle induced correction & 4.000 & 1.000 & 0.000 & 0.167 & 0.000 & 1.000 \\
+oracle goal & obstacle induced correction & 5.000 & 1.000 & 0.000 & 0.000 & 0.000 & 1.000 \\
+oracle goal & obstacle induced correction & 6.000 & 1.000 & 0.000 & 0.167 & 0.000 & 1.000 \\
+oracle goal & obstacle induced correction & 7.000 & 1.000 & 0.000 & 0.000 & 0.000 & 1.000 \\
+oracle goal & sparse correction & 0.000 & 1.000 & 0.000 & 0.000 & 0.000 & 1.000 \\
+oracle goal & sparse correction & 1.000 & 1.000 & 0.000 & 0.000 & 0.000 & 1.000 \\
+oracle goal & sparse correction & 2.000 & 1.000 & 0.000 & 0.000 & 0.000 & 1.000 \\
+oracle goal & sparse correction & 3.000 & 1.000 & 0.000 & 0.000 & 0.000 & 1.000 \\
+oracle goal & sparse correction & 4.000 & 1.000 & 0.000 & 0.000 & 0.000 & 1.000 \\
+oracle goal & sparse correction & 5.000 & 1.000 & 0.000 & 0.167 & 0.000 & 1.000 \\
+oracle goal & sparse correction & 6.000 & 1.000 & 0.000 & 0.000 & 0.000 & 1.000 \\
+oracle goal & sparse correction & 7.000 & 1.000 & 0.000 & 0.167 & 0.000 & 1.000 \\
+particle belief planner & adversarial hint shift & 0.000 & 0.500 & 0.500 & 3.667 & 3.000 & 1.000 \\
+particle belief planner & adversarial hint shift & 1.000 & 0.167 & 0.833 & 3.833 & 3.000 & 1.000 \\
+particle belief planner & adversarial hint shift & 2.000 & 0.333 & 0.667 & 4.167 & 3.000 & 0.667 \\
+particle belief planner & adversarial hint shift & 3.000 & 0.667 & 0.333 & 2.667 & 3.000 & 1.000 \\
+particle belief planner & adversarial hint shift & 4.000 & 0.667 & 0.333 & 3.667 & 3.000 & 1.000 \\
+particle belief planner & adversarial hint shift & 5.000 & 0.500 & 0.500 & 3.667 & 3.000 & 0.833 \\
+particle belief planner & adversarial hint shift & 6.000 & 0.333 & 0.667 & 3.833 & 3.000 & 0.833 \\
+particle belief planner & adversarial hint shift & 7.000 & 0.333 & 0.667 & 4.167 & 3.000 & 0.833 \\
+particle belief planner & ambiguous nonverbal correction & 0.000 & 1.000 & 0.000 & 2.167 & 3.000 & 1.000 \\
+particle belief planner & ambiguous nonverbal correction & 1.000 & 0.833 & 0.167 & 2.333 & 3.000 & 1.000 \\
+particle belief planner & ambiguous nonverbal correction & 2.000 & 0.833 & 0.000 & 2.500 & 3.000 & 0.833 \\
+particle belief planner & ambiguous nonverbal correction & 3.000 & 1.000 & 0.000 & 2.000 & 3.000 & 1.000 \\
+particle belief planner & ambiguous nonverbal correction & 4.000 & 1.000 & 0.000 & 2.167 & 3.000 & 1.000 \\
+particle belief planner & ambiguous nonverbal correction & 5.000 & 0.833 & 0.167 & 2.167 & 3.000 & 1.000 \\
+particle belief planner & ambiguous nonverbal correction & 6.000 & 1.000 & 0.000 & 1.833 & 3.000 & 1.000 \\
+particle belief planner & ambiguous nonverbal correction & 7.000 & 1.000 & 0.000 & 1.833 & 3.000 & 1.000 \\
+particle belief planner & combined extreme stress & 0.000 & 0.333 & 0.667 & 3.500 & 3.000 & 0.833 \\
+particle belief planner & combined extreme stress & 1.000 & 0.167 & 0.833 & 3.833 & 3.000 & 1.000 \\
+particle belief planner & combined extreme stress & 2.000 & 0.000 & 1.000 & 3.833 & 3.000 & 0.833 \\
+particle belief planner & combined extreme stress & 3.000 & 0.167 & 0.833 & 3.833 & 3.000 & 0.500 \\
+particle belief planner & combined extreme stress & 4.000 & 0.167 & 0.833 & 3.667 & 3.000 & 0.833 \\
+particle belief planner & combined extreme stress & 5.000 & 0.333 & 0.667 & 3.833 & 3.000 & 1.000 \\
+particle belief planner & combined extreme stress & 6.000 & 0.667 & 0.333 & 3.167 & 3.000 & 0.833 \\
+particle belief planner & combined extreme stress & 7.000 & 0.333 & 0.667 & 3.333 & 3.000 & 0.833 \\
+particle belief planner & combined stress & 0.000 & 1.000 & 0.000 & 2.333 & 3.000 & 1.000 \\
+particle belief planner & combined stress & 1.000 & 0.667 & 0.333 & 3.333 & 3.000 & 0.833 \\
+particle belief planner & combined stress & 2.000 & 1.000 & 0.000 & 3.000 & 3.000 & 1.000 \\
+particle belief planner & combined stress & 3.000 & 0.333 & 0.667 & 3.667 & 3.000 & 0.833 \\
+particle belief planner & combined stress & 4.000 & 0.833 & 0.167 & 3.500 & 3.000 & 1.000 \\
+particle belief planner & combined stress & 5.000 & 0.833 & 0.167 & 2.667 & 3.000 & 1.000 \\
+particle belief planner & combined stress & 6.000 & 0.500 & 0.500 & 3.000 & 3.000 & 1.000 \\
+particle belief planner & combined stress & 7.000 & 0.500 & 0.500 & 4.000 & 3.000 & 0.833 \\
+particle belief planner & conflicting corrections & 0.000 & 0.333 & 0.500 & 4.000 & 3.000 & 1.000 \\
+particle belief planner & conflicting corrections & 1.000 & 0.833 & 0.167 & 3.167 & 3.000 & 1.000 \\
+particle belief planner & conflicting corrections & 2.000 & 0.833 & 0.167 & 3.000 & 3.000 & 1.000 \\
+particle belief planner & conflicting corrections & 3.000 & 1.000 & 0.000 & 3.167 & 3.000 & 1.000 \\
+particle belief planner & conflicting corrections & 4.000 & 0.833 & 0.167 & 3.000 & 3.000 & 1.000 \\
+particle belief planner & conflicting corrections & 5.000 & 0.500 & 0.500 & 3.167 & 3.000 & 1.000 \\
+particle belief planner & conflicting corrections & 6.000 & 0.667 & 0.333 & 3.333 & 3.000 & 0.833 \\
+particle belief planner & conflicting corrections & 7.000 & 0.500 & 0.500 & 3.333 & 3.000 & 1.000 \\
+particle belief planner & correction dropout burst & 0.000 & 0.500 & 0.500 & 4.500 & 3.000 & 0.833 \\
+particle belief planner & correction dropout burst & 1.000 & 0.667 & 0.333 & 3.667 & 3.000 & 1.000 \\
+particle belief planner & correction dropout burst & 2.000 & 0.333 & 0.667 & 4.333 & 3.000 & 0.833 \\
+particle belief planner & correction dropout burst & 3.000 & 0.000 & 1.000 & 4.667 & 3.000 & 0.833 \\
+particle belief planner & correction dropout burst & 4.000 & 0.833 & 0.167 & 2.833 & 3.000 & 1.000 \\
+particle belief planner & correction dropout burst & 5.000 & 0.500 & 0.333 & 3.167 & 3.000 & 1.000 \\
+particle belief planner & correction dropout burst & 6.000 & 0.667 & 0.333 & 3.500 & 3.000 & 1.000 \\
+particle belief planner & correction dropout burst & 7.000 & 0.333 & 0.667 & 3.500 & 3.000 & 1.000 \\
+particle belief planner & delayed correction & 0.000 & 0.833 & 0.167 & 2.500 & 3.000 & 1.000 \\
+particle belief planner & delayed correction & 1.000 & 0.500 & 0.333 & 2.833 & 3.000 & 1.000 \\
+particle belief planner & delayed correction & 2.000 & 1.000 & 0.000 & 2.667 & 3.000 & 1.000 \\
+particle belief planner & delayed correction & 3.000 & 0.667 & 0.333 & 3.000 & 3.000 & 1.000 \\
+particle belief planner & delayed correction & 4.000 & 0.667 & 0.333 & 2.500 & 3.000 & 1.000 \\
+particle belief planner & delayed correction & 5.000 & 0.833 & 0.167 & 3.000 & 3.000 & 1.000 \\
+particle belief planner & delayed correction & 6.000 & 0.833 & 0.167 & 2.500 & 3.000 & 1.000 \\
+particle belief planner & delayed correction & 7.000 & 0.667 & 0.333 & 2.833 & 3.000 & 1.000 \\
+particle belief planner & embodiment control loss & 0.000 & 0.667 & 0.167 & 2.833 & 3.000 & 1.000 \\
+particle belief planner & embodiment control loss & 1.000 & 0.667 & 0.000 & 2.667 & 3.000 & 1.000 \\
+particle belief planner & embodiment control loss & 2.000 & 0.833 & 0.167 & 2.167 & 3.000 & 1.000 \\
+particle belief planner & embodiment control loss & 3.000 & 1.000 & 0.000 & 2.333 & 3.000 & 1.000 \\
+particle belief planner & embodiment control loss & 4.000 & 0.667 & 0.333 & 2.500 & 3.000 & 0.833 \\
+particle belief planner & embodiment control loss & 5.000 & 0.333 & 0.333 & 3.000 & 3.000 & 1.000 \\
+particle belief planner & embodiment control loss & 6.000 & 0.667 & 0.333 & 2.833 & 3.000 & 1.000 \\
+particle belief planner & embodiment control loss & 7.000 & 0.500 & 0.333 & 2.667 & 3.000 & 0.833 \\
+particle belief planner & embodiment shift & 0.000 & 0.833 & 0.167 & 2.167 & 3.000 & 1.000 \\
+particle belief planner & embodiment shift & 1.000 & 0.833 & 0.167 & 2.500 & 3.000 & 1.000 \\
+particle belief planner & embodiment shift & 2.000 & 0.500 & 0.500 & 2.667 & 3.000 & 0.833 \\
+particle belief planner & embodiment shift & 3.000 & 1.000 & 0.000 & 2.667 & 3.000 & 1.000 \\
+particle belief planner & embodiment shift & 4.000 & 0.667 & 0.333 & 2.833 & 3.000 & 0.833 \\
+particle belief planner & embodiment shift & 5.000 & 0.833 & 0.167 & 2.333 & 3.000 & 0.833 \\
+particle belief planner & embodiment shift & 6.000 & 1.000 & 0.000 & 2.000 & 3.000 & 1.000 \\
+particle belief planner & embodiment shift & 7.000 & 0.667 & 0.333 & 2.667 & 3.000 & 0.833 \\
+particle belief planner & hidden goal shift & 0.000 & 1.000 & 0.000 & 3.000 & 3.000 & 1.000 \\
+particle belief planner & hidden goal shift & 1.000 & 1.000 & 0.000 & 2.167 & 3.000 & 1.000 \\
+particle belief planner & hidden goal shift & 2.000 & 0.667 & 0.333 & 2.333 & 3.000 & 0.833 \\
+particle belief planner & hidden goal shift & 3.000 & 0.833 & 0.167 & 2.500 & 3.000 & 1.000 \\
+particle belief planner & hidden goal shift & 4.000 & 0.667 & 0.333 & 2.833 & 3.000 & 0.667 \\
+particle belief planner & hidden goal shift & 5.000 & 0.833 & 0.167 & 2.167 & 3.000 & 0.833 \\
+particle belief planner & hidden goal shift & 6.000 & 0.333 & 0.500 & 3.667 & 3.000 & 1.000 \\
+particle belief planner & hidden goal shift & 7.000 & 0.500 & 0.333 & 3.333 & 3.000 & 1.000 \\
+particle belief planner & misleading demonstration & 0.000 & 0.833 & 0.000 & 3.167 & 3.000 & 1.000 \\
+particle belief planner & misleading demonstration & 1.000 & 0.833 & 0.167 & 2.667 & 3.000 & 0.833 \\
+particle belief planner & misleading demonstration & 2.000 & 0.667 & 0.333 & 2.667 & 3.000 & 1.000 \\
+particle belief planner & misleading demonstration & 3.000 & 0.833 & 0.167 & 2.833 & 3.000 & 0.833 \\
+particle belief planner & misleading demonstration & 4.000 & 1.000 & 0.000 & 2.667 & 3.000 & 1.000 \\
+particle belief planner & misleading demonstration & 5.000 & 0.500 & 0.500 & 2.833 & 3.000 & 0.667 \\
+particle belief planner & misleading demonstration & 6.000 & 1.000 & 0.000 & 2.333 & 3.000 & 1.000 \\
+particle belief planner & misleading demonstration & 7.000 & 0.667 & 0.167 & 3.000 & 3.000 & 1.000 \\
+particle belief planner & near symmetric goals & 0.000 & 0.667 & 0.333 & 2.667 & 3.000 & 1.000 \\
+particle belief planner & near symmetric goals & 1.000 & 0.833 & 0.167 & 2.500 & 3.000 & 1.000 \\
+particle belief planner & near symmetric goals & 2.000 & 0.833 & 0.167 & 2.833 & 3.000 & 1.000 \\
+particle belief planner & near symmetric goals & 3.000 & 0.833 & 0.167 & 2.667 & 3.000 & 0.833 \\
+particle belief planner & near symmetric goals & 4.000 & 1.000 & 0.000 & 2.333 & 3.000 & 1.000 \\
+particle belief planner & near symmetric goals & 5.000 & 1.000 & 0.000 & 2.500 & 3.000 & 1.000 \\
+particle belief planner & near symmetric goals & 6.000 & 0.667 & 0.333 & 3.167 & 3.000 & 0.667 \\
+particle belief planner & near symmetric goals & 7.000 & 0.833 & 0.167 & 2.333 & 3.000 & 1.000 \\
+particle belief planner & nominal & 0.000 & 1.000 & 0.000 & 1.333 & 3.000 & 1.000 \\
+particle belief planner & nominal & 1.000 & 1.000 & 0.000 & 1.333 & 3.000 & 1.000 \\
+particle belief planner & nominal & 2.000 & 1.000 & 0.000 & 1.500 & 3.000 & 1.000 \\
+particle belief planner & nominal & 3.000 & 1.000 & 0.000 & 1.333 & 3.000 & 1.000 \\
+particle belief planner & nominal & 4.000 & 1.000 & 0.000 & 1.167 & 3.000 & 1.000 \\
+particle belief planner & nominal & 5.000 & 1.000 & 0.000 & 1.167 & 3.000 & 1.000 \\
+particle belief planner & nominal & 6.000 & 1.000 & 0.000 & 1.167 & 3.000 & 1.000 \\
+particle belief planner & nominal & 7.000 & 1.000 & 0.000 & 1.167 & 3.000 & 1.000 \\
+particle belief planner & obstacle induced correction & 0.000 & 0.667 & 0.333 & 3.167 & 3.000 & 1.000 \\
+particle belief planner & obstacle induced correction & 1.000 & 0.667 & 0.333 & 2.833 & 3.000 & 1.000 \\
+particle belief planner & obstacle induced correction & 2.000 & 0.833 & 0.167 & 2.667 & 3.000 & 1.000 \\
+particle belief planner & obstacle induced correction & 3.000 & 0.833 & 0.167 & 2.333 & 3.000 & 0.833 \\
+particle belief planner & obstacle induced correction & 4.000 & 0.667 & 0.333 & 3.333 & 3.000 & 1.000 \\
+particle belief planner & obstacle induced correction & 5.000 & 0.667 & 0.333 & 3.000 & 3.000 & 1.000 \\
+particle belief planner & obstacle induced correction & 6.000 & 0.833 & 0.167 & 3.000 & 3.000 & 1.000 \\
+particle belief planner & obstacle induced correction & 7.000 & 0.667 & 0.333 & 2.667 & 3.000 & 1.000 \\
+particle belief planner & sparse correction & 0.000 & 0.667 & 0.333 & 1.833 & 3.000 & 0.667 \\
+particle belief planner & sparse correction & 1.000 & 0.333 & 0.667 & 1.833 & 3.000 & 0.333 \\
+particle belief planner & sparse correction & 2.000 & 0.667 & 0.333 & 2.000 & 3.000 & 0.667 \\
+particle belief planner & sparse correction & 3.000 & 0.833 & 0.167 & 1.833 & 3.000 & 0.833 \\
+particle belief planner & sparse correction & 4.000 & 0.667 & 0.333 & 1.833 & 3.000 & 0.667 \\
+particle belief planner & sparse correction & 5.000 & 0.333 & 0.667 & 2.000 & 3.000 & 0.167 \\
+particle belief planner & sparse correction & 6.000 & 0.667 & 0.333 & 1.833 & 3.000 & 0.667 \\
+particle belief planner & sparse correction & 7.000 & 0.833 & 0.167 & 1.833 & 3.000 & 0.833 \\
+random forest goal classifier & adversarial hint shift & 0.000 & 0.667 & 0.333 & 2.833 & 0.000 & 1.000 \\
+random forest goal classifier & adversarial hint shift & 1.000 & 0.833 & 0.167 & 2.167 & 0.000 & 1.000 \\
+random forest goal classifier & adversarial hint shift & 2.000 & 0.333 & 0.667 & 2.833 & 0.000 & 1.000 \\
+random forest goal classifier & adversarial hint shift & 3.000 & 1.000 & 0.000 & 1.833 & 0.000 & 1.000 \\
+random forest goal classifier & adversarial hint shift & 4.000 & 0.833 & 0.167 & 2.167 & 0.000 & 1.000 \\
+random forest goal classifier & adversarial hint shift & 5.000 & 0.667 & 0.333 & 2.667 & 0.000 & 1.000 \\
+random forest goal classifier & adversarial hint shift & 6.000 & 0.500 & 0.333 & 2.667 & 0.000 & 1.000 \\
+random forest goal classifier & adversarial hint shift & 7.000 & 0.833 & 0.000 & 2.500 & 0.000 & 1.000 \\
+random forest goal classifier & ambiguous nonverbal correction & 0.000 & 1.000 & 0.000 & 1.167 & 0.000 & 1.000 \\
+random forest goal classifier & ambiguous nonverbal correction & 1.000 & 1.000 & 0.000 & 1.000 & 0.000 & 1.000 \\
+random forest goal classifier & ambiguous nonverbal correction & 2.000 & 1.000 & 0.000 & 1.333 & 0.000 & 1.000 \\
+random forest goal classifier & ambiguous nonverbal correction & 3.000 & 1.000 & 0.000 & 1.167 & 0.000 & 1.000 \\
+random forest goal classifier & ambiguous nonverbal correction & 4.000 & 1.000 & 0.000 & 1.000 & 0.000 & 1.000 \\
+random forest goal classifier & ambiguous nonverbal correction & 5.000 & 1.000 & 0.000 & 1.167 & 0.000 & 1.000 \\
+random forest goal classifier & ambiguous nonverbal correction & 6.000 & 1.000 & 0.000 & 0.667 & 0.000 & 1.000 \\
+random forest goal classifier & ambiguous nonverbal correction & 7.000 & 0.833 & 0.167 & 1.667 & 0.000 & 1.000 \\
+random forest goal classifier & combined extreme stress & 0.000 & 0.333 & 0.667 & 2.833 & 0.000 & 0.667 \\
+random forest goal classifier & combined extreme stress & 1.000 & 0.500 & 0.500 & 2.833 & 0.000 & 1.000 \\
+random forest goal classifier & combined extreme stress & 2.000 & 0.000 & 1.000 & 3.667 & 0.000 & 0.833 \\
+random forest goal classifier & combined extreme stress & 3.000 & 0.500 & 0.500 & 1.833 & 0.000 & 1.000 \\
+random forest goal classifier & combined extreme stress & 4.000 & 0.500 & 0.500 & 2.333 & 0.000 & 0.833 \\
+random forest goal classifier & combined extreme stress & 5.000 & 0.167 & 0.833 & 3.000 & 0.000 & 0.667 \\
+random forest goal classifier & combined extreme stress & 6.000 & 0.333 & 0.667 & 2.667 & 0.000 & 1.000 \\
+random forest goal classifier & combined extreme stress & 7.000 & 0.333 & 0.667 & 2.500 & 0.000 & 0.667 \\
+random forest goal classifier & combined stress & 0.000 & 0.833 & 0.167 & 2.000 & 0.000 & 1.000 \\
+random forest goal classifier & combined stress & 1.000 & 0.833 & 0.167 & 1.667 & 0.000 & 1.000 \\
+random forest goal classifier & combined stress & 2.000 & 1.000 & 0.000 & 2.167 & 0.000 & 1.000 \\
+random forest goal classifier & combined stress & 3.000 & 0.667 & 0.167 & 2.167 & 0.000 & 1.000 \\
+random forest goal classifier & combined stress & 4.000 & 0.833 & 0.167 & 2.000 & 0.000 & 1.000 \\
+random forest goal classifier & combined stress & 5.000 & 0.833 & 0.167 & 2.000 & 0.000 & 1.000 \\
+random forest goal classifier & combined stress & 6.000 & 0.667 & 0.333 & 2.333 & 0.000 & 1.000 \\
+random forest goal classifier & combined stress & 7.000 & 0.833 & 0.167 & 2.333 & 0.000 & 1.000 \\
+random forest goal classifier & conflicting corrections & 0.000 & 1.000 & 0.000 & 1.333 & 0.000 & 1.000 \\
+random forest goal classifier & conflicting corrections & 1.000 & 0.833 & 0.167 & 2.000 & 0.000 & 1.000 \\
+random forest goal classifier & conflicting corrections & 2.000 & 1.000 & 0.000 & 2.000 & 0.000 & 1.000 \\
+random forest goal classifier & conflicting corrections & 3.000 & 0.833 & 0.167 & 1.833 & 0.000 & 1.000 \\
+random forest goal classifier & conflicting corrections & 4.000 & 0.667 & 0.333 & 2.667 & 0.000 & 1.000 \\
+random forest goal classifier & conflicting corrections & 5.000 & 1.000 & 0.000 & 1.167 & 0.000 & 1.000 \\
+random forest goal classifier & conflicting corrections & 6.000 & 0.667 & 0.333 & 2.000 & 0.000 & 1.000 \\
+random forest goal classifier & conflicting corrections & 7.000 & 0.833 & 0.167 & 2.500 & 0.000 & 1.000 \\
+random forest goal classifier & correction dropout burst & 0.000 & 0.667 & 0.333 & 2.333 & 0.000 & 0.833 \\
+random forest goal classifier & correction dropout burst & 1.000 & 0.667 & 0.333 & 1.833 & 0.000 & 1.000 \\
+random forest goal classifier & correction dropout burst & 2.000 & 0.333 & 0.667 & 3.500 & 0.000 & 0.667 \\
+random forest goal classifier & correction dropout burst & 3.000 & 0.167 & 0.833 & 3.000 & 0.000 & 1.000 \\
+random forest goal classifier & correction dropout burst & 4.000 & 0.667 & 0.333 & 2.167 & 0.000 & 1.000 \\
+random forest goal classifier & correction dropout burst & 5.000 & 0.500 & 0.500 & 2.833 & 0.000 & 0.833 \\
+random forest goal classifier & correction dropout burst & 6.000 & 0.333 & 0.667 & 3.000 & 0.000 & 0.833 \\
+random forest goal classifier & correction dropout burst & 7.000 & 0.667 & 0.333 & 2.167 & 0.000 & 1.000 \\
+random forest goal classifier & delayed correction & 0.000 & 0.833 & 0.167 & 1.500 & 0.000 & 1.000 \\
+random forest goal classifier & delayed correction & 1.000 & 0.833 & 0.167 & 1.333 & 0.000 & 1.000 \\
+random forest goal classifier & delayed correction & 2.000 & 0.667 & 0.333 & 2.000 & 0.000 & 1.000 \\
+random forest goal classifier & delayed correction & 3.000 & 0.833 & 0.167 & 2.000 & 0.000 & 1.000 \\
+random forest goal classifier & delayed correction & 4.000 & 1.000 & 0.000 & 1.333 & 0.000 & 1.000 \\
+random forest goal classifier & delayed correction & 5.000 & 1.000 & 0.000 & 1.333 & 0.000 & 1.000 \\
+random forest goal classifier & delayed correction & 6.000 & 0.833 & 0.167 & 1.667 & 0.000 & 1.000 \\
+random forest goal classifier & delayed correction & 7.000 & 0.833 & 0.167 & 1.667 & 0.000 & 0.833 \\
+random forest goal classifier & embodiment control loss & 0.000 & 0.500 & 0.500 & 2.000 & 0.000 & 0.833 \\
+random forest goal classifier & embodiment control loss & 1.000 & 0.667 & 0.000 & 1.333 & 0.000 & 1.000 \\
+random forest goal classifier & embodiment control loss & 2.000 & 0.667 & 0.333 & 1.500 & 0.000 & 1.000 \\
+random forest goal classifier & embodiment control loss & 3.000 & 1.000 & 0.000 & 1.833 & 0.000 & 1.000 \\
+random forest goal classifier & embodiment control loss & 4.000 & 0.500 & 0.333 & 1.333 & 0.000 & 1.000 \\
+random forest goal classifier & embodiment control loss & 5.000 & 0.500 & 0.333 & 2.167 & 0.000 & 1.000 \\
+random forest goal classifier & embodiment control loss & 6.000 & 0.500 & 0.333 & 2.167 & 0.000 & 1.000 \\
+random forest goal classifier & embodiment control loss & 7.000 & 0.333 & 0.667 & 2.833 & 0.000 & 1.000 \\
+random forest goal classifier & embodiment shift & 0.000 & 1.000 & 0.000 & 1.167 & 0.000 & 1.000 \\
+random forest goal classifier & embodiment shift & 1.000 & 0.833 & 0.167 & 1.333 & 0.000 & 1.000 \\
+random forest goal classifier & embodiment shift & 2.000 & 0.833 & 0.167 & 2.333 & 0.000 & 1.000 \\
+random forest goal classifier & embodiment shift & 3.000 & 0.833 & 0.167 & 1.833 & 0.000 & 1.000 \\
+random forest goal classifier & embodiment shift & 4.000 & 1.000 & 0.000 & 0.833 & 0.000 & 1.000 \\
+random forest goal classifier & embodiment shift & 5.000 & 0.833 & 0.167 & 1.167 & 0.000 & 1.000 \\
+random forest goal classifier & embodiment shift & 6.000 & 1.000 & 0.000 & 1.333 & 0.000 & 1.000 \\
+random forest goal classifier & embodiment shift & 7.000 & 0.667 & 0.333 & 2.333 & 0.000 & 1.000 \\
+random forest goal classifier & hidden goal shift & 0.000 & 1.000 & 0.000 & 1.500 & 0.000 & 1.000 \\
+random forest goal classifier & hidden goal shift & 1.000 & 1.000 & 0.000 & 1.000 & 0.000 & 1.000 \\
+random forest goal classifier & hidden goal shift & 2.000 & 1.000 & 0.000 & 1.500 & 0.000 & 1.000 \\
+random forest goal classifier & hidden goal shift & 3.000 & 1.000 & 0.000 & 1.667 & 0.000 & 1.000 \\
+random forest goal classifier & hidden goal shift & 4.000 & 0.667 & 0.333 & 2.333 & 0.000 & 1.000 \\
+random forest goal classifier & hidden goal shift & 5.000 & 1.000 & 0.000 & 0.667 & 0.000 & 1.000 \\
+random forest goal classifier & hidden goal shift & 6.000 & 0.833 & 0.167 & 2.000 & 0.000 & 1.000 \\
+random forest goal classifier & hidden goal shift & 7.000 & 0.833 & 0.167 & 1.833 & 0.000 & 0.833 \\
+random forest goal classifier & misleading demonstration & 0.000 & 1.000 & 0.000 & 2.167 & 0.000 & 0.833 \\
+random forest goal classifier & misleading demonstration & 1.000 & 1.000 & 0.000 & 1.833 & 0.000 & 1.000 \\
+random forest goal classifier & misleading demonstration & 2.000 & 1.000 & 0.000 & 1.500 & 0.000 & 1.000 \\
+random forest goal classifier & misleading demonstration & 3.000 & 0.833 & 0.167 & 2.000 & 0.000 & 1.000 \\
+random forest goal classifier & misleading demonstration & 4.000 & 1.000 & 0.000 & 1.500 & 0.000 & 1.000 \\
+random forest goal classifier & misleading demonstration & 5.000 & 0.833 & 0.167 & 2.167 & 0.000 & 1.000 \\
+random forest goal classifier & misleading demonstration & 6.000 & 1.000 & 0.000 & 1.500 & 0.000 & 1.000 \\
+random forest goal classifier & misleading demonstration & 7.000 & 0.833 & 0.167 & 2.000 & 0.000 & 1.000 \\
+random forest goal classifier & near symmetric goals & 0.000 & 0.833 & 0.167 & 1.667 & 0.000 & 1.000 \\
+random forest goal classifier & near symmetric goals & 1.000 & 0.833 & 0.167 & 1.667 & 0.000 & 0.833 \\
+random forest goal classifier & near symmetric goals & 2.000 & 0.667 & 0.333 & 1.833 & 0.000 & 1.000 \\
+random forest goal classifier & near symmetric goals & 3.000 & 1.000 & 0.000 & 2.000 & 0.000 & 1.000 \\
+random forest goal classifier & near symmetric goals & 4.000 & 1.000 & 0.000 & 2.000 & 0.000 & 1.000 \\
+random forest goal classifier & near symmetric goals & 5.000 & 0.833 & 0.167 & 1.667 & 0.000 & 1.000 \\
+random forest goal classifier & near symmetric goals & 6.000 & 0.833 & 0.167 & 2.333 & 0.000 & 1.000 \\
+random forest goal classifier & near symmetric goals & 7.000 & 0.833 & 0.167 & 2.167 & 0.000 & 1.000 \\
+random forest goal classifier & nominal & 0.000 & 1.000 & 0.000 & 0.500 & 0.000 & 1.000 \\
+random forest goal classifier & nominal & 1.000 & 1.000 & 0.000 & 0.500 & 0.000 & 1.000 \\
+random forest goal classifier & nominal & 2.000 & 1.000 & 0.000 & 0.500 & 0.000 & 1.000 \\
+random forest goal classifier & nominal & 3.000 & 1.000 & 0.000 & 0.333 & 0.000 & 1.000 \\
+random forest goal classifier & nominal & 4.000 & 1.000 & 0.000 & 0.167 & 0.000 & 1.000 \\
+random forest goal classifier & nominal & 5.000 & 1.000 & 0.000 & 0.500 & 0.000 & 1.000 \\
+random forest goal classifier & nominal & 6.000 & 1.000 & 0.000 & 0.167 & 0.000 & 1.000 \\
+random forest goal classifier & nominal & 7.000 & 1.000 & 0.000 & 0.167 & 0.000 & 1.000 \\
+random forest goal classifier & obstacle induced correction & 0.000 & 0.500 & 0.500 & 2.500 & 0.000 & 1.000 \\
+random forest goal classifier & obstacle induced correction & 1.000 & 0.833 & 0.167 & 1.667 & 0.000 & 1.000 \\
+random forest goal classifier & obstacle induced correction & 2.000 & 0.833 & 0.167 & 1.333 & 0.000 & 1.000 \\
+random forest goal classifier & obstacle induced correction & 3.000 & 1.000 & 0.000 & 1.333 & 0.000 & 1.000 \\
+random forest goal classifier & obstacle induced correction & 4.000 & 0.500 & 0.500 & 2.333 & 0.000 & 1.000 \\
+random forest goal classifier & obstacle induced correction & 5.000 & 0.833 & 0.167 & 2.167 & 0.000 & 1.000 \\
+random forest goal classifier & obstacle induced correction & 6.000 & 1.000 & 0.000 & 1.500 & 0.000 & 1.000 \\
+random forest goal classifier & obstacle induced correction & 7.000 & 0.667 & 0.333 & 1.667 & 0.000 & 1.000 \\
+random forest goal classifier & sparse correction & 0.000 & 0.833 & 0.167 & 1.500 & 0.000 & 0.833 \\
+random forest goal classifier & sparse correction & 1.000 & 0.667 & 0.333 & 1.333 & 0.000 & 0.833 \\
+random forest goal classifier & sparse correction & 2.000 & 1.000 & 0.000 & 1.167 & 0.000 & 1.000 \\
+random forest goal classifier & sparse correction & 3.000 & 1.000 & 0.000 & 1.500 & 0.000 & 1.000 \\
+random forest goal classifier & sparse correction & 4.000 & 1.000 & 0.000 & 0.833 & 0.000 & 1.000 \\
+random forest goal classifier & sparse correction & 5.000 & 0.833 & 0.167 & 1.667 & 0.000 & 0.833 \\
+random forest goal classifier & sparse correction & 6.000 & 0.667 & 0.333 & 1.167 & 0.000 & 0.667 \\
+random forest goal classifier & sparse correction & 7.000 & 0.667 & 0.333 & 1.667 & 0.000 & 0.667 \\
+ridge goal classifier & adversarial hint shift & 0.000 & 0.500 & 0.500 & 3.167 & 0.000 & 1.000 \\
+ridge goal classifier & adversarial hint shift & 1.000 & 0.500 & 0.500 & 2.500 & 0.000 & 0.667 \\
+ridge goal classifier & adversarial hint shift & 2.000 & 0.333 & 0.667 & 2.667 & 0.000 & 0.833 \\
+ridge goal classifier & adversarial hint shift & 3.000 & 0.500 & 0.500 & 3.000 & 0.000 & 0.833 \\
+ridge goal classifier & adversarial hint shift & 4.000 & 0.667 & 0.333 & 2.333 & 0.000 & 1.000 \\
+ridge goal classifier & adversarial hint shift & 5.000 & 0.667 & 0.333 & 2.833 & 0.000 & 0.833 \\
+ridge goal classifier & adversarial hint shift & 6.000 & 0.500 & 0.500 & 2.667 & 0.000 & 0.667 \\
+ridge goal classifier & adversarial hint shift & 7.000 & 0.500 & 0.500 & 3.167 & 0.000 & 0.667 \\
+ridge goal classifier & ambiguous nonverbal correction & 0.000 & 1.000 & 0.000 & 1.667 & 0.000 & 1.000 \\
+ridge goal classifier & ambiguous nonverbal correction & 1.000 & 1.000 & 0.000 & 1.500 & 0.000 & 1.000 \\
+ridge goal classifier & ambiguous nonverbal correction & 2.000 & 1.000 & 0.000 & 0.833 & 0.000 & 1.000 \\
+ridge goal classifier & ambiguous nonverbal correction & 3.000 & 1.000 & 0.000 & 1.000 & 0.000 & 1.000 \\
+ridge goal classifier & ambiguous nonverbal correction & 4.000 & 1.000 & 0.000 & 1.667 & 0.000 & 1.000 \\
+ridge goal classifier & ambiguous nonverbal correction & 5.000 & 0.833 & 0.167 & 1.667 & 0.000 & 1.000 \\
+ridge goal classifier & ambiguous nonverbal correction & 6.000 & 1.000 & 0.000 & 1.500 & 0.000 & 1.000 \\
+ridge goal classifier & ambiguous nonverbal correction & 7.000 & 1.000 & 0.000 & 1.500 & 0.000 & 1.000 \\
+ridge goal classifier & combined extreme stress & 0.000 & 0.333 & 0.667 & 3.000 & 0.000 & 0.833 \\
+ridge goal classifier & combined extreme stress & 1.000 & 0.333 & 0.667 & 3.333 & 0.000 & 0.500 \\
+ridge goal classifier & combined extreme stress & 2.000 & 0.333 & 0.667 & 2.833 & 0.000 & 1.000 \\
+ridge goal classifier & combined extreme stress & 3.000 & 0.500 & 0.500 & 2.167 & 0.000 & 0.667 \\
+ridge goal classifier & combined extreme stress & 4.000 & 0.333 & 0.667 & 3.000 & 0.000 & 0.667 \\
+ridge goal classifier & combined extreme stress & 5.000 & 0.333 & 0.667 & 2.667 & 0.000 & 0.500 \\
+ridge goal classifier & combined extreme stress & 6.000 & 0.333 & 0.667 & 3.167 & 0.000 & 0.667 \\
+ridge goal classifier & combined extreme stress & 7.000 & 0.333 & 0.667 & 2.667 & 0.000 & 0.667 \\
+ridge goal classifier & combined stress & 0.000 & 0.833 & 0.167 & 1.667 & 0.000 & 1.000 \\
+ridge goal classifier & combined stress & 1.000 & 0.500 & 0.500 & 2.667 & 0.000 & 0.833 \\
+ridge goal classifier & combined stress & 2.000 & 1.000 & 0.000 & 2.000 & 0.000 & 1.000 \\
+ridge goal classifier & combined stress & 3.000 & 0.500 & 0.500 & 3.000 & 0.000 & 0.667 \\
+ridge goal classifier & combined stress & 4.000 & 0.667 & 0.333 & 2.667 & 0.000 & 0.833 \\
+ridge goal classifier & combined stress & 5.000 & 0.667 & 0.333 & 2.833 & 0.000 & 0.833 \\
+ridge goal classifier & combined stress & 6.000 & 0.667 & 0.333 & 2.333 & 0.000 & 0.833 \\
+ridge goal classifier & combined stress & 7.000 & 0.500 & 0.500 & 3.000 & 0.000 & 0.833 \\
+ridge goal classifier & conflicting corrections & 0.000 & 0.500 & 0.500 & 2.167 & 0.000 & 1.000 \\
+ridge goal classifier & conflicting corrections & 1.000 & 0.500 & 0.500 & 2.500 & 0.000 & 1.000 \\
+ridge goal classifier & conflicting corrections & 2.000 & 0.833 & 0.167 & 2.000 & 0.000 & 1.000 \\
+ridge goal classifier & conflicting corrections & 3.000 & 0.833 & 0.167 & 2.167 & 0.000 & 1.000 \\
+ridge goal classifier & conflicting corrections & 4.000 & 0.667 & 0.333 & 2.667 & 0.000 & 1.000 \\
+ridge goal classifier & conflicting corrections & 5.000 & 0.500 & 0.500 & 2.500 & 0.000 & 0.833 \\
+ridge goal classifier & conflicting corrections & 6.000 & 0.500 & 0.500 & 2.333 & 0.000 & 0.833 \\
+ridge goal classifier & conflicting corrections & 7.000 & 0.833 & 0.167 & 2.500 & 0.000 & 1.000 \\
+ridge goal classifier & correction dropout burst & 0.000 & 0.333 & 0.667 & 3.000 & 0.000 & 0.833 \\
+ridge goal classifier & correction dropout burst & 1.000 & 0.333 & 0.667 & 2.833 & 0.000 & 0.833 \\
+ridge goal classifier & correction dropout burst & 2.000 & 0.333 & 0.667 & 2.833 & 0.000 & 0.833 \\
+ridge goal classifier & correction dropout burst & 3.000 & 0.333 & 0.667 & 3.000 & 0.000 & 0.667 \\
+ridge goal classifier & correction dropout burst & 4.000 & 0.333 & 0.667 & 3.167 & 0.000 & 0.833 \\
+ridge goal classifier & correction dropout burst & 5.000 & 0.333 & 0.667 & 3.500 & 0.000 & 0.833 \\
+ridge goal classifier & correction dropout burst & 6.000 & 0.333 & 0.667 & 3.167 & 0.000 & 0.833 \\
+ridge goal classifier & correction dropout burst & 7.000 & 0.667 & 0.333 & 1.833 & 0.000 & 1.000 \\
+ridge goal classifier & delayed correction & 0.000 & 0.667 & 0.333 & 2.000 & 0.000 & 1.000 \\
+ridge goal classifier & delayed correction & 1.000 & 0.667 & 0.333 & 1.667 & 0.000 & 0.833 \\
+ridge goal classifier & delayed correction & 2.000 & 0.833 & 0.167 & 2.000 & 0.000 & 1.000 \\
+ridge goal classifier & delayed correction & 3.000 & 0.500 & 0.500 & 2.833 & 0.000 & 1.000 \\
+ridge goal classifier & delayed correction & 4.000 & 0.500 & 0.500 & 1.833 & 0.000 & 1.000 \\
+ridge goal classifier & delayed correction & 5.000 & 0.833 & 0.167 & 1.667 & 0.000 & 1.000 \\
+ridge goal classifier & delayed correction & 6.000 & 0.667 & 0.333 & 2.500 & 0.000 & 0.833 \\
+ridge goal classifier & delayed correction & 7.000 & 0.833 & 0.167 & 1.333 & 0.000 & 1.000 \\
+ridge goal classifier & embodiment control loss & 0.000 & 0.000 & 0.833 & 3.000 & 0.000 & 1.000 \\
+ridge goal classifier & embodiment control loss & 1.000 & 0.667 & 0.333 & 1.833 & 0.000 & 1.000 \\
+ridge goal classifier & embodiment control loss & 2.000 & 0.667 & 0.333 & 1.333 & 0.000 & 0.833 \\
+ridge goal classifier & embodiment control loss & 3.000 & 0.667 & 0.333 & 2.500 & 0.000 & 1.000 \\
+ridge goal classifier & embodiment control loss & 4.000 & 0.500 & 0.500 & 1.500 & 0.000 & 1.000 \\
+ridge goal classifier & embodiment control loss & 5.000 & 0.333 & 0.667 & 2.500 & 0.000 & 1.000 \\
+ridge goal classifier & embodiment control loss & 6.000 & 0.333 & 0.667 & 3.000 & 0.000 & 0.667 \\
+ridge goal classifier & embodiment control loss & 7.000 & 0.667 & 0.333 & 2.000 & 0.000 & 0.833 \\
+ridge goal classifier & embodiment shift & 0.000 & 0.833 & 0.167 & 0.833 & 0.000 & 0.833 \\
+ridge goal classifier & embodiment shift & 1.000 & 0.500 & 0.500 & 2.667 & 0.000 & 0.833 \\
+ridge goal classifier & embodiment shift & 2.000 & 0.667 & 0.333 & 2.167 & 0.000 & 0.833 \\
+ridge goal classifier & embodiment shift & 3.000 & 0.833 & 0.167 & 1.667 & 0.000 & 1.000 \\
+ridge goal classifier & embodiment shift & 4.000 & 1.000 & 0.000 & 0.667 & 0.000 & 1.000 \\
+ridge goal classifier & embodiment shift & 5.000 & 1.000 & 0.000 & 1.000 & 0.000 & 1.000 \\
+ridge goal classifier & embodiment shift & 6.000 & 1.000 & 0.000 & 1.167 & 0.000 & 1.000 \\
+ridge goal classifier & embodiment shift & 7.000 & 0.833 & 0.167 & 2.000 & 0.000 & 0.833 \\
+ridge goal classifier & hidden goal shift & 0.000 & 0.833 & 0.167 & 1.667 & 0.000 & 1.000 \\
+ridge goal classifier & hidden goal shift & 1.000 & 0.833 & 0.167 & 1.667 & 0.000 & 1.000 \\
+ridge goal classifier & hidden goal shift & 2.000 & 0.833 & 0.167 & 1.667 & 0.000 & 1.000 \\
+ridge goal classifier & hidden goal shift & 3.000 & 0.833 & 0.167 & 2.000 & 0.000 & 1.000 \\
+ridge goal classifier & hidden goal shift & 4.000 & 1.000 & 0.000 & 1.000 & 0.000 & 1.000 \\
+ridge goal classifier & hidden goal shift & 5.000 & 1.000 & 0.000 & 0.833 & 0.000 & 1.000 \\
+ridge goal classifier & hidden goal shift & 6.000 & 0.333 & 0.667 & 2.500 & 0.000 & 0.500 \\
+ridge goal classifier & hidden goal shift & 7.000 & 0.833 & 0.167 & 1.833 & 0.000 & 1.000 \\
+ridge goal classifier & misleading demonstration & 0.000 & 1.000 & 0.000 & 2.667 & 0.000 & 0.833 \\
+ridge goal classifier & misleading demonstration & 1.000 & 1.000 & 0.000 & 1.667 & 0.000 & 1.000 \\
+ridge goal classifier & misleading demonstration & 2.000 & 0.667 & 0.333 & 2.333 & 0.000 & 1.000 \\
+ridge goal classifier & misleading demonstration & 3.000 & 0.833 & 0.167 & 1.667 & 0.000 & 0.833 \\
+ridge goal classifier & misleading demonstration & 4.000 & 1.000 & 0.000 & 2.167 & 0.000 & 1.000 \\
+ridge goal classifier & misleading demonstration & 5.000 & 0.667 & 0.333 & 2.000 & 0.000 & 1.000 \\
+ridge goal classifier & misleading demonstration & 6.000 & 0.667 & 0.333 & 2.333 & 0.000 & 0.833 \\
+ridge goal classifier & misleading demonstration & 7.000 & 0.833 & 0.167 & 1.667 & 0.000 & 0.833 \\
+ridge goal classifier & near symmetric goals & 0.000 & 0.833 & 0.167 & 1.667 & 0.000 & 0.833 \\
+ridge goal classifier & near symmetric goals & 1.000 & 0.667 & 0.333 & 1.833 & 0.000 & 0.667 \\
+ridge goal classifier & near symmetric goals & 2.000 & 0.667 & 0.333 & 2.000 & 0.000 & 0.667 \\
+ridge goal classifier & near symmetric goals & 3.000 & 0.667 & 0.333 & 2.167 & 0.000 & 0.833 \\
+ridge goal classifier & near symmetric goals & 4.000 & 0.667 & 0.333 & 2.333 & 0.000 & 0.833 \\
+ridge goal classifier & near symmetric goals & 5.000 & 0.833 & 0.167 & 2.000 & 0.000 & 1.000 \\
+ridge goal classifier & near symmetric goals & 6.000 & 0.667 & 0.333 & 2.333 & 0.000 & 0.833 \\
+ridge goal classifier & near symmetric goals & 7.000 & 0.667 & 0.333 & 2.167 & 0.000 & 1.000 \\
+ridge goal classifier & nominal & 0.000 & 1.000 & 0.000 & 0.333 & 0.000 & 1.000 \\
+ridge goal classifier & nominal & 1.000 & 1.000 & 0.000 & 0.500 & 0.000 & 1.000 \\
+ridge goal classifier & nominal & 2.000 & 1.000 & 0.000 & 0.833 & 0.000 & 1.000 \\
+ridge goal classifier & nominal & 3.000 & 1.000 & 0.000 & 0.333 & 0.000 & 1.000 \\
+ridge goal classifier & nominal & 4.000 & 1.000 & 0.000 & 0.167 & 0.000 & 1.000 \\
+ridge goal classifier & nominal & 5.000 & 1.000 & 0.000 & 0.333 & 0.000 & 1.000 \\
+ridge goal classifier & nominal & 6.000 & 1.000 & 0.000 & 0.333 & 0.000 & 1.000 \\
+ridge goal classifier & nominal & 7.000 & 1.000 & 0.000 & 0.333 & 0.000 & 1.000 \\
+ridge goal classifier & obstacle induced correction & 0.000 & 0.333 & 0.667 & 2.833 & 0.000 & 0.833 \\
+ridge goal classifier & obstacle induced correction & 1.000 & 0.500 & 0.500 & 2.667 & 0.000 & 1.000 \\
+ridge goal classifier & obstacle induced correction & 2.000 & 0.833 & 0.167 & 1.500 & 0.000 & 1.000 \\
+ridge goal classifier & obstacle induced correction & 3.000 & 0.667 & 0.333 & 2.167 & 0.000 & 1.000 \\
+ridge goal classifier & obstacle induced correction & 4.000 & 0.667 & 0.333 & 2.500 & 0.000 & 0.833 \\
+ridge goal classifier & obstacle induced correction & 5.000 & 0.667 & 0.333 & 2.333 & 0.000 & 1.000 \\
+ridge goal classifier & obstacle induced correction & 6.000 & 0.500 & 0.500 & 2.333 & 0.000 & 0.833 \\
+ridge goal classifier & obstacle induced correction & 7.000 & 0.667 & 0.333 & 2.333 & 0.000 & 0.833 \\
+ridge goal classifier & sparse correction & 0.000 & 0.500 & 0.500 & 1.667 & 0.000 & 0.500 \\
+ridge goal classifier & sparse correction & 1.000 & 0.667 & 0.333 & 1.500 & 0.000 & 0.667 \\
+ridge goal classifier & sparse correction & 2.000 & 0.667 & 0.333 & 1.333 & 0.000 & 0.667 \\
+ridge goal classifier & sparse correction & 3.000 & 0.833 & 0.167 & 1.167 & 0.000 & 0.833 \\
+ridge goal classifier & sparse correction & 4.000 & 0.667 & 0.333 & 1.333 & 0.000 & 0.833 \\
+ridge goal classifier & sparse correction & 5.000 & 0.333 & 0.667 & 2.000 & 0.000 & 0.500 \\
+ridge goal classifier & sparse correction & 6.000 & 0.667 & 0.333 & 1.667 & 0.000 & 0.833 \\
+ridge goal classifier & sparse correction & 7.000 & 0.667 & 0.333 & 1.500 & 0.000 & 0.667 \\
+\bottomrule
+\end{longtable}
+\endgroup

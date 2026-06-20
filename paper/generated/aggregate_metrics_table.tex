@@ -1,0 +1,22 @@
+\begin{table}[t]
+\centering
+\caption{Hard-split aggregate results. Higher success is better; lower false recovery and correction burden are better.}
+\label{tab:hard-aggregate}
+\small
+\begin{tabular}{lrrrr}
+\toprule
+Method & Success & False rec. & Corrections & Diagnostics \\
+\midrule
+oracle goal & 1.000 & 0.000 & 0.028 & 0.000 \\
+random forest goal classifier & 0.731 & 0.254 & 2.019 & 0.000 \\
+logistic goal classifier & 0.727 & 0.271 & 1.977 & 0.000 \\
+mpc inferred goal & 0.703 & 0.294 & 2.028 & 0.000 \\
+knn memory retrieval & 0.682 & 0.309 & 2.102 & 0.000 \\
+hmm sequence filter & 0.655 & 0.335 & 2.095 & 0.000 \\
+conformal risk filter & 0.652 & 0.335 & 2.540 & 3.000 \\
+inverse reward fit & 0.646 & 0.343 & 2.025 & 0.000 \\
+particle belief planner & 0.634 & 0.345 & 3.006 & 3.000 \\
+correction bayes filter & 0.631 & 0.358 & 2.123 & 0.000 \\
+\bottomrule
+\end{tabular}
+\end{table}

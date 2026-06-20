@@ -1,0 +1,257 @@
+\begingroup
+\tiny
+\setlength{\tabcolsep}{1.5pt}
+\renewcommand{\arraystretch}{0.92}
+\begin{longtable}{@{}p{0.21\linewidth} p{0.17\linewidth} r r r r@{}}
+\caption{Full split-method metrics.}\label{tab:full-metrics}\\
+\toprule
+method & split & mean\_success\_rate & mean\_false\_recovery\_rate & mean\_mean\_corrections & mean\_goal\_accuracy\_rate \\
+\midrule
+\endfirsthead
+\toprule
+method & split & mean\_success\_rate & mean\_false\_recovery\_rate & mean\_mean\_corrections & mean\_goal\_accuracy\_rate \\
+\midrule
+\endhead
+branch aware recovery v4 & adversarial hint shift & 0.479 & 0.521 & 3.396 & 0.938 \\
+branch aware recovery v4 & ambiguous nonverbal correction & 1.000 & 0.000 & 1.396 & 1.000 \\
+branch aware recovery v4 & combined extreme stress & 0.271 & 0.729 & 3.146 & 0.812 \\
+branch aware recovery v4 & combined stress & 0.562 & 0.438 & 3.083 & 0.896 \\
+branch aware recovery v4 & conflicting corrections & 0.771 & 0.229 & 2.542 & 0.958 \\
+branch aware recovery v4 & correction dropout burst & 0.479 & 0.521 & 3.062 & 0.896 \\
+branch aware recovery v4 & delayed correction & 0.750 & 0.250 & 1.917 & 1.000 \\
+branch aware recovery v4 & embodiment control loss & 0.604 & 0.354 & 2.312 & 0.917 \\
+branch aware recovery v4 & embodiment shift & 0.833 & 0.167 & 2.062 & 0.938 \\
+branch aware recovery v4 & hidden goal shift & 0.646 & 0.354 & 2.646 & 0.854 \\
+branch aware recovery v4 & misleading demonstration & 0.833 & 0.167 & 2.104 & 0.958 \\
+branch aware recovery v4 & near symmetric goals & 0.667 & 0.333 & 2.250 & 0.812 \\
+branch aware recovery v4 & nominal & 1.000 & 0.000 & 1.000 & 1.000 \\
+branch aware recovery v4 & obstacle induced correction & 0.688 & 0.312 & 2.667 & 0.958 \\
+branch aware recovery v4 & sparse correction & 0.625 & 0.375 & 1.667 & 0.583 \\
+branch aware recovery v5 & adversarial hint shift & 0.458 & 0.521 & 3.021 & 0.979 \\
+branch aware recovery v5 & ambiguous nonverbal correction & 1.000 & 0.000 & 1.167 & 1.000 \\
+branch aware recovery v5 & combined extreme stress & 0.250 & 0.750 & 3.062 & 0.833 \\
+branch aware recovery v5 & combined stress & 0.521 & 0.479 & 3.125 & 0.854 \\
+branch aware recovery v5 & conflicting corrections & 0.708 & 0.292 & 2.500 & 0.979 \\
+branch aware recovery v5 & correction dropout burst & 0.396 & 0.604 & 3.146 & 0.854 \\
+branch aware recovery v5 & delayed correction & 0.667 & 0.333 & 1.979 & 0.958 \\
+branch aware recovery v5 & embodiment control loss & 0.562 & 0.375 & 2.333 & 0.833 \\
+branch aware recovery v5 & embodiment shift & 0.875 & 0.125 & 1.750 & 0.938 \\
+branch aware recovery v5 & hidden goal shift & 0.688 & 0.312 & 2.438 & 0.854 \\
+branch aware recovery v5 & misleading demonstration & 0.771 & 0.229 & 2.062 & 0.917 \\
+branch aware recovery v5 & near symmetric goals & 0.729 & 0.271 & 2.083 & 0.917 \\
+branch aware recovery v5 & nominal & 1.000 & 0.000 & 1.000 & 1.000 \\
+branch aware recovery v5 & obstacle induced correction & 0.583 & 0.417 & 2.604 & 0.958 \\
+branch aware recovery v5 & sparse correction & 0.583 & 0.438 & 1.625 & 0.542 \\
+conformal risk filter & adversarial hint shift & 0.500 & 0.479 & 3.188 & 0.958 \\
+conformal risk filter & ambiguous nonverbal correction & 1.000 & 0.000 & 1.208 & 1.000 \\
+conformal risk filter & combined extreme stress & 0.292 & 0.708 & 3.167 & 0.917 \\
+conformal risk filter & combined stress & 0.625 & 0.354 & 2.979 & 0.979 \\
+conformal risk filter & conflicting corrections & 0.750 & 0.250 & 2.583 & 0.938 \\
+conformal risk filter & correction dropout burst & 0.458 & 0.542 & 3.250 & 0.896 \\
+conformal risk filter & delayed correction & 0.812 & 0.167 & 1.979 & 0.979 \\
+conformal risk filter & embodiment control loss & 0.667 & 0.292 & 2.188 & 0.938 \\
+conformal risk filter & embodiment shift & 0.833 & 0.146 & 1.833 & 0.938 \\
+conformal risk filter & hidden goal shift & 0.854 & 0.125 & 2.271 & 0.958 \\
+conformal risk filter & misleading demonstration & 0.917 & 0.083 & 2.000 & 0.958 \\
+conformal risk filter & near symmetric goals & 0.812 & 0.188 & 2.062 & 0.917 \\
+conformal risk filter & nominal & 1.000 & 0.000 & 1.042 & 1.000 \\
+conformal risk filter & obstacle induced correction & 0.708 & 0.250 & 2.688 & 0.979 \\
+conformal risk filter & sparse correction & 0.625 & 0.375 & 1.854 & 0.625 \\
+correction bayes filter & adversarial hint shift & 0.562 & 0.417 & 2.479 & 0.938 \\
+correction bayes filter & ambiguous nonverbal correction & 1.000 & 0.000 & 1.000 & 1.000 \\
+correction bayes filter & combined extreme stress & 0.354 & 0.646 & 2.438 & 0.896 \\
+correction bayes filter & combined stress & 0.708 & 0.271 & 2.417 & 0.958 \\
+correction bayes filter & conflicting corrections & 0.750 & 0.229 & 2.208 & 0.938 \\
+correction bayes filter & correction dropout burst & 0.521 & 0.479 & 2.562 & 0.938 \\
+correction bayes filter & delayed correction & 0.646 & 0.354 & 2.104 & 1.000 \\
+correction bayes filter & embodiment control loss & 0.625 & 0.292 & 1.896 & 0.958 \\
+correction bayes filter & embodiment shift & 0.917 & 0.083 & 1.438 & 1.000 \\
+correction bayes filter & hidden goal shift & 0.875 & 0.125 & 1.604 & 0.958 \\
+correction bayes filter & misleading demonstration & 0.854 & 0.146 & 1.896 & 0.958 \\
+correction bayes filter & near symmetric goals & 0.792 & 0.208 & 1.771 & 0.938 \\
+correction bayes filter & nominal & 1.000 & 0.000 & 0.292 & 1.000 \\
+correction bayes filter & obstacle induced correction & 0.646 & 0.354 & 2.021 & 1.000 \\
+correction bayes filter & sparse correction & 0.479 & 0.542 & 1.562 & 0.625 \\
+ensemble uncertainty planner & adversarial hint shift & 0.500 & 0.500 & 3.188 & 0.875 \\
+ensemble uncertainty planner & ambiguous nonverbal correction & 1.000 & 0.000 & 1.229 & 1.000 \\
+ensemble uncertainty planner & combined extreme stress & 0.438 & 0.562 & 3.000 & 0.812 \\
+ensemble uncertainty planner & combined stress & 0.521 & 0.458 & 3.188 & 0.917 \\
+ensemble uncertainty planner & conflicting corrections & 0.708 & 0.312 & 2.771 & 0.958 \\
+ensemble uncertainty planner & correction dropout burst & 0.417 & 0.583 & 3.271 & 0.896 \\
+ensemble uncertainty planner & delayed correction & 0.792 & 0.188 & 1.917 & 1.000 \\
+ensemble uncertainty planner & embodiment control loss & 0.562 & 0.438 & 2.479 & 0.958 \\
+ensemble uncertainty planner & embodiment shift & 0.854 & 0.146 & 1.833 & 0.938 \\
+ensemble uncertainty planner & hidden goal shift & 0.771 & 0.229 & 2.292 & 0.896 \\
+ensemble uncertainty planner & misleading demonstration & 0.896 & 0.104 & 2.021 & 0.958 \\
+ensemble uncertainty planner & near symmetric goals & 0.750 & 0.250 & 2.104 & 0.896 \\
+ensemble uncertainty planner & nominal & 1.000 & 0.000 & 1.083 & 1.000 \\
+ensemble uncertainty planner & obstacle induced correction & 0.708 & 0.292 & 2.458 & 0.979 \\
+ensemble uncertainty planner & sparse correction & 0.583 & 0.417 & 1.792 & 0.583 \\
+hgb goal classifier & adversarial hint shift & 0.542 & 0.458 & 2.708 & 0.896 \\
+hgb goal classifier & ambiguous nonverbal correction & 0.958 & 0.042 & 1.125 & 1.000 \\
+hgb goal classifier & combined extreme stress & 0.292 & 0.708 & 2.688 & 0.854 \\
+hgb goal classifier & combined stress & 0.708 & 0.271 & 2.375 & 0.875 \\
+hgb goal classifier & conflicting corrections & 0.604 & 0.396 & 2.458 & 0.896 \\
+hgb goal classifier & correction dropout burst & 0.458 & 0.542 & 2.854 & 0.854 \\
+hgb goal classifier & delayed correction & 0.646 & 0.354 & 2.062 & 0.938 \\
+hgb goal classifier & embodiment control loss & 0.583 & 0.354 & 1.958 & 0.854 \\
+hgb goal classifier & embodiment shift & 0.812 & 0.188 & 1.500 & 0.979 \\
+hgb goal classifier & hidden goal shift & 0.750 & 0.250 & 1.688 & 0.896 \\
+hgb goal classifier & misleading demonstration & 0.812 & 0.188 & 1.979 & 0.896 \\
+hgb goal classifier & near symmetric goals & 0.729 & 0.271 & 1.854 & 0.875 \\
+hgb goal classifier & nominal & 1.000 & 0.000 & 0.312 & 1.000 \\
+hgb goal classifier & obstacle induced correction & 0.604 & 0.396 & 2.104 & 0.958 \\
+hgb goal classifier & sparse correction & 0.667 & 0.354 & 1.354 & 0.729 \\
+hmm sequence filter & adversarial hint shift & 0.583 & 0.417 & 2.542 & 0.958 \\
+hmm sequence filter & ambiguous nonverbal correction & 1.000 & 0.000 & 0.958 & 1.000 \\
+hmm sequence filter & combined extreme stress & 0.312 & 0.688 & 2.583 & 0.896 \\
+hmm sequence filter & combined stress & 0.729 & 0.250 & 2.312 & 0.979 \\
+hmm sequence filter & conflicting corrections & 0.750 & 0.250 & 2.104 & 0.979 \\
+hmm sequence filter & correction dropout burst & 0.562 & 0.438 & 2.479 & 0.979 \\
+hmm sequence filter & delayed correction & 0.729 & 0.271 & 2.042 & 1.000 \\
+hmm sequence filter & embodiment control loss & 0.604 & 0.312 & 1.917 & 1.000 \\
+hmm sequence filter & embodiment shift & 0.833 & 0.167 & 1.396 & 1.000 \\
+hmm sequence filter & hidden goal shift & 0.875 & 0.125 & 1.604 & 1.000 \\
+hmm sequence filter & misleading demonstration & 0.854 & 0.146 & 1.833 & 0.958 \\
+hmm sequence filter & near symmetric goals & 0.729 & 0.271 & 1.917 & 0.896 \\
+hmm sequence filter & nominal & 1.000 & 0.000 & 0.292 & 1.000 \\
+hmm sequence filter & obstacle induced correction & 0.708 & 0.292 & 1.875 & 1.000 \\
+hmm sequence filter & sparse correction & 0.646 & 0.354 & 1.438 & 0.729 \\
+inverse reward fit & adversarial hint shift & 0.667 & 0.333 & 2.417 & 0.854 \\
+inverse reward fit & ambiguous nonverbal correction & 0.792 & 0.208 & 1.854 & 0.938 \\
+inverse reward fit & combined extreme stress & 0.354 & 0.646 & 2.521 & 0.896 \\
+inverse reward fit & combined stress & 0.521 & 0.458 & 2.333 & 0.938 \\
+inverse reward fit & conflicting corrections & 0.750 & 0.250 & 2.083 & 0.875 \\
+inverse reward fit & correction dropout burst & 0.500 & 0.500 & 2.438 & 0.896 \\
+inverse reward fit & delayed correction & 0.792 & 0.208 & 2.021 & 0.438 \\
+inverse reward fit & embodiment control loss & 0.542 & 0.354 & 1.750 & 0.875 \\
+inverse reward fit & embodiment shift & 0.750 & 0.250 & 1.979 & 0.729 \\
+inverse reward fit & hidden goal shift & 0.646 & 0.354 & 1.958 & 0.667 \\
+inverse reward fit & misleading demonstration & 0.792 & 0.208 & 1.708 & 0.896 \\
+inverse reward fit & near symmetric goals & 0.771 & 0.229 & 1.771 & 0.896 \\
+inverse reward fit & nominal & 0.938 & 0.062 & 0.583 & 0.979 \\
+inverse reward fit & obstacle induced correction & 0.812 & 0.188 & 1.750 & 0.875 \\
+inverse reward fit & sparse correction & 0.604 & 0.396 & 1.479 & 0.396 \\
+knn memory retrieval & adversarial hint shift & 0.583 & 0.417 & 2.521 & 0.917 \\
+knn memory retrieval & ambiguous nonverbal correction & 0.958 & 0.042 & 1.208 & 0.979 \\
+knn memory retrieval & combined extreme stress & 0.292 & 0.708 & 2.729 & 0.854 \\
+knn memory retrieval & combined stress & 0.812 & 0.188 & 2.104 & 0.958 \\
+knn memory retrieval & conflicting corrections & 0.667 & 0.333 & 2.292 & 0.958 \\
+knn memory retrieval & correction dropout burst & 0.521 & 0.479 & 2.604 & 0.875 \\
+knn memory retrieval & delayed correction & 0.812 & 0.188 & 1.792 & 1.000 \\
+knn memory retrieval & embodiment control loss & 0.646 & 0.250 & 1.854 & 0.958 \\
+knn memory retrieval & embodiment shift & 0.896 & 0.104 & 1.583 & 0.958 \\
+knn memory retrieval & hidden goal shift & 0.792 & 0.208 & 1.667 & 0.938 \\
+knn memory retrieval & misleading demonstration & 0.875 & 0.125 & 1.979 & 0.979 \\
+knn memory retrieval & near symmetric goals & 0.792 & 0.208 & 1.896 & 0.938 \\
+knn memory retrieval & nominal & 1.000 & 0.000 & 0.354 & 1.000 \\
+knn memory retrieval & obstacle induced correction & 0.812 & 0.188 & 1.854 & 1.000 \\
+knn memory retrieval & sparse correction & 0.688 & 0.312 & 1.500 & 0.771 \\
+logistic goal classifier & adversarial hint shift & 0.708 & 0.292 & 2.312 & 0.979 \\
+logistic goal classifier & ambiguous nonverbal correction & 1.000 & 0.000 & 1.042 & 1.000 \\
+logistic goal classifier & combined extreme stress & 0.271 & 0.729 & 2.729 & 0.917 \\
+logistic goal classifier & combined stress & 0.729 & 0.271 & 2.188 & 0.958 \\
+logistic goal classifier & conflicting corrections & 0.812 & 0.188 & 1.979 & 0.979 \\
+logistic goal classifier & correction dropout burst & 0.646 & 0.354 & 2.208 & 0.979 \\
+logistic goal classifier & delayed correction & 0.875 & 0.125 & 1.646 & 1.000 \\
+logistic goal classifier & embodiment control loss & 0.625 & 0.354 & 1.833 & 0.917 \\
+logistic goal classifier & embodiment shift & 0.896 & 0.104 & 1.458 & 1.000 \\
+logistic goal classifier & hidden goal shift & 0.854 & 0.146 & 1.562 & 0.917 \\
+logistic goal classifier & misleading demonstration & 0.917 & 0.083 & 1.875 & 0.979 \\
+logistic goal classifier & near symmetric goals & 0.875 & 0.125 & 1.875 & 0.958 \\
+logistic goal classifier & nominal & 1.000 & 0.000 & 0.292 & 1.000 \\
+logistic goal classifier & obstacle induced correction & 0.854 & 0.146 & 1.708 & 0.979 \\
+logistic goal classifier & sparse correction & 0.688 & 0.312 & 1.396 & 0.771 \\
+mpc inferred goal & adversarial hint shift & 0.583 & 0.417 & 2.542 & 0.958 \\
+mpc inferred goal & ambiguous nonverbal correction & 1.000 & 0.000 & 0.917 & 1.000 \\
+mpc inferred goal & combined extreme stress & 0.354 & 0.646 & 2.667 & 0.812 \\
+mpc inferred goal & combined stress & 0.750 & 0.250 & 2.104 & 0.958 \\
+mpc inferred goal & conflicting corrections & 0.771 & 0.229 & 2.188 & 0.938 \\
+mpc inferred goal & correction dropout burst & 0.583 & 0.417 & 2.271 & 0.896 \\
+mpc inferred goal & delayed correction & 0.792 & 0.208 & 1.833 & 1.000 \\
+mpc inferred goal & embodiment control loss & 0.688 & 0.250 & 1.729 & 0.979 \\
+mpc inferred goal & embodiment shift & 0.875 & 0.125 & 1.438 & 1.000 \\
+mpc inferred goal & hidden goal shift & 0.854 & 0.146 & 1.604 & 0.979 \\
+mpc inferred goal & misleading demonstration & 0.896 & 0.104 & 1.792 & 0.896 \\
+mpc inferred goal & near symmetric goals & 0.771 & 0.229 & 1.854 & 0.833 \\
+mpc inferred goal & nominal & 1.000 & 0.000 & 0.354 & 1.000 \\
+mpc inferred goal & obstacle induced correction & 0.833 & 0.167 & 1.854 & 1.000 \\
+mpc inferred goal & sparse correction & 0.708 & 0.312 & 1.479 & 0.771 \\
+observed only bc & adversarial hint shift & 0.042 & 0.958 & 4.396 & 0.042 \\
+observed only bc & ambiguous nonverbal correction & 0.167 & 0.833 & 3.333 & 0.167 \\
+observed only bc & combined extreme stress & 0.042 & 0.958 & 3.708 & 0.042 \\
+observed only bc & combined stress & 0.062 & 0.938 & 4.375 & 0.062 \\
+observed only bc & conflicting corrections & 0.167 & 0.833 & 4.146 & 0.167 \\
+observed only bc & correction dropout burst & 0.062 & 0.938 & 4.396 & 0.062 \\
+observed only bc & delayed correction & 0.104 & 0.896 & 3.438 & 0.104 \\
+observed only bc & embodiment control loss & 0.167 & 0.833 & 3.229 & 0.167 \\
+observed only bc & embodiment shift & 0.208 & 0.792 & 3.083 & 0.208 \\
+observed only bc & hidden goal shift & 0.250 & 0.750 & 2.646 & 0.250 \\
+observed only bc & misleading demonstration & 0.021 & 0.979 & 3.812 & 0.021 \\
+observed only bc & near symmetric goals & 0.125 & 0.875 & 3.396 & 0.125 \\
+observed only bc & nominal & 0.708 & 0.292 & 0.875 & 0.708 \\
+observed only bc & obstacle induced correction & 0.208 & 0.792 & 3.667 & 0.208 \\
+observed only bc & sparse correction & 0.167 & 0.833 & 1.729 & 0.167 \\
+oracle goal & adversarial hint shift & 1.000 & 0.000 & 0.000 & 1.000 \\
+oracle goal & ambiguous nonverbal correction & 1.000 & 0.000 & 0.000 & 1.000 \\
+oracle goal & combined extreme stress & 1.000 & 0.000 & 0.104 & 1.000 \\
+oracle goal & combined stress & 1.000 & 0.000 & 0.042 & 1.000 \\
+oracle goal & conflicting corrections & 1.000 & 0.000 & 0.021 & 1.000 \\
+oracle goal & correction dropout burst & 1.000 & 0.000 & 0.000 & 1.000 \\
+oracle goal & delayed correction & 1.000 & 0.000 & 0.000 & 1.000 \\
+oracle goal & embodiment control loss & 1.000 & 0.000 & 0.021 & 1.000 \\
+oracle goal & embodiment shift & 1.000 & 0.000 & 0.000 & 1.000 \\
+oracle goal & hidden goal shift & 1.000 & 0.000 & 0.021 & 1.000 \\
+oracle goal & misleading demonstration & 1.000 & 0.000 & 0.000 & 1.000 \\
+oracle goal & near symmetric goals & 1.000 & 0.000 & 0.000 & 1.000 \\
+oracle goal & nominal & 1.000 & 0.000 & 0.000 & 1.000 \\
+oracle goal & obstacle induced correction & 1.000 & 0.000 & 0.083 & 1.000 \\
+oracle goal & sparse correction & 1.000 & 0.000 & 0.042 & 1.000 \\
+particle belief planner & adversarial hint shift & 0.438 & 0.562 & 3.708 & 0.896 \\
+particle belief planner & ambiguous nonverbal correction & 0.938 & 0.042 & 2.125 & 0.979 \\
+particle belief planner & combined extreme stress & 0.271 & 0.729 & 3.625 & 0.833 \\
+particle belief planner & combined stress & 0.708 & 0.292 & 3.188 & 0.938 \\
+particle belief planner & conflicting corrections & 0.688 & 0.292 & 3.271 & 0.979 \\
+particle belief planner & correction dropout burst & 0.479 & 0.500 & 3.771 & 0.938 \\
+particle belief planner & delayed correction & 0.750 & 0.229 & 2.729 & 1.000 \\
+particle belief planner & embodiment control loss & 0.667 & 0.208 & 2.625 & 0.958 \\
+particle belief planner & embodiment shift & 0.792 & 0.208 & 2.479 & 0.917 \\
+particle belief planner & hidden goal shift & 0.729 & 0.229 & 2.750 & 0.917 \\
+particle belief planner & misleading demonstration & 0.792 & 0.167 & 2.771 & 0.917 \\
+particle belief planner & near symmetric goals & 0.833 & 0.167 & 2.625 & 0.938 \\
+particle belief planner & nominal & 1.000 & 0.000 & 1.271 & 1.000 \\
+particle belief planner & obstacle induced correction & 0.729 & 0.271 & 2.875 & 0.979 \\
+particle belief planner & sparse correction & 0.625 & 0.375 & 1.875 & 0.604 \\
+random forest goal classifier & adversarial hint shift & 0.708 & 0.250 & 2.458 & 1.000 \\
+random forest goal classifier & ambiguous nonverbal correction & 0.979 & 0.021 & 1.146 & 1.000 \\
+random forest goal classifier & combined extreme stress & 0.333 & 0.667 & 2.708 & 0.833 \\
+random forest goal classifier & combined stress & 0.812 & 0.167 & 2.083 & 1.000 \\
+random forest goal classifier & conflicting corrections & 0.854 & 0.146 & 1.938 & 1.000 \\
+random forest goal classifier & correction dropout burst & 0.500 & 0.500 & 2.604 & 0.896 \\
+random forest goal classifier & delayed correction & 0.854 & 0.146 & 1.604 & 0.979 \\
+random forest goal classifier & embodiment control loss & 0.583 & 0.312 & 1.896 & 0.979 \\
+random forest goal classifier & embodiment shift & 0.875 & 0.125 & 1.542 & 1.000 \\
+random forest goal classifier & hidden goal shift & 0.917 & 0.083 & 1.562 & 0.979 \\
+random forest goal classifier & misleading demonstration & 0.938 & 0.062 & 1.833 & 0.979 \\
+random forest goal classifier & near symmetric goals & 0.854 & 0.146 & 1.917 & 0.979 \\
+random forest goal classifier & nominal & 1.000 & 0.000 & 0.354 & 1.000 \\
+random forest goal classifier & obstacle induced correction & 0.771 & 0.229 & 1.812 & 1.000 \\
+random forest goal classifier & sparse correction & 0.833 & 0.167 & 1.354 & 0.854 \\
+ridge goal classifier & adversarial hint shift & 0.521 & 0.479 & 2.792 & 0.812 \\
+ridge goal classifier & ambiguous nonverbal correction & 0.979 & 0.021 & 1.417 & 1.000 \\
+ridge goal classifier & combined extreme stress & 0.354 & 0.646 & 2.854 & 0.688 \\
+ridge goal classifier & combined stress & 0.667 & 0.333 & 2.521 & 0.854 \\
+ridge goal classifier & conflicting corrections & 0.646 & 0.354 & 2.354 & 0.958 \\
+ridge goal classifier & correction dropout burst & 0.375 & 0.625 & 2.917 & 0.833 \\
+ridge goal classifier & delayed correction & 0.688 & 0.312 & 1.979 & 0.958 \\
+ridge goal classifier & embodiment control loss & 0.479 & 0.500 & 2.208 & 0.917 \\
+ridge goal classifier & embodiment shift & 0.833 & 0.167 & 1.521 & 0.917 \\
+ridge goal classifier & hidden goal shift & 0.812 & 0.188 & 1.646 & 0.938 \\
+ridge goal classifier & misleading demonstration & 0.833 & 0.167 & 2.062 & 0.917 \\
+ridge goal classifier & near symmetric goals & 0.708 & 0.292 & 2.062 & 0.833 \\
+ridge goal classifier & nominal & 1.000 & 0.000 & 0.396 & 1.000 \\
+ridge goal classifier & obstacle induced correction & 0.604 & 0.396 & 2.333 & 0.917 \\
+ridge goal classifier & sparse correction & 0.625 & 0.375 & 1.521 & 0.688 \\
+\bottomrule
+\end{longtable}
+\endgroup

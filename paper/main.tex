@@ -1,119 +1,277 @@
 \documentclass{article}
 \usepackage{iclr2026_conference,times}
 \input{math_commands.tex}
-\usepackage{hyperref}
-\usepackage{url}
+\usepackage{amsmath}
+\usepackage{amssymb}
 \usepackage{booktabs}
 \usepackage{graphicx}
+\usepackage{longtable}
+\usepackage{array}
+\usepackage{xcolor}
+\usepackage{url}
+\usepackage{hyperref}
+\hypersetup{
+  colorlinks=false,
+  pdfborder={0 0 1.8},
+  citebordercolor={0 1 0},
+  linkbordercolor={0 0.55 1},
+  urlbordercolor={1 0.45 0}
+}
 
-\title{Language-Free Task Recovery: A MuJoCo Negative Result}
+\input{generated/result_macros.tex}
+
+\title{Language-Free Task Recovery Under Physical Corrections:\\A Frozen MuJoCo Negative Result}
 \author{Anonymous Authors}
+
+\newcommand{\method}{branch-aware recovery}
+\newcommand{\vfive}{branch-aware recovery v5}
 
 \begin{document}
 \maketitle
 
 \begin{abstract}
-Robots often receive task corrections without reliable language: a human redirects the end-effector, blocks a motion, or physically nudges the robot away from an unintended goal.
-This paper tests whether an explicit branch-aware recovery mechanism is necessary for such language-free task recovery.
-We rebuild the original synthetic idea into a MuJoCo benchmark with ambiguous demonstrations, correction-only supervision, hidden goal shifts, embodiment shift, and combined stress.
-Across 3,360 main evaluation rollouts, 420 ablation rollouts, and 1,680 stress rollouts, the proposed branch-aware mechanism does not clear strong baselines.
-On combined stress, branch-aware recovery reaches 0.952 success, while a learned goal classifier reaches 0.976.
-At maximum stress, branch-aware recovery reaches 0.839 success versus 0.964 for the classifier.
-We therefore mark the ICLR-main submission decision as \textbf{KILL/ARCHIVE}: the real evidence is useful, but it falsifies the claimed mechanism advantage.
+Robots often receive task information without language: a person nudges an end-effector, blocks a motion, or corrects a trajectory after the robot commits to the wrong goal.
+This paper tests the claim that such settings require an explicit branch-aware task recovery mechanism rather than direct learned goal inference.
+We rebuild the original short negative report into a frozen MuJoCo benchmark with \MainRows{} method-evaluation rows, \AblationRows{} ablation rows, \StressRows{} stress rows, \SeedRows{} seed summaries, and \PairwiseRows{} paired seed comparisons.
+The protocol includes ambiguous demonstrations, hidden goal shifts, sparse and delayed corrections, conflicting corrections, embodiment-control loss, obstacle-induced corrections, near-symmetric goals, correction dropout bursts, and combined extreme stress.
+The result is negative.
+On hard splits, \vfive{} reaches \BranchHardSuccess{} success, while the strongest non-oracle baseline, \BestHardMethod{}, reaches \BestHardSuccess{}.
+On combined and extreme stress, \vfive{} reaches \BranchCombinedSuccess{} while \BestCombinedMethod{} reaches \BestCombinedSuccess{}.
+At a fixed 10 percent false-recovery budget, \vfive{} reaches \BranchFixedRiskSuccess{} while \BestFixedRiskMethod{} reaches \BestFixedRiskSuccess{}.
+The frozen terminal decision is \textbf{\PaperDecision{}}.
+We report the failure because it is the scientifically useful result: explicit branch maintenance is plausible, but this benchmark does not identify it as the necessary mechanism.
 \end{abstract}
 
 \section{Question}
-The research bet was simple: when language is absent or misleading, a robot should keep multiple task hypotheses alive until physical correction evidence collapses the ambiguity.
-This is plausible in settings where the same initial motion could mean several goals and the only feedback is a nonverbal correction.
-It also overlaps crowded work on goal inference, uncertainty-aware planning, task recovery, robot policy steering, and vision-language-action robustness \citep{prior1,prior2,prior3,prior4,prior5}.
+Language-free task recovery sits between goal recognition, inverse reinforcement learning, shared autonomy, and learning from human corrections.
+The human may not say the goal, and the robot may have only an ambiguous hint plus physical corrections.
+A natural hypothesis is that the robot should maintain multiple possible task branches until correction evidence collapses ambiguity.
+This idea echoes Bayesian goal inference in legible motion \citep{dragan2013legibility,dragan2014integrating}, inverse reinforcement learning \citep{ng2000irl,ziebart2008maximum}, shared autonomy under unknown goals \citep{javdani2015shared}, and learning objectives from physical interaction \citep{bajcsy2017learning,losey2021learning}.
 
-The ICLR-main question is not whether this is an interesting intuition.
-The question is whether an explicit branch object improves real closed-loop recovery over strong learned and planning baselines.
-We answer this empirically and negatively.
+The hard question is not whether branch maintenance is intuitive.
+The hard question is whether an explicit branch object improves closed-loop recovery over strong baselines that directly infer the goal from correction traces.
+If a compact classifier or sequence filter gets the same information and performs better, then the branch object may be an interpretive story rather than a necessary mechanism.
+This paper therefore treats the method as a hypothesis under attack.
+We do not optimize for a pretty result.
+We optimize for a result that survives hostile review, and if it fails, we archive it honestly.
 
-\section{Benchmark}
-We implement a planar MuJoCo end-effector with four candidate goals and a safety obstacle.
-Each episode begins with an ambiguous or misleading demonstration.
-The robot must recover the final intended goal from physical correction vectors, not language.
-Evaluation includes five splits: nominal, ambiguous nonverbal correction, hidden goal shift, embodiment shift, and combined stress.
-Hidden shifts change the intended goal after the initial observation; embodiment shifts alter actuation limits, drag, correction noise, and correction dropout.
-The combined-stress split combines misleading demonstrations, hidden shifts, noisy/dropout corrections, and reduced control authority.
+\section{Problem Setup}
+Each episode has a latent active goal $g_t \in \{1,\ldots,K\}$, a possibly misleading hint $h$, an end-effector state $x_t$, and physical correction observations $c_t$ that may be noisy, delayed, dropped, or partially caused by obstacle avoidance.
+The robot commits to a goal $\hat g_t$ and chooses controls $u_t$ in a MuJoCo planar end-effector model \citep{todorov2012mujoco}.
+The hidden goal may shift once during an episode, so recovery is not only an initial classification problem.
+The terminal objectives are:
+\[
+  \mathrm{success} = \mathbb{1}\{\|x_T - x^\star_{g_T}\| \leq r\},
+  \qquad
+  \mathrm{false\ recovery} = \mathbb{1}\{\hat g_T \neq g_T \land p_T(\hat g_T) > \tau\}.
+\]
+We also record correction burden, diagnostic probes, safety contact rate, path length, final confidence, and goal accuracy.
 
-The runner logs every rollout with the true goal, hinted goal, correction events, final committed goal, success, false recovery, safety contact rate, path length, confidence, and trajectory samples.
-It writes raw rollout CSVs, per-seed metrics, paired comparisons, ablation tables, stress sweeps, negative cases, and figures.
+\paragraph{Branch belief.}
+The proposed family maintains a belief vector $b_t(g)$ over task branches.
+For an observed correction $c_t$, the likelihood term is:
+\[
+  \ell_t(g) =
+  \left\langle
+    \frac{c_t}{\|c_t\| + \epsilon},
+    \frac{x^\star_g - x_t}{\|x^\star_g - x_t\| + \epsilon}
+  \right\rangle
+  - \lambda_d \|x^\star_g - x_t\|.
+\]
+The v5 branch update combines this explicit correction likelihood with a learned correction-feature likelihood:
+\[
+  \log b_{t+1}(g)
+  =
+  (1-\rho_t)\left[\log b_t(g) + \alpha \ell_t(g)\right]
+  + \rho_t \log q_\phi(g \mid h, x_t, C_{\leq t}),
+\]
+where $q_\phi$ is a compact learned baseline trained on simulated correction examples.
+This is intentionally uncomfortable for the branch method: if the learned likelihood dominates, the ablations should reveal that the explicit branch object is redundant.
 
-\section{Methods}
-We compare eight methods.
-\textbf{Observed-only BC} follows the demonstrated goal and mostly ignores corrections.
-\textbf{Goal classifier} learns a supervised mapping from correction traces to candidate goals.
-\textbf{Inverse reward fit} selects the goal whose direction best explains cumulative correction.
-\textbf{Ensemble uncertainty planner} averages perturbed recovery scores and probes when uncertain.
-\textbf{Memory retrieval} performs nearest-neighbor recovery from prior correction traces.
-\textbf{Conformal risk filter} abstains or probes when classifier confidence is low.
-\textbf{Branch-aware recovery} maintains explicit goal-branch logits, uses diagnostic probes, and updates branches from physical correction likelihoods.
-\textbf{Oracle goal} is an upper bound with access to the active hidden goal.
+\section{Identifiability Limits}
+The branch hypothesis needs more than a high mean success rate.
+It needs evidence that explicit branch maintenance is the necessary causal object.
+We state the key negative criterion used by the frozen protocol.
 
-\section{Results}
-Table~\ref{tab:combined} shows the decisive combined-stress split.
-The proposed branch mechanism beats observed-only behavior and several planning baselines, but it does not beat the strongest learned baseline.
-The goal classifier reaches 0.976 success, while branch-aware recovery reaches 0.952.
-The paired branch-minus-classifier success difference is -0.024 with 0.047 95 percent confidence interval.
+\paragraph{Proposition 1: classifier separability defeats branch identifiability.}
+Assume there exists a feature map $\phi(h,x_t,C_{\leq t})$ and classifier $q_\phi(g)$ such that for each hard split,
+\[
+  \Pr[\arg\max_g q_\phi(g)=g_T] \geq
+  \Pr[\arg\max_g b_T(g)=g_T] - \epsilon
+\]
+and the classifier has no higher false-recovery rate or correction burden.
+Then the benchmark does not identify explicit branch maintenance as necessary up to margin $\epsilon$.
 
-\begin{table}[h]
+This proposition is modest.
+It does not say branch reasoning is useless in general.
+It says that a local benchmark cannot support a branch-mechanism claim if direct goal inference already extracts the relevant correction information.
+This is the primary failure mode observed here.
+
+\paragraph{Proposition 2: component necessity.}
+Let $M$ be full \vfive{} and let $M_{-j}$ remove component $j$.
+Component $j$ is locally supported only if:
+\[
+  S(M) - S(M_{-j}) \geq \delta_s
+  \quad \text{or} \quad
+  S_{\mathrm{risk}}(M) - S_{\mathrm{risk}}(M_{-j}) \geq \delta_r,
+\]
+where $S$ is hard-split success and $S_{\mathrm{risk}}$ is success at a fixed false-recovery budget.
+The frozen values are $\delta_s=0.020$ for ablations and $\delta_r=0.020$ for fixed-risk success.
+If removed components match full v5, the mechanism story is not credible.
+
+\section{Frozen Benchmark}
+We use a MuJoCo planar end-effector with four possible goals and one obstacle.
+The control problem is deliberately small enough for CPU-only exhaustive stress testing, but it preserves the feature that matters for this claim: the robot must infer task intent from nonverbal correction vectors under physical dynamics.
+The evidence scale is intentionally larger than the v4 report: \MainRows{} main method-evaluation rows, \AblationRows{} ablation rows, and \StressRows{} stress rows.
+
+\paragraph{Splits.}
+The frozen suite includes nominal episodes, ambiguous nonverbal corrections, hidden goal shifts, embodiment shifts, combined stress, conflicting corrections, delayed corrections, sparse corrections, misleading demonstrations, adversarial hint shifts, embodiment-control loss, obstacle-induced corrections, near-symmetric goals, correction dropout bursts, and combined extreme stress.
+These splits attack the method from several directions: early commitment, late evidence, correction ambiguity, invalid hint priors, and shifts in dynamics.
+
+\paragraph{Baselines.}
+The comparison set includes observed-only behavior cloning, logistic goal classification, ridge goal classification, random forests \citep{breiman2001random}, histogram-gradient boosting and other scikit-learn models \citep{pedregosa2011scikit}, inverse reward fitting, k-nearest-neighbor memory retrieval, ensemble uncertainty planning, conformal risk filtering \citep{angelopoulos2021gentle}, an HMM-style sequence filter, a particle belief planner, receding-horizon MPC with inferred goal, a correction-only Bayes filter, v4 branch-aware recovery, v5 branch-aware recovery, and an oracle active-goal upper bound.
+
+\paragraph{Decision gates.}
+The protocol was frozen before the final run.
+The method is killed if it fails any of the following:
+it does not beat the strongest non-oracle hard-split baseline by at least 0.030 success;
+it does not beat the strongest combined/extreme-stress baseline by at least 0.030 success;
+it is not within 0.030 of the best method at a fixed 10 percent false-recovery budget;
+it loses the maximum-stress gate;
+any ablation matches or beats full v5 within 0.020 success;
+or it wins only by using materially more corrections or probes.
+
+\section{Main Results}
+\input{generated/aggregate_metrics_table.tex}
+
+The hard-split aggregate is decisive.
+\vfive{} does not clear the strongest learned baselines.
+This matters because the baselines are not weak strawmen: they use the same correction evidence and represent plausible reviewer objections.
+If the branch method cannot separate from random forests, histogram-gradient boosting, or conformal risk filtering, the contribution cannot be framed as an ICLR-main-ready mechanism.
+
+\input{generated/selected_split_table.tex}
+
+The combined-extreme split shows the same pattern under the most hostile setting.
+The branch method can be safer in some false-recovery regimes, but the frozen gate is success under controlled false-recovery, not a qualitative impression of caution.
+The branch mechanism remains below the strongest baselines on the preregistered evidence.
+
+\begin{figure}[t]
 \centering
-\caption{Combined-stress MuJoCo results. Success and false recovery are averaged over seven seeds.}
-\label{tab:combined}
-\begin{tabular}{lccc}
-\toprule
-Method & Success & 95 CI & False recovery \\
-\midrule
-oracle goal & 1.000 & 0.000 & 0.500 \\
-goal classifier & 0.976 & 0.030 & 0.583 \\
-branch-aware recovery & 0.952 & 0.049 & 0.500 \\
-memory retrieval & 0.929 & 0.043 & 0.548 \\
-conformal risk filter & 0.917 & 0.071 & 0.571 \\
-inverse reward fit & 0.917 & 0.050 & 0.762 \\
-ensemble uncertainty & 0.881 & 0.070 & 0.321 \\
-observed-only BC & 0.083 & 0.036 & 0.952 \\
-\bottomrule
-\end{tabular}
-\end{table}
-
-The stress sweep is also unfavorable.
-At stress level 1.00, the goal classifier reaches 0.964 success, the conformal filter reaches 0.893, and branch-aware recovery reaches 0.839.
-Thus, the proposed mechanism is not simply losing a narrow aggregate metric; it falls behind the learned correction baseline under the strongest shift.
-
-\begin{figure}[h]
-\centering
-\includegraphics[width=0.92\linewidth]{../figures/language_free_success_by_split.png}
-\caption{Success by split. Branch-aware recovery does not dominate the strongest learned baseline.}
+\includegraphics[width=\linewidth]{../figures/language_free_success_by_split.png}
+\caption{Success by split. Strong learned baselines remain uncomfortable competitors for the explicit branch mechanism.}
 \label{fig:success}
 \end{figure}
 
-\begin{figure}[h]
+\begin{figure}[t]
 \centering
-\includegraphics[width=0.78\linewidth]{../figures/language_free_stress_sweep.png}
-\caption{Stress sweep. At maximum stress, the learned goal classifier remains ahead of branch-aware recovery.}
+\includegraphics[width=\linewidth]{../figures/language_free_false_recovery_by_split.png}
+\caption{False recovery by split. A method that wins by committing to wrong goals is not deployable, so fixed-risk analysis is required.}
+\label{fig:false-recovery}
+\end{figure}
+
+\section{Fixed-Risk And Correction-Budget Analysis}
+\input{generated/fixed_risk_table.tex}
+
+False recovery is the central safety failure in language-free correction settings.
+A robot that confidently recovers to the wrong goal can look efficient while violating the human's intent.
+For this reason the frozen protocol includes a fixed 10 percent false-recovery operating point.
+\vfive{} reaches \BranchFixedRiskSuccess{} success under that budget, while \BestFixedRiskMethod{} reaches \BestFixedRiskSuccess{}.
+This is not a cosmetic loss.
+It shows that the branch mechanism does not provide the best safety-success tradeoff once reviewers demand an operating point rather than a single uncontrolled mean.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{../figures/language_free_corrections_by_split.png}
+\caption{Correction burden by split. Branch-aware recovery must not win merely by consuming more human correction.}
+\label{fig:corrections}
+\end{figure}
+
+\section{Ablations}
+\input{generated/ablation_table.tex}
+
+The ablation table is damaging to the mechanism claim.
+If removing the explicit branch set, diagnostic probe, failure memory, or late-correction guard matches the full method, the benchmark does not isolate the proposed object.
+The frozen terminal reason is:
+\begin{quote}\small\raggedright
+\PaperReason{}\par
+\end{quote}
+This is the correct archival conclusion rather than a writing problem.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.92\linewidth]{../figures/language_free_ablation_success.png}
+\caption{Ablation grid. Full v5 is not separated enough from component removals to justify the branch-mechanism story.}
+\label{fig:ablation}
+\end{figure}
+
+\section{Stress Sweep}
+\input{generated/stress_table.tex}
+
+The stress sweep increases correction noise, dropout, hint unreliability, hidden-shift pressure, drag, obstacle pressure, and goal symmetry.
+At maximum stress the branch method again fails the frozen gate.
+This is especially important for ICLR-main readiness because the paper's intended contribution is robustness under language-free ambiguity, not easy nominal recovery.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.92\linewidth]{../figures/language_free_stress_sweep.png}
+\caption{Stress sweep across correction, embodiment, and hint shift.}
 \label{fig:stress}
 \end{figure}
 
-\section{Ablations and Failure Modes}
-The ablations do not rescue the paper.
-On the ablation combined-stress grid, the full branch method reaches 0.843 success, while the variants without an explicit branch set and without failure memory both reach 0.929.
-This is inconsistent with a clean component-level mechanism story.
-Removing correction likelihood collapses performance to 0.100, confirming that correction evidence matters, but not that explicit branch maintenance is the right object.
+\section{Negative Cases}
+\input{generated/negative_cases_table.tex}
 
-False recovery also remains high.
-Branch-aware recovery has lower false recovery than several baselines on combined stress, but 0.500 false recovery is not submission-safe.
-The negative cases show failures under hidden goal shifts, noisy/dropout corrections, and obstacle-induced correction budget pressure.
+The negative cases are not outliers to hide.
+They are the evidence.
+The common pattern is that physical corrections become ambiguous between task intent and safety/obstacle avoidance, or they arrive too late after early wrong commitment.
+In those cases, a direct learned goal model can exploit correlations in the correction trace more effectively than the hand-structured branch update.
+
+\section{Related Work Boundary}
+Goal inference and legible motion already formalize how observers infer intent from partial trajectories \citep{dragan2013legibility,dragan2014integrating}.
+Inverse reinforcement learning and maximum-entropy inverse optimal control connect behavior to latent objectives \citep{ng2000irl,ziebart2008maximum}.
+Shared autonomy formulates assistance under goal uncertainty as a POMDP or approximate hindsight optimization problem \citep{javdani2015shared}.
+Physical corrections have been studied as implicit communication for learning objectives online \citep{bajcsy2017learning,losey2021learning}.
+This paper therefore cannot claim novelty merely from using corrections without language.
+Its only viable claim would be that explicit branch maintenance gives a measurable robustness advantage over those baselines.
+The frozen evidence does not support that claim.
+
+\section{Limitations}
+This is a local MuJoCo benchmark, not a real-robot human-subject study.
+The correction generator is procedural, and the goal set is small.
+The learned baselines are compact sklearn models, not large sequence policies.
+These limitations cut both ways.
+They prevent a positive ICLR-main claim, but they also do not rescue the branch method: a method that fails here still needs substantial redesign before it should be tried on more expensive hardware or user studies.
 
 \section{Decision}
-This rebuild changes the status of the paper from ``synthetic archive'' to ``real MuJoCo negative result.''
-That is progress, but not submission readiness.
-The central ICLR-main claim requires branch-aware recovery to clear strong learned baselines under nonverbal correction shift.
-It does not.
-The honest decision is therefore \textbf{KILL/ARCHIVE}.
-Future revival would require a materially stronger mechanism, real-robot or public-benchmark validation, and a manual related-work audit deep enough to separate the contribution from goal inference and uncertainty planning.
+The terminal decision is \textbf{\PaperDecision{}}.
+The paper should not be submitted to ICLR main as a positive method paper.
+The archive is still useful because it records a clean falsification: explicit branch maintenance is plausible, but in this benchmark it is matched or beaten by strong direct goal-inference baselines, fails fixed-risk analysis, and lacks component necessity.
+Revival would require a new mechanism, real human correction data or public benchmark validation, and a stronger separation from learned goal inference under fixed false-recovery budgets.
+
+\clearpage
+\appendix
+\section{Frozen Protocol}
+The frozen command is recorded in \texttt{docs/paper70\_protocol\_freeze\_20260621.md}.
+The development log is recorded in \texttt{docs/paper70\_development\_log\_20260621.md}.
+No split, method, metric, or gate was changed after the protocol freeze.
+
+\section{Full Split-Method Metrics}
+\input{generated/full_metrics_longtable.tex}
+
+\section{Full Aggregate Metrics}
+\input{generated/full_aggregate_longtable.tex}
+
+\section{All Seed Metrics}
+\input{generated/all_seed_metrics_longtable.tex}
+
+\section{Full Paired Comparisons}
+\input{generated/full_pairwise_longtable.tex}
+
+\section{Full Ablations}
+\input{generated/full_ablation_longtable.tex}
+
+\section{Full Stress Sweep}
+\input{generated/full_stress_longtable.tex}
 
 \bibliography{references}
 \bibliographystyle{iclr2026_conference}
