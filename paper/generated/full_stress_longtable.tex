@@ -1,0 +1,137 @@
+\begingroup
+\tiny
+\setlength{\tabcolsep}{1.5pt}
+\renewcommand{\arraystretch}{0.92}
+\begin{longtable}{@{}p{0.17\linewidth} p{0.16\linewidth} r r r r@{}}
+\caption{Full stress sweep metrics.}\label{tab:full-stress}\\
+\toprule
+method & split & stress\_level & mean\_success\_rate & mean\_false\_recovery\_rate & mean\_mean\_corrections \\
+\midrule
+\endfirsthead
+\toprule
+method & split & stress\_level & mean\_success\_rate & mean\_false\_recovery\_rate & mean\_mean\_corrections \\
+\midrule
+\endhead
+branch aware recovery v5 & adversarial hint shift & 0.000 & 0.417 & 0.583 & 3.167 \\
+branch aware recovery v5 & adversarial hint shift & 0.250 & 0.292 & 0.708 & 3.667 \\
+branch aware recovery v5 & adversarial hint shift & 0.500 & 0.542 & 0.417 & 2.875 \\
+branch aware recovery v5 & adversarial hint shift & 0.750 & 0.417 & 0.542 & 3.583 \\
+branch aware recovery v5 & adversarial hint shift & 1.000 & 0.333 & 0.667 & 3.542 \\
+branch aware recovery v5 & combined extreme stress & 0.000 & 0.250 & 0.750 & 3.208 \\
+branch aware recovery v5 & combined extreme stress & 0.250 & 0.208 & 0.792 & 3.542 \\
+branch aware recovery v5 & combined extreme stress & 0.500 & 0.333 & 0.625 & 3.167 \\
+branch aware recovery v5 & combined extreme stress & 0.750 & 0.083 & 0.917 & 2.792 \\
+branch aware recovery v5 & combined extreme stress & 1.000 & 0.042 & 0.958 & 2.958 \\
+branch aware recovery v5 & combined stress & 0.000 & 0.542 & 0.458 & 3.250 \\
+branch aware recovery v5 & combined stress & 0.250 & 0.250 & 0.750 & 3.750 \\
+branch aware recovery v5 & combined stress & 0.500 & 0.375 & 0.667 & 3.292 \\
+branch aware recovery v5 & combined stress & 0.750 & 0.208 & 0.750 & 3.667 \\
+branch aware recovery v5 & combined stress & 1.000 & 0.208 & 0.708 & 3.667 \\
+conformal risk filter & adversarial hint shift & 0.000 & 0.458 & 0.500 & 3.292 \\
+conformal risk filter & adversarial hint shift & 0.250 & 0.625 & 0.375 & 3.167 \\
+conformal risk filter & adversarial hint shift & 0.500 & 0.625 & 0.333 & 3.167 \\
+conformal risk filter & adversarial hint shift & 0.750 & 0.542 & 0.458 & 3.417 \\
+conformal risk filter & adversarial hint shift & 1.000 & 0.458 & 0.583 & 4.000 \\
+conformal risk filter & combined extreme stress & 0.000 & 0.375 & 0.625 & 3.042 \\
+conformal risk filter & combined extreme stress & 0.250 & 0.375 & 0.625 & 3.458 \\
+conformal risk filter & combined extreme stress & 0.500 & 0.250 & 0.708 & 3.458 \\
+conformal risk filter & combined extreme stress & 0.750 & 0.083 & 0.875 & 2.833 \\
+conformal risk filter & combined extreme stress & 1.000 & 0.083 & 0.917 & 2.958 \\
+conformal risk filter & combined stress & 0.000 & 0.667 & 0.333 & 2.917 \\
+conformal risk filter & combined stress & 0.250 & 0.333 & 0.667 & 3.667 \\
+conformal risk filter & combined stress & 0.500 & 0.417 & 0.458 & 3.667 \\
+conformal risk filter & combined stress & 0.750 & 0.292 & 0.625 & 3.583 \\
+conformal risk filter & combined stress & 1.000 & 0.417 & 0.500 & 3.750 \\
+hgb goal classifier & adversarial hint shift & 0.000 & 0.542 & 0.458 & 2.542 \\
+hgb goal classifier & adversarial hint shift & 0.250 & 0.458 & 0.542 & 3.000 \\
+hgb goal classifier & adversarial hint shift & 0.500 & 0.417 & 0.583 & 3.083 \\
+hgb goal classifier & adversarial hint shift & 0.750 & 0.417 & 0.625 & 3.042 \\
+hgb goal classifier & adversarial hint shift & 1.000 & 0.500 & 0.500 & 2.667 \\
+hgb goal classifier & combined extreme stress & 0.000 & 0.458 & 0.542 & 2.500 \\
+hgb goal classifier & combined extreme stress & 0.250 & 0.250 & 0.750 & 3.167 \\
+hgb goal classifier & combined extreme stress & 0.500 & 0.250 & 0.750 & 3.375 \\
+hgb goal classifier & combined extreme stress & 0.750 & 0.000 & 0.958 & 2.875 \\
+hgb goal classifier & combined extreme stress & 1.000 & 0.042 & 0.958 & 2.917 \\
+hgb goal classifier & combined stress & 0.000 & 0.833 & 0.167 & 2.292 \\
+hgb goal classifier & combined stress & 0.250 & 0.333 & 0.625 & 2.500 \\
+hgb goal classifier & combined stress & 0.500 & 0.375 & 0.583 & 2.833 \\
+hgb goal classifier & combined stress & 0.750 & 0.333 & 0.667 & 3.083 \\
+hgb goal classifier & combined stress & 1.000 & 0.292 & 0.625 & 3.208 \\
+logistic goal classifier & adversarial hint shift & 0.000 & 0.708 & 0.292 & 2.250 \\
+logistic goal classifier & adversarial hint shift & 0.250 & 0.542 & 0.417 & 2.708 \\
+logistic goal classifier & adversarial hint shift & 0.500 & 0.625 & 0.375 & 2.583 \\
+logistic goal classifier & adversarial hint shift & 0.750 & 0.333 & 0.667 & 3.042 \\
+logistic goal classifier & adversarial hint shift & 1.000 & 0.417 & 0.542 & 2.708 \\
+logistic goal classifier & combined extreme stress & 0.000 & 0.250 & 0.750 & 2.833 \\
+logistic goal classifier & combined extreme stress & 0.250 & 0.292 & 0.708 & 3.042 \\
+logistic goal classifier & combined extreme stress & 0.500 & 0.333 & 0.667 & 3.250 \\
+logistic goal classifier & combined extreme stress & 0.750 & 0.042 & 0.875 & 2.750 \\
+logistic goal classifier & combined extreme stress & 1.000 & 0.042 & 0.917 & 2.875 \\
+logistic goal classifier & combined stress & 0.000 & 0.917 & 0.083 & 2.083 \\
+logistic goal classifier & combined stress & 0.250 & 0.417 & 0.500 & 2.250 \\
+logistic goal classifier & combined stress & 0.500 & 0.167 & 0.667 & 2.750 \\
+logistic goal classifier & combined stress & 0.750 & 0.250 & 0.708 & 3.042 \\
+logistic goal classifier & combined stress & 1.000 & 0.250 & 0.667 & 3.292 \\
+mpc inferred goal & adversarial hint shift & 0.000 & 0.625 & 0.375 & 2.333 \\
+mpc inferred goal & adversarial hint shift & 0.250 & 0.625 & 0.333 & 2.542 \\
+mpc inferred goal & adversarial hint shift & 0.500 & 0.583 & 0.417 & 2.667 \\
+mpc inferred goal & adversarial hint shift & 0.750 & 0.333 & 0.667 & 3.083 \\
+mpc inferred goal & adversarial hint shift & 1.000 & 0.333 & 0.667 & 3.125 \\
+mpc inferred goal & combined extreme stress & 0.000 & 0.375 & 0.625 & 2.583 \\
+mpc inferred goal & combined extreme stress & 0.250 & 0.250 & 0.750 & 3.292 \\
+mpc inferred goal & combined extreme stress & 0.500 & 0.208 & 0.792 & 3.208 \\
+mpc inferred goal & combined extreme stress & 0.750 & 0.125 & 0.750 & 2.625 \\
+mpc inferred goal & combined extreme stress & 1.000 & 0.042 & 0.958 & 2.833 \\
+mpc inferred goal & combined stress & 0.000 & 0.875 & 0.125 & 2.042 \\
+mpc inferred goal & combined stress & 0.250 & 0.333 & 0.583 & 2.417 \\
+mpc inferred goal & combined stress & 0.500 & 0.375 & 0.542 & 2.875 \\
+mpc inferred goal & combined stress & 0.750 & 0.333 & 0.625 & 3.042 \\
+mpc inferred goal & combined stress & 1.000 & 0.375 & 0.583 & 3.250 \\
+oracle goal & adversarial hint shift & 0.000 & 1.000 & 0.000 & 0.000 \\
+oracle goal & adversarial hint shift & 0.250 & 1.000 & 0.000 & 0.125 \\
+oracle goal & adversarial hint shift & 0.500 & 1.000 & 0.000 & 0.042 \\
+oracle goal & adversarial hint shift & 0.750 & 1.000 & 0.000 & 0.042 \\
+oracle goal & adversarial hint shift & 1.000 & 1.000 & 0.000 & 0.000 \\
+oracle goal & combined extreme stress & 0.000 & 1.000 & 0.000 & 0.083 \\
+oracle goal & combined extreme stress & 0.250 & 1.000 & 0.000 & 0.125 \\
+oracle goal & combined extreme stress & 0.500 & 0.833 & 0.167 & 0.000 \\
+oracle goal & combined extreme stress & 0.750 & 0.375 & 0.625 & 0.000 \\
+oracle goal & combined extreme stress & 1.000 & 0.667 & 0.333 & 0.125 \\
+oracle goal & combined stress & 0.000 & 1.000 & 0.000 & 0.000 \\
+oracle goal & combined stress & 0.250 & 1.000 & 0.000 & 0.042 \\
+oracle goal & combined stress & 0.500 & 1.000 & 0.000 & 0.125 \\
+oracle goal & combined stress & 0.750 & 0.833 & 0.167 & 0.000 \\
+oracle goal & combined stress & 1.000 & 0.875 & 0.125 & 0.083 \\
+particle belief planner & adversarial hint shift & 0.000 & 0.375 & 0.625 & 3.792 \\
+particle belief planner & adversarial hint shift & 0.250 & 0.500 & 0.500 & 3.958 \\
+particle belief planner & adversarial hint shift & 0.500 & 0.542 & 0.375 & 4.083 \\
+particle belief planner & adversarial hint shift & 0.750 & 0.292 & 0.625 & 4.000 \\
+particle belief planner & adversarial hint shift & 1.000 & 0.417 & 0.542 & 4.208 \\
+particle belief planner & combined extreme stress & 0.000 & 0.208 & 0.792 & 3.667 \\
+particle belief planner & combined extreme stress & 0.250 & 0.292 & 0.708 & 3.917 \\
+particle belief planner & combined extreme stress & 0.500 & 0.333 & 0.625 & 3.667 \\
+particle belief planner & combined extreme stress & 0.750 & 0.167 & 0.667 & 2.917 \\
+particle belief planner & combined extreme stress & 1.000 & 0.125 & 0.875 & 2.917 \\
+particle belief planner & combined stress & 0.000 & 0.792 & 0.208 & 2.958 \\
+particle belief planner & combined stress & 0.250 & 0.333 & 0.500 & 3.833 \\
+particle belief planner & combined stress & 0.500 & 0.417 & 0.500 & 4.000 \\
+particle belief planner & combined stress & 0.750 & 0.292 & 0.625 & 4.083 \\
+particle belief planner & combined stress & 1.000 & 0.250 & 0.625 & 4.250 \\
+random forest goal classifier & adversarial hint shift & 0.000 & 0.667 & 0.292 & 2.333 \\
+random forest goal classifier & adversarial hint shift & 0.250 & 0.708 & 0.250 & 2.500 \\
+random forest goal classifier & adversarial hint shift & 0.500 & 0.792 & 0.208 & 2.583 \\
+random forest goal classifier & adversarial hint shift & 0.750 & 0.458 & 0.542 & 3.083 \\
+random forest goal classifier & adversarial hint shift & 1.000 & 0.375 & 0.625 & 2.875 \\
+random forest goal classifier & combined extreme stress & 0.000 & 0.375 & 0.625 & 2.708 \\
+random forest goal classifier & combined extreme stress & 0.250 & 0.333 & 0.667 & 3.125 \\
+random forest goal classifier & combined extreme stress & 0.500 & 0.333 & 0.708 & 3.208 \\
+random forest goal classifier & combined extreme stress & 0.750 & 0.042 & 0.792 & 2.667 \\
+random forest goal classifier & combined extreme stress & 1.000 & 0.083 & 0.917 & 2.917 \\
+random forest goal classifier & combined stress & 0.000 & 0.917 & 0.083 & 2.167 \\
+random forest goal classifier & combined stress & 0.250 & 0.417 & 0.417 & 1.917 \\
+random forest goal classifier & combined stress & 0.500 & 0.375 & 0.417 & 2.375 \\
+random forest goal classifier & combined stress & 0.750 & 0.208 & 0.667 & 2.958 \\
+random forest goal classifier & combined stress & 1.000 & 0.333 & 0.625 & 3.292 \\
+\bottomrule
+\end{longtable}
+\endgroup

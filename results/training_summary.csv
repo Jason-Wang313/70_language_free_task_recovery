@@ -1,2 +1,2 @@
-training_examples,classifier_train_accuracy,feature_dim,goals
-1800,1.00000,8,4
+training_examples,logistic_train_accuracy,ridge_train_accuracy,forest_train_accuracy,hgb_train_accuracy
+1800,0.90611,0.89111,0.92444,1.00000

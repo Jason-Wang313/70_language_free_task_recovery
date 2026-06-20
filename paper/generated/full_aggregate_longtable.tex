@@ -1,0 +1,81 @@
+\begingroup
+\tiny
+\setlength{\tabcolsep}{1.5pt}
+\renewcommand{\arraystretch}{0.92}
+\begin{longtable}{@{}p{0.17\linewidth} p{0.18\linewidth} r r r r@{}}
+\caption{Full aggregate metrics.}\label{tab:full-aggregate}\\
+\toprule
+group & method & success & false\_recovery & corrections & diagnostic\_steps \\
+\midrule
+\endfirsthead
+\toprule
+group & method & success & false\_recovery & corrections & diagnostic\_steps \\
+\midrule
+\endhead
+all\_splits & branch aware recovery v4 & 0.681 & 0.317 & 2.350 & 3.000 \\
+all\_splits & branch aware recovery v5 & 0.653 & 0.343 & 2.260 & 3.000 \\
+all\_splits & conformal risk filter & 0.724 & 0.264 & 2.286 & 3.000 \\
+all\_splits & correction bayes filter & 0.715 & 0.276 & 1.846 & 0.000 \\
+all\_splits & ensemble uncertainty planner & 0.700 & 0.299 & 2.308 & 3.000 \\
+all\_splits & hgb goal classifier & 0.678 & 0.318 & 1.935 & 0.000 \\
+all\_splits & hmm sequence filter & 0.728 & 0.265 & 1.819 & 0.000 \\
+all\_splits & inverse reward fit & 0.682 & 0.310 & 1.910 & 0.000 \\
+all\_splits & knn memory retrieval & 0.743 & 0.250 & 1.863 & 0.000 \\
+all\_splits & logistic goal classifier & 0.783 & 0.215 & 1.740 & 0.000 \\
+all\_splits & mpc inferred goal & 0.764 & 0.233 & 1.775 & 0.000 \\
+all\_splits & observed only bc & 0.167 & 0.833 & 3.349 & 0.000 \\
+all\_splits & oracle goal & 1.000 & 0.000 & 0.022 & 0.000 \\
+all\_splits & particle belief planner & 0.696 & 0.285 & 2.779 & 3.000 \\
+all\_splits & random forest goal classifier & 0.787 & 0.201 & 1.788 & 0.000 \\
+all\_splits & ridge goal classifier & 0.675 & 0.324 & 2.039 & 0.000 \\
+hard\_splits & branch aware recovery v4 & 0.612 & 0.384 & 2.559 & 3.000 \\
+hard\_splits & branch aware recovery v5 & 0.566 & 0.428 & 2.504 & 3.000 \\
+hard\_splits & conformal risk filter & 0.652 & 0.335 & 2.540 & 3.000 \\
+hard\_splits & correction bayes filter & 0.631 & 0.358 & 2.123 & 0.000 \\
+hard\_splits & ensemble uncertainty planner & 0.625 & 0.373 & 2.562 & 3.000 \\
+hard\_splits & hgb goal classifier & 0.604 & 0.390 & 2.218 & 0.000 \\
+hard\_splits & hmm sequence filter & 0.655 & 0.335 & 2.095 & 0.000 \\
+hard\_splits & inverse reward fit & 0.646 & 0.343 & 2.025 & 0.000 \\
+hard\_splits & knn memory retrieval & 0.682 & 0.309 & 2.102 & 0.000 \\
+hard\_splits & logistic goal classifier & 0.727 & 0.271 & 1.977 & 0.000 \\
+hard\_splits & mpc inferred goal & 0.703 & 0.294 & 2.028 & 0.000 \\
+hard\_splits & observed only bc & 0.106 & 0.894 & 3.663 & 0.000 \\
+hard\_splits & oracle goal & 1.000 & 0.000 & 0.028 & 0.000 \\
+hard\_splits & particle belief planner & 0.634 & 0.345 & 3.006 & 3.000 \\
+hard\_splits & random forest goal classifier & 0.731 & 0.254 & 2.019 & 0.000 \\
+hard\_splits & ridge goal classifier & 0.591 & 0.407 & 2.328 & 0.000 \\
+valid\_regimes & branch aware recovery v4 & 0.870 & 0.130 & 1.776 & 3.000 \\
+valid\_regimes & branch aware recovery v5 & 0.891 & 0.109 & 1.589 & 3.000 \\
+valid\_regimes & conformal risk filter & 0.922 & 0.068 & 1.589 & 3.000 \\
+valid\_regimes & correction bayes filter & 0.948 & 0.052 & 1.083 & 0.000 \\
+valid\_regimes & ensemble uncertainty planner & 0.906 & 0.094 & 1.609 & 3.000 \\
+valid\_regimes & hgb goal classifier & 0.880 & 0.120 & 1.156 & 0.000 \\
+valid\_regimes & hmm sequence filter & 0.927 & 0.073 & 1.062 & 0.000 \\
+valid\_regimes & inverse reward fit & 0.781 & 0.219 & 1.594 & 0.000 \\
+valid\_regimes & knn memory retrieval & 0.911 & 0.089 & 1.203 & 0.000 \\
+valid\_regimes & logistic goal classifier & 0.938 & 0.062 & 1.089 & 0.000 \\
+valid\_regimes & mpc inferred goal & 0.932 & 0.068 & 1.078 & 0.000 \\
+valid\_regimes & observed only bc & 0.333 & 0.667 & 2.484 & 0.000 \\
+valid\_regimes & oracle goal & 1.000 & 0.000 & 0.005 & 0.000 \\
+valid\_regimes & particle belief planner & 0.865 & 0.120 & 2.156 & 3.000 \\
+valid\_regimes & random forest goal classifier & 0.943 & 0.057 & 1.151 & 0.000 \\
+valid\_regimes & ridge goal classifier & 0.906 & 0.094 & 1.245 & 0.000 \\
+combined\_and\_extreme & branch aware recovery v4 & 0.438 & 0.562 & 3.208 & 3.000 \\
+combined\_and\_extreme & branch aware recovery v5 & 0.410 & 0.583 & 3.069 & 3.000 \\
+combined\_and\_extreme & conformal risk filter & 0.472 & 0.514 & 3.111 & 3.000 \\
+combined\_and\_extreme & correction bayes filter & 0.542 & 0.444 & 2.444 & 0.000 \\
+combined\_and\_extreme & ensemble uncertainty planner & 0.486 & 0.507 & 3.125 & 3.000 \\
+combined\_and\_extreme & hgb goal classifier & 0.514 & 0.479 & 2.590 & 0.000 \\
+combined\_and\_extreme & hmm sequence filter & 0.542 & 0.451 & 2.479 & 0.000 \\
+combined\_and\_extreme & inverse reward fit & 0.514 & 0.479 & 2.424 & 0.000 \\
+combined\_and\_extreme & knn memory retrieval & 0.562 & 0.438 & 2.451 & 0.000 \\
+combined\_and\_extreme & logistic goal classifier & 0.569 & 0.431 & 2.410 & 0.000 \\
+combined\_and\_extreme & mpc inferred goal & 0.562 & 0.438 & 2.438 & 0.000 \\
+combined\_and\_extreme & observed only bc & 0.049 & 0.951 & 4.160 & 0.000 \\
+combined\_and\_extreme & oracle goal & 1.000 & 0.000 & 0.049 & 0.000 \\
+combined\_and\_extreme & particle belief planner & 0.472 & 0.528 & 3.507 & 3.000 \\
+combined\_and\_extreme & random forest goal classifier & 0.618 & 0.361 & 2.417 & 0.000 \\
+combined\_and\_extreme & ridge goal classifier & 0.514 & 0.486 & 2.722 & 0.000 \\
+\bottomrule
+\end{longtable}
+\endgroup

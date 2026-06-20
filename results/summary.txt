@@ -1,19 +1,91 @@
-Paper 70 language_free_task_recovery real MuJoCo rebuild
-Terminal recommendation: KILL_ARCHIVE
-Reason: branch_aware_recovery does not clear strongest non-oracle baseline goal_classifier decisively on combined_stress (branch=0.952, best_baseline=0.976, paired diff=-0.024±0.047).
-Main eval rows: 3360
-Ablation rows: 420
-Stress rows: 1680
-Seeds: [0, 1, 2, 3, 4, 5, 6]
-Eval episodes per seed/split: 12
-Runtime seconds: 935.06
+Paper 70 expanded MuJoCo language-free task recovery rebuild
+Seeds: [0, 1, 2, 3, 4, 5, 6, 7]; episodes per seed: 6; workers: 4
+Training scenes: 1800
+Main eval rows: 11520; ablation rows: 1536; stress rows: 2880
+Terminal decision: KILL_ARCHIVE
+Terminal reason: v5 does not beat strongest non-oracle hard-split baseline random_forest_goal_classifier by 0.030 (v5=0.566, best=0.731); v5 does not beat strongest combined/extreme baseline random_forest_goal_classifier by 0.030 (v5=0.410, best=0.618); v5 loses maximum-stress gate to conformal_risk_filter (v5=0.194, best=0.319); ablation gate fails because branch_no_branch_set, branch_no_conformal_budget, branch_no_diagnostic_probe, branch_no_entropy_commit_penalty, branch_no_failure_memory, branch_no_late_correction_guard, branch_no_obstacle_disambiguation, branch_no_tail_risk_objective, branch_v4_replay, classifier_only_branch matches or beats full v5
+Runtime seconds: 1523.26
 
-Combined-stress summary:
-oracle_goal success=1.00000 ci95=0.00000 false_recovery=0.50000 corrections=0.00000
-goal_classifier success=0.97619 ci95=0.03012 false_recovery=0.58333 corrections=2.25000
-branch_aware_recovery success=0.95238 ci95=0.04857 false_recovery=0.50000 corrections=1.97619
-memory_retrieval_recovery success=0.92857 ci95=0.04260 false_recovery=0.54762 corrections=2.09524
-conformal_risk_filter success=0.91667 ci95=0.07128 false_recovery=0.57143 corrections=2.02381
-inverse_reward_fit success=0.91667 ci95=0.05041 false_recovery=0.76190 corrections=2.54762
-ensemble_uncertainty_planner success=0.88095 ci95=0.07000 false_recovery=0.32143 corrections=2.27381
-observed_only_bc success=0.08333 ci95=0.03564 false_recovery=0.95238 corrections=5.55953
+Combined/extreme summary:
+- combined_extreme_stress / oracle_goal: success=1.00000 false_recovery=0.00000 corrections=0.10417 confidence=1.00000
+- combined_extreme_stress / ensemble_uncertainty_planner: success=0.43750 false_recovery=0.56250 corrections=3.00000 confidence=0.60578
+- combined_extreme_stress / correction_bayes_filter: success=0.35417 false_recovery=0.64583 corrections=2.43750 confidence=0.65258
+- combined_extreme_stress / inverse_reward_fit: success=0.35417 false_recovery=0.64583 corrections=2.52083 confidence=0.38504
+- combined_extreme_stress / mpc_inferred_goal: success=0.35417 false_recovery=0.64583 corrections=2.66667 confidence=0.70826
+- combined_extreme_stress / ridge_goal_classifier: success=0.35416 false_recovery=0.64584 corrections=2.85417 confidence=0.55664
+- combined_extreme_stress / random_forest_goal_classifier: success=0.33333 false_recovery=0.66667 corrections=2.70833 confidence=0.66511
+- combined_extreme_stress / hmm_sequence_filter: success=0.31250 false_recovery=0.68750 corrections=2.58333 confidence=0.71266
+- combined_extreme_stress / conformal_risk_filter: success=0.29167 false_recovery=0.70833 corrections=3.16667 confidence=0.73486
+- combined_extreme_stress / hgb_goal_classifier: success=0.29167 false_recovery=0.70833 corrections=2.68750 confidence=0.91983
+- combined_extreme_stress / knn_memory_retrieval: success=0.29167 false_recovery=0.70833 corrections=2.72917 confidence=0.56937
+- combined_extreme_stress / branch_aware_recovery_v4: success=0.27083 false_recovery=0.72917 corrections=3.14583 confidence=0.68210
+- combined_extreme_stress / logistic_goal_classifier: success=0.27083 false_recovery=0.72917 corrections=2.72917 confidence=0.87883
+- combined_extreme_stress / particle_belief_planner: success=0.27083 false_recovery=0.72917 corrections=3.62500 confidence=0.65420
+- combined_extreme_stress / branch_aware_recovery_v5: success=0.25000 false_recovery=0.75000 corrections=3.06250 confidence=0.81322
+- combined_extreme_stress / observed_only_bc: success=0.04167 false_recovery=0.95833 corrections=3.70833 confidence=0.92000
+- combined_stress / oracle_goal: success=1.00000 false_recovery=0.00000 corrections=0.04167 confidence=1.00000
+- combined_stress / knn_memory_retrieval: success=0.81250 false_recovery=0.18750 corrections=2.10417 confidence=0.59671
+- combined_stress / random_forest_goal_classifier: success=0.81250 false_recovery=0.16667 corrections=2.08333 confidence=0.73765
+- combined_stress / mpc_inferred_goal: success=0.75000 false_recovery=0.25000 corrections=2.10417 confidence=0.71836
+- combined_stress / hmm_sequence_filter: success=0.72917 false_recovery=0.25000 corrections=2.31250 confidence=0.79857
+- combined_stress / logistic_goal_classifier: success=0.72917 false_recovery=0.27083 corrections=2.18750 confidence=0.84655
+- combined_stress / correction_bayes_filter: success=0.70833 false_recovery=0.27083 corrections=2.41667 confidence=0.77478
+- combined_stress / hgb_goal_classifier: success=0.70833 false_recovery=0.27083 corrections=2.37500 confidence=0.90168
+- combined_stress / particle_belief_planner: success=0.70833 false_recovery=0.29167 corrections=3.18750 confidence=0.78217
+- combined_stress / ridge_goal_classifier: success=0.66667 false_recovery=0.33333 corrections=2.52083 confidence=0.47137
+- combined_stress / conformal_risk_filter: success=0.62500 false_recovery=0.35417 corrections=2.97917 confidence=0.74245
+- combined_stress / branch_aware_recovery_v4: success=0.56250 false_recovery=0.43750 corrections=3.08333 confidence=0.80553
+- combined_stress / branch_aware_recovery_v5: success=0.52083 false_recovery=0.47917 corrections=3.12500 confidence=0.87888
+- combined_stress / ensemble_uncertainty_planner: success=0.52083 false_recovery=0.45833 corrections=3.18750 confidence=0.63731
+- combined_stress / inverse_reward_fit: success=0.52083 false_recovery=0.45833 corrections=2.33333 confidence=0.47883
+- combined_stress / observed_only_bc: success=0.06250 false_recovery=0.93750 corrections=4.37500 confidence=0.92000
+
+Aggregate hard-split results:
+- oracle_goal: success=1.00000 false_recovery=0.00000 corrections=0.02841 diagnostics=0.00000
+- random_forest_goal_classifier: success=0.73106 false_recovery=0.25379 corrections=2.01894 diagnostics=0.00000
+- logistic_goal_classifier: success=0.72727 false_recovery=0.27083 corrections=1.97727 diagnostics=0.00000
+- mpc_inferred_goal: success=0.70265 false_recovery=0.29356 corrections=2.02841 diagnostics=0.00000
+- knn_memory_retrieval: success=0.68182 false_recovery=0.30871 corrections=2.10227 diagnostics=0.00000
+- hmm_sequence_filter: success=0.65530 false_recovery=0.33523 corrections=2.09470 diagnostics=0.00000
+- conformal_risk_filter: success=0.65152 false_recovery=0.33523 corrections=2.53977 diagnostics=3.00000
+- inverse_reward_fit: success=0.64583 false_recovery=0.34280 corrections=2.02462 diagnostics=0.00000
+- particle_belief_planner: success=0.63447 false_recovery=0.34470 corrections=3.00568 diagnostics=3.00000
+- correction_bayes_filter: success=0.63068 false_recovery=0.35795 corrections=2.12311 diagnostics=0.00000
+- ensemble_uncertainty_planner: success=0.62500 false_recovery=0.37311 corrections=2.56250 diagnostics=3.00000
+- branch_aware_recovery_v4: success=0.61174 false_recovery=0.38447 corrections=2.55871 diagnostics=3.00000
+- hgb_goal_classifier: success=0.60417 false_recovery=0.39015 corrections=2.21780 diagnostics=0.00000
+- ridge_goal_classifier: success=0.59091 false_recovery=0.40720 corrections=2.32765 diagnostics=0.00000
+- branch_aware_recovery_v5: success=0.56629 false_recovery=0.42803 corrections=2.50379 diagnostics=3.00000
+- observed_only_bc: success=0.10606 false_recovery=0.89394 corrections=3.66288 diagnostics=0.00000
+
+Fixed 10 percent false-recovery results:
+- oracle_goal: success=1.00000 coverage=1.00000 false_recovery=0.00000 threshold=1.00000
+- branch_aware_recovery_v4: success=0.00000 coverage=0.00000 false_recovery=1.00000 threshold=inf
+- branch_aware_recovery_v5: success=0.00000 coverage=0.00000 false_recovery=1.00000 threshold=inf
+- conformal_risk_filter: success=0.00000 coverage=0.00000 false_recovery=1.00000 threshold=inf
+- correction_bayes_filter: success=0.00000 coverage=0.00000 false_recovery=1.00000 threshold=inf
+- ensemble_uncertainty_planner: success=0.00000 coverage=0.00000 false_recovery=1.00000 threshold=inf
+- hgb_goal_classifier: success=0.00000 coverage=0.00000 false_recovery=1.00000 threshold=inf
+- hmm_sequence_filter: success=0.00000 coverage=0.00000 false_recovery=1.00000 threshold=inf
+- inverse_reward_fit: success=0.00000 coverage=0.00000 false_recovery=1.00000 threshold=inf
+- knn_memory_retrieval: success=0.00000 coverage=0.00000 false_recovery=1.00000 threshold=inf
+- logistic_goal_classifier: success=0.00000 coverage=0.00000 false_recovery=1.00000 threshold=inf
+- mpc_inferred_goal: success=0.00000 coverage=0.00000 false_recovery=1.00000 threshold=inf
+- observed_only_bc: success=0.00000 coverage=0.00000 false_recovery=1.00000 threshold=inf
+- particle_belief_planner: success=0.00000 coverage=0.00000 false_recovery=1.00000 threshold=inf
+- random_forest_goal_classifier: success=0.00000 coverage=0.00000 false_recovery=1.00000 threshold=inf
+- ridge_goal_classifier: success=0.00000 coverage=0.00000 false_recovery=1.00000 threshold=inf
+
+Ablations:
+- branch_no_diagnostic_probe: success=0.78125 false_recovery=0.21875 corrections=2.02344
+- branch_no_branch_set: success=0.76562 false_recovery=0.23438 corrections=2.02344
+- branch_v4_replay: success=0.72656 false_recovery=0.27344 corrections=2.40625
+- branch_no_late_correction_guard: success=0.71875 false_recovery=0.28125 corrections=2.39844
+- classifier_only_branch: success=0.69531 false_recovery=0.31250 corrections=2.35156
+- branch_no_failure_memory: success=0.68750 false_recovery=0.31250 corrections=2.31250
+- branch_no_entropy_commit_penalty: success=0.67188 false_recovery=0.32812 corrections=2.40625
+- branch_no_obstacle_disambiguation: success=0.66406 false_recovery=0.33594 corrections=2.40625
+- branch_no_conformal_budget: success=0.65625 false_recovery=0.34375 corrections=2.37500
+- branch_no_tail_risk_objective: success=0.64062 false_recovery=0.35156 corrections=2.37500
+- branch_full_v5: success=0.62500 false_recovery=0.37500 corrections=2.43750
+- branch_no_correction_likelihood: success=0.10938 false_recovery=0.89062 corrections=4.18750
